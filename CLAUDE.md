@@ -7,6 +7,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - Çal Bakalım: arkadaş ve aile ortamı için şarkı tahmin parti oyunu (kutu oyunu + uygulama), 2–10 oyuncu, 15+ yaş.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
+- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında / takipte kal" de; "sipariş ver", fiyat veya tarih verme.
+  (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
+- Telif: videolarda şarkı kaydı çalınmaz; mırıldanma, emoji/eksik harf ipucu veya oyuncuların kendi sesi kullanılır.
 
 ## Dosyalar
 - `data/reports/latest.md|json` – son kanal raporu
@@ -22,7 +25,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 `pending.json` içindeki her yorum için `drafts.json` listesine şu biçimde ekle:
 `{"comment_id": "...", "video_id": "...", "author": "...", "text": "...", "reply": "...", "note": "..."}`
 - Kısa (1–2 cümle), kişiye özel, yorumun içeriğine cevap ver. Kopyala-yapıştır cevap verme.
-- Satın alma sorularında calbakalim.com'u öner. Fiyat, kargo, stok gibi bilgileri uydurma; emin değilsen `note` alanına "kullanıcıya sor" yaz.
+- Satın alma sorularında henüz satışta olmadığını, çok yakında geleceğini söyle; takipte kalmaları için calbakalim.com ve @calbakalimoyun'u öner. Fiyat, kargo, stok gibi bilgileri uydurma; emin değilsen `note` alanına "kullanıcıya sor" yaz.
 - Hakaret, spam, siyaset, şikâyet/iade içeren yorumlara cevap yazma; `reply` boş bırak, `note` alanında nedenini yaz.
 - `approved.json` dosyasına ASLA kendi başına yazma. Sadece kullanıcı onay verdiğinde taslakları oraya taşı.
 
