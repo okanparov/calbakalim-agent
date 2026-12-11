@@ -30,6 +30,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - `data/comments/drafts.json` – Claude'un cevap taslakları (onay bekler)
 - `data/comments/approved.json` – onaylanan cevaplar (push edilince otomatik gönderilir)
 - `data/uploads/queue.json` – yükleme sırası (push edilince otomatik yüklenir)
+- `data/yayinlar.json` – yayınlanan videolar (elle yüklenenler dahil: video adı, YouTube ID, tarih, format, şarkılar).
+  Kullanıcı yeni bir video linki paylaştığında buraya ekle; raporlarda videoları format bazında karşılaştırmak için kullan.
 - `plans/` – haftalık/aylık içerik planları
 
 ## Görevler
