@@ -51,7 +51,7 @@ def credentials():
             "veya token iptal edilmiş. Üç sırrın aynı client'a ait olduğunu kontrol edin."
         )
     granted = set(creds.granted_scopes or [])
-    missing = [s.rsplit("/", 1)[-1] for s in SCOPES if s not in granted]
+    missing = [s.rsplit("/", 1)[-1] for s in SCOPES if s not in granted] if granted else []
     if missing:
         print(f"UYARI: Token'da eksik izin(ler) var: {', '.join(missing)}. "
               "OAuth Playground'da izin ekranında tüm kutuları işaretleyip yeni refresh token alın.")
