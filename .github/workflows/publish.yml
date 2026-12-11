@@ -1,0 +1,46 @@
+name: Yayınla (yorum cevapları + video yükleme)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/comments/approved.json
+      - data/uploads/queue.json
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Onaylı yorum cevaplarını gönder
+        run: python scripts/comments_reply.py
+      - name: Sıradaki videoları yükle
+        if: always()
+        run: python scripts/upload.py
+
+      - name: Sonuçları kaydet
+        if: always()
+        run: |
+          git config user.name "calbakalim-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Yayın sonuçları: $(date +%F)"
+          git pull --rebase && git push

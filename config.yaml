@@ -1,0 +1,33 @@
+# Çal Bakalım YouTube ajanı ayarları
+channel:
+  handle: "@CalBakalimOyun"
+  region: "TR"
+  language: "tr"
+
+report:
+  days: 28            # analiz penceresi (gün)
+  top_videos: 10
+
+trends:
+  # YouTube kategori kimlikleri: 10 = Müzik, 24 = Eğlence, 20 = Oyun
+  categories: [10, 24, 20]
+  per_category: 25
+  # Rakip/benzer içerik aramaları (son 30 gün, en çok izlenen)
+  keywords:
+    - "şarkıyı tahmin et"
+    - "şarkı tahmin oyunu"
+    - "kutu oyunu arkadaşlarla"
+    - "parti oyunu"
+    - "guess the song challenge"
+  search_results: 10
+  search_days: 30
+
+comments:
+  fetch_limit: 200    # her çalıştırmada bakılacak en fazla yorum dizisi
+
+upload:
+  # API projesi YouTube denetiminden geçene kadar YouTube tüm API yüklemelerini
+  # "özel" olarak kilitler. Denetimden sonra bunu true yapın.
+  audited: false
+  default_privacy: "private"
+  category_id: "24"

@@ -1,0 +1,85 @@
+"""Ortak yardımcılar: ayarlar, YouTube bağlantısı, dosya okuma/yazma."""
+import datetime as dt
+import json
+import os
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+    "https://www.googleapis.com/auth/yt-analytics.readonly",
+    "https://www.googleapis.com/auth/youtube.upload",
+]
+
+
+def config():
+    with open(ROOT / "config.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def today():
+    return dt.date.today().isoformat()
+
+
+def credentials():
+    from google.oauth2.credentials import Credentials
+
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    if missing:
+        raise SystemExit(f"Eksik ortam değişkenleri: {', '.join(missing)} (GitHub > Settings > Secrets)")
+    return Credentials(
+        token=None,
+        refresh_token=os.environ["YT_REFRESH_TOKEN"],
+        client_id=os.environ["YT_CLIENT_ID"],
+        client_secret=os.environ["YT_CLIENT_SECRET"],
+        token_uri="https://oauth2.googleapis.com/token",
+        scopes=SCOPES,
+    )
+
+
+def services():
+    """(youtube, analytics) servislerini döndürür. YT_FAKE=1 ise sahte veriyle çalışır."""
+    if os.environ.get("YT_FAKE") == "1":
+        from agent.fake import FakeService
+
+        return FakeService(), FakeService()
+    from googleapiclient.discovery import build
+
+    creds = credentials()
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    ya = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
+    return yt, ya
+
+
+def my_channel(yt):
+    res = yt.channels().list(part="id,snippet,statistics,contentDetails", mine=True).execute()
+    items = res.get("items", [])
+    if not items:
+        raise SystemExit("Bu Google hesabına bağlı bir YouTube kanalı bulunamadı. Yetki verirken kanal hesabıyla giriş yapın.")
+    return items[0]
+
+
+def read_json(path, default):
+    p = Path(path)
+    if p.exists():
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return default
+
+
+def write_json(path, obj):
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def write_text(path, text):
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
