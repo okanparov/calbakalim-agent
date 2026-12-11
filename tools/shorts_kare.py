@@ -148,9 +148,12 @@ def options(ctx, opts, y, correct=None):
         text_c(ctx, str(o), x + bw / 2, y + 100, col, "Black", 64)
 
 
-def footer(ctx, line1, line2):
-    text_c(ctx, line1, W / 2, H - 190, CYAN, "Bold", 40)
-    text_c(ctx, line2, W / 2, H - 120, WHITE, "SemiBold", 34)
+def footer(ctx, line1, line2, line3=None):
+    base = H - 230 if line3 else H - 190
+    text_c(ctx, line1, W / 2, base, CYAN, "Bold", 40)
+    text_c(ctx, line2, W / 2, base + 70, WHITE, "SemiBold", 34)
+    if line3:
+        text_c(ctx, line3, W / 2, base + 130, CYAN, "SemiBold", 34)
 
 
 def card_for_year(year, px=600, no=None):
@@ -232,7 +235,7 @@ def build(artist, song, year, opts, out, no=None):
     card_image(c, card_for_year(year, no=no), W / 2, 900, 560)
     options(c, opts, 1280, correct=year)
     text_c(c, "Bildin mi?", W / 2, 1560, GOLD, "Black", 72)
-    footer(c, "Çal Bakalım çok yakında!", "Lansman indirimi için WhatsApp kanalı: calbakalim.com")
+    footer(c, "Çal Bakalım çok yakında!", "WhatsApp kanalımıza katıl, lansmanda %10 indirim!", "calbakalim.com")
     p2 = out / f"{year}_{slug}_cevap.png"
     s.write_to_png(str(p2))
     return p1, p2
