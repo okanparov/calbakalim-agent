@@ -4,10 +4,15 @@ Bu repo @CalBakalimOyun YouTube kanalını yönetir. Veriyi GitHub Actions topla
 Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur/yazar ve push eder.
 
 ## Marka
-- Çal Bakalım: arkadaş ve aile ortamı için şarkı tahmin parti oyunu (kutu oyunu + uygulama), 2–10 oyuncu, 15+ yaş.
+- Çal Bakalım: arkadaş ve aile ortamı için müzik parti oyunu (kutu + uygulama), 2–10 oyuncu, 15+ yaş.
+  Kutuda 300 kare kart var (1960'lardan bugüne Türkçe şarkılar). Kartın ön yüzünde şarkının çıkış yılı ve dönem deseni,
+  arkasında QR kod var. Oyuncu QR'ı uygulamayla okutur, şarkı adı gizli çalar, oyuncu yılı tahmin edip kartı kendi
+  zaman tünelinde doğru yere koyar. Jetonlar: Geri Sar, İpucu ve rakibin kartını kapmak için "Çal Bakalım!".
+  Yani oyunun özü "şarkının YILINI tahmin et ve sıraya diz"; şarkı adını bilmek değil.
+- Görsel kimlik: lacivert zemin, altın renkli kalın yazı (Montserrat Black), logoda turuncu ve turkuaz ofset gölge katmanları.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
-- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında / takipte kal" de; "sipariş ver", fiyat veya tarih verme.
+- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için calbakalim.com'daki WhatsApp kanalına yönlendir (kanala katılanlara lansmanda %10 indirim); "sipariş ver", fiyat veya tarih verme.
   (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
 - Telif: videolarda şarkı kaydı çalınmaz; mırıldanma, emoji/eksik harf ipucu veya oyuncuların kendi sesi kullanılır.
 
