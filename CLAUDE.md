@@ -16,7 +16,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Aynı şarkıyı iki kez kullanma; kullanılanları planda belirt.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
-- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için calbakalim.com'daki WhatsApp kanalına yönlendir (kanala katılanlara lansmanda %10 indirim); "sipariş ver", fiyat veya tarih verme.
+- WhatsApp kanalı (lansman indirimi): https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
+  Video açıklamalarına ve satın alma sorusu soran yorum cevaplarına bu linki doğrudan koy.
+- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için WhatsApp kanalına yönlendir (kanala katılanlara lansmanda %10 indirim); "sipariş ver", fiyat veya tarih verme.
   (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
 - Telif: videolarda şarkı kaydı duyulmaz; yıl bulmacalarında şarkı adı/sanatçı ekranda yazıyla verilir, oyun çekimlerinde müzik sesi kısılıp oyuncu tepkileri bırakılır.
 
@@ -34,7 +36,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 `pending.json` içindeki her yorum için `drafts.json` listesine şu biçimde ekle:
 `{"comment_id": "...", "video_id": "...", "author": "...", "text": "...", "reply": "...", "note": "..."}`
 - Kısa (1–2 cümle), kişiye özel, yorumun içeriğine cevap ver. Kopyala-yapıştır cevap verme.
-- Satın alma sorularında henüz satışta olmadığını, çok yakında geleceğini söyle; lansman indirimi için calbakalim.com'daki WhatsApp kanalına katılmalarını öner. Fiyat, kargo, stok gibi bilgileri uydurma; emin değilsen `note` alanına "kullanıcıya sor" yaz.
+- Satın alma sorularında henüz satışta olmadığını, çok yakında geleceğini söyle; lansman indirimi için WhatsApp kanalına katılmalarını öner (linki ver). Fiyat, kargo, stok gibi bilgileri uydurma; emin değilsen `note` alanına "kullanıcıya sor" yaz.
 - Hakaret, spam, siyaset, şikâyet/iade içeren yorumlara cevap yazma; `reply` boş bırak, `note` alanında nedenini yaz.
 - `approved.json` dosyasına ASLA kendi başına yazma. Sadece kullanıcı onay verdiğinde taslakları oraya taşı.
 
