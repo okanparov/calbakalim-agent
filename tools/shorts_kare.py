@@ -202,11 +202,8 @@ def card_image(ctx, path, cx, cy, size, angle=-5):
     ctx.restore()
 
 
-def build(artist, song, year, opts, out, no=None):
-    out.mkdir(parents=True, exist_ok=True)
-    slug = re.sub(r"[^a-z0-9]+", "_", song.lower().translate(str.maketrans("çğıöşü", "cgiosu"))).strip("_")
-
-    # SORU
+def soru_frame(artist, song, opts, n, path):
+    """Soru ekranı; n = geri sayım halkasındaki sayı, halka kalan süreye göre dolu."""
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
     c = cairo.Context(s)
     background(c)
@@ -215,16 +212,27 @@ def build(artist, song, year, opts, out, no=None):
     text_c(c, "HANGİ YIL ÇIKTI?", W / 2, 670, WHITE, "Black", 96)
     song_panel(c, artist, song, 780)
     options(c, opts, 1110)
-    # geri sayım halkası
-    c.set_source_rgb(*rgb(CYAN))
-    c.set_line_width(12)
     c.new_path()
+    c.set_line_width(12)
+    c.set_source_rgb(*rgb(PANEL))
     c.arc(W / 2, 1450, 80, 0, 2 * math.pi)
     c.stroke()
-    text_c(c, "5", W / 2, 1482, CYAN, "Black", 90)
+    c.new_path()
+    c.set_source_rgb(*rgb(CYAN if n > 2 else ORANGE))
+    c.arc(W / 2, 1450, 80, -math.pi / 2, -math.pi / 2 + 2 * math.pi * n / 5)
+    c.stroke()
+    text_c(c, str(n), W / 2, 1482, CYAN if n > 2 else ORANGE, "Black", 90)
     footer(c, "Cevabını yorumlara yaz!", "Şarkıyı Dinle, Yılını Bil, Ritimle Yarış!")
+    s.write_to_png(str(path))
+
+
+def build(artist, song, year, opts, out, no=None):
+    out.mkdir(parents=True, exist_ok=True)
+    slug = re.sub(r"[^a-z0-9]+", "_", song.lower().translate(str.maketrans("çğıöşü", "cgiosu"))).strip("_")
+
+    # SORU
     p1 = out / f"{year}_{slug}_soru.png"
-    s.write_to_png(str(p1))
+    soru_frame(artist, song, opts, 5, p1)
 
     # CEVAP
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
