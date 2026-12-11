@@ -31,14 +31,31 @@ def credentials():
     missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
     if missing:
         raise SystemExit(f"Eksik ortam değişkenleri: {', '.join(missing)} (GitHub > Settings > Secrets)")
-    return Credentials(
+    from google.auth.exceptions import RefreshError
+    from google.auth.transport.requests import Request
+
+    # Kapsam belirtmeden yeniliyoruz: Google token'a verilmiş tüm izinleri döndürür.
+    creds = Credentials(
         token=None,
-        refresh_token=os.environ["YT_REFRESH_TOKEN"],
-        client_id=os.environ["YT_CLIENT_ID"],
-        client_secret=os.environ["YT_CLIENT_SECRET"],
+        refresh_token=os.environ["YT_REFRESH_TOKEN"].strip(),
+        client_id=os.environ["YT_CLIENT_ID"].strip(),
+        client_secret=os.environ["YT_CLIENT_SECRET"].strip(),
         token_uri="https://oauth2.googleapis.com/token",
-        scopes=SCOPES,
     )
+    try:
+        creds.refresh(Request())
+    except RefreshError as e:
+        raise SystemExit(
+            f"Google yetkilendirmesi başarısız: {e}\n"
+            "Olası nedenler: refresh token başka bir Client ID ile alınmış, secret yanlış/silinmiş "
+            "veya token iptal edilmiş. Üç sırrın aynı client'a ait olduğunu kontrol edin."
+        )
+    granted = set(creds.granted_scopes or [])
+    missing = [s.rsplit("/", 1)[-1] for s in SCOPES if s not in granted]
+    if missing:
+        print(f"UYARI: Token'da eksik izin(ler) var: {', '.join(missing)}. "
+              "OAuth Playground'da izin ekranında tüm kutuları işaretleyip yeni refresh token alın.")
+    return creds
 
 
 def services():
