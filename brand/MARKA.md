@@ -38,5 +38,9 @@ Renk kodları kutu ve kart tasarımlarından ölçüldü (ekran/RGB). Baskı iç
 
 ## Dosyalar
 - `gorseller/`: kutu görselleri, jeton ve kart önizlemeleri
-- `kartlar/`: her dönemden bir kartın ön yüzü (512 px). Shorts cevap karelerinde kullanılır.
+- `kartlar/kartlar_on_yuz.pdf`, `kartlar_arka_yuz.pdf`: 300 kartın güncel baskı dosyaları (vektör).
+- `kartlar/kart_yillari.json`: hangi kart numarasının hangi yıla ait olduğu (58 farklı yıl, 1960'lar–2020'ler).
+- `kartlar/kart_<dönem>.png`: her dönemden örnek kart (yedek).
+- Shorts cevap karesi, sorulan yılın **gerçek kartını** PDF'ten çizer. Kutuda o yıl yoksa dönem örneğine düşer;
+  bu yüzden bulmaca sorularında mümkünse `kart_yillari.json` içindeki yılları seç.
 - Shorts kareleri üretmek için: `python3 tools/shorts_kare.py --sanatci ... --sarki ... --yil ... --secenekler ...`

@@ -153,6 +153,33 @@ def footer(ctx, line1, line2):
     text_c(ctx, line2, W / 2, H - 120, WHITE, "SemiBold", 34)
 
 
+def card_for_year(year, px=600):
+    """O yıla ait gerçek kartı baskı PDF'inden (taşma payı kesilmiş) PNG olarak döndürür.
+    Kutuda o yıldan kart yoksa dönemin örnek kartına düşer (yıl farklı görünür, uyarı verilir)."""
+    import json
+    import subprocess
+    import tempfile
+    from PIL import Image
+
+    idx = json.loads((ROOT / "brand" / "kartlar" / "kart_yillari.json").read_text())
+    hits = [v["sayfa"] for v in idx.values() if v["yil"] == year]
+    if not hits:
+        print(f"UYARI: kutuda {year} yılına ait kart yok; dönem örnek kartı kullanılıyor.")
+        return ROOT / "brand" / "kartlar" / f"kart_{decade(year)}.png"
+    page = hits[0]
+    pdf = ROOT / "brand" / "kartlar" / "kartlar_on_yuz.pdf"
+    page_pt, trim_pt = 201.26, 184.26          # 71 mm sayfa, 65 mm kesim
+    dpi = px / (trim_pt / 72)
+    tmp = Path(tempfile.mkdtemp())
+    subprocess.run(["pdftoppm", "-r", f"{dpi:.2f}", "-f", str(page), "-l", str(page), "-png", "-singlefile",
+                    str(pdf), str(tmp / "k")], check=True)
+    im = Image.open(tmp / "k.png").convert("RGB")
+    b = round((page_pt - trim_pt) / 2 / 72 * dpi)
+    out = tmp / "kart.png"
+    im.crop((b, b, b + px, b + px)).save(out)
+    return out
+
+
 def card_image(ctx, path, cx, cy, size, angle=-5):
     img = cairo.ImageSurface.create_from_png(str(path))
     s = size / img.get_width()
@@ -202,7 +229,7 @@ def build(artist, song, year, opts, out):
     background(c)
     logo(c, W / 2, 230, 92)
     text_c(c, f"{artist.upper()} · {song}", W / 2, 520, WHITE, "Bold", 54)
-    card_image(c, ROOT / "brand" / "kartlar" / f"kart_{decade(year)}.png", W / 2, 900, 560)
+    card_image(c, card_for_year(year), W / 2, 900, 560)
     options(c, opts, 1280, correct=year)
     text_c(c, "Bildin mi?", W / 2, 1560, GOLD, "Black", 72)
     footer(c, "Çal Bakalım çok yakında!", "Lansman indirimi için WhatsApp kanalı: calbakalim.com")
