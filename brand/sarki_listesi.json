@@ -1,0 +1,3612 @@
+{
+ "1": {
+  "ad": "Efsane Klasikler",
+  "sarkilar": [
+   {
+    "no": "001",
+    "sanatci": "Tarkan",
+    "sarki": "Şımarık",
+    "yil": 1997
+   },
+   {
+    "no": "002",
+    "sanatci": "Barış Manço",
+    "sarki": "Gülpembe",
+    "yil": 1981
+   },
+   {
+    "no": "003",
+    "sanatci": "Duman",
+    "sarki": "Her Şeyi Yak",
+    "yil": 2002
+   },
+   {
+    "no": "004",
+    "sanatci": "Serdar Ortaç",
+    "sarki": "Dansöz",
+    "yil": 2006
+   },
+   {
+    "no": "005",
+    "sanatci": "Nesrin Sipahi",
+    "sarki": "Ağlama Değmez Hayat",
+    "yil": 1969
+   },
+   {
+    "no": "006",
+    "sanatci": "Ajda Pekkan",
+    "sarki": "Petrol",
+    "yil": 1980
+   },
+   {
+    "no": "007",
+    "sanatci": "Fatih Kısaparmak",
+    "sarki": "Türkü Gözlüm",
+    "yil": 1999
+   },
+   {
+    "no": "008",
+    "sanatci": "Teoman",
+    "sarki": "Gemiler",
+    "yil": 1998
+   },
+   {
+    "no": "009",
+    "sanatci": "Orhan Gencebay",
+    "sarki": "Batsın Bu Dünya",
+    "yil": 1975
+   },
+   {
+    "no": "010",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Bu Aşk Fazla Sana",
+    "yil": 1996
+   },
+   {
+    "no": "011",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Günebakan",
+    "yil": 1986
+   },
+   {
+    "no": "012",
+    "sanatci": "Haluk Levent",
+    "sarki": "Yollarda Bulurum Seni",
+    "yil": 1993
+   },
+   {
+    "no": "013",
+    "sanatci": "Serdar Ortaç",
+    "sarki": "Poşet",
+    "yil": 2010
+   },
+   {
+    "no": "014",
+    "sanatci": "Dedublüman",
+    "sarki": "Belki",
+    "yil": 2022
+   },
+   {
+    "no": "015",
+    "sanatci": "Ezhel",
+    "sarki": "Geceler",
+    "yil": 2017
+   },
+   {
+    "no": "016",
+    "sanatci": "Sezen Aksu",
+    "sarki": "Firuze",
+    "yil": 1982
+   },
+   {
+    "no": "017",
+    "sanatci": "Model",
+    "sarki": "Pembe Mezarlık",
+    "yil": 2011
+   },
+   {
+    "no": "018",
+    "sanatci": "Yalın",
+    "sarki": "Zalim",
+    "yil": 2004
+   },
+   {
+    "no": "019",
+    "sanatci": "Evdeki Saat",
+    "sarki": "Uzunlar",
+    "yil": 2020
+   },
+   {
+    "no": "020",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Küçük Sevgilim",
+    "yil": 2006
+   },
+   {
+    "no": "021",
+    "sanatci": "Mustafa Sandal",
+    "sarki": "İsyankar",
+    "yil": 2004
+   },
+   {
+    "no": "022",
+    "sanatci": "Demet Akalın",
+    "sarki": "Çanta",
+    "yil": 2010
+   },
+   {
+    "no": "023",
+    "sanatci": "Sena Şener",
+    "sarki": "Sevmemeliyiz",
+    "yil": 2017
+   },
+   {
+    "no": "024",
+    "sanatci": "Müslüm Gürses",
+    "sarki": "Nilüfer",
+    "yil": 2006
+   },
+   {
+    "no": "025",
+    "sanatci": "Hakan Taşıyan",
+    "sarki": "Doktor",
+    "yil": 1997
+   },
+   {
+    "no": "026",
+    "sanatci": "Teoman",
+    "sarki": "Gönülçelen",
+    "yil": 2001
+   },
+   {
+    "no": "027",
+    "sanatci": "Emrah",
+    "sarki": "Boynu Bükükler",
+    "yil": 1986
+   },
+   {
+    "no": "028",
+    "sanatci": "Ferda Anıl Yarkın",
+    "sarki": "Sonuna Kadar",
+    "yil": 1995
+   },
+   {
+    "no": "029",
+    "sanatci": "Sıla",
+    "sarki": "Yan Benimle",
+    "yil": 2016
+   },
+   {
+    "no": "030",
+    "sanatci": "maNga",
+    "sarki": "Dünyanın Sonuna Doğmuşum",
+    "yil": 2009
+   },
+   {
+    "no": "031",
+    "sanatci": "Coşkun Sabah",
+    "sarki": "Hatıram Olsun",
+    "yil": 1986
+   },
+   {
+    "no": "032",
+    "sanatci": "Haluk Levent",
+    "sarki": "Elfida",
+    "yil": 2006
+   },
+   {
+    "no": "033",
+    "sanatci": "Sertab Erener",
+    "sarki": "Everyway That I Can",
+    "yil": 2003
+   },
+   {
+    "no": "034",
+    "sanatci": "Reynmen",
+    "sarki": "Ela",
+    "yil": 2019
+   },
+   {
+    "no": "035",
+    "sanatci": "Cem Adrian & Mark Eliyahu",
+    "sarki": "Derinlerde",
+    "yil": 2021
+   },
+   {
+    "no": "036",
+    "sanatci": "BLOK3",
+    "sarki": "Git",
+    "yil": 2025
+   },
+   {
+    "no": "037",
+    "sanatci": "Müslüm Gürses",
+    "sarki": "Güldür Yüzümü",
+    "yil": 1985
+   },
+   {
+    "no": "038",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Belki",
+    "yil": 2017
+   },
+   {
+    "no": "039",
+    "sanatci": "Güneş & UZI",
+    "sarki": "Dua",
+    "yil": 2020
+   },
+   {
+    "no": "040",
+    "sanatci": "Sezen Aksu",
+    "sarki": "Kaybolan Yıllar",
+    "yil": 1977
+   },
+   {
+    "no": "041",
+    "sanatci": "Sezen Aksu",
+    "sarki": "Haydi Gel Benimle Ol",
+    "yil": 1984
+   },
+   {
+    "no": "042",
+    "sanatci": "Reynmen",
+    "sarki": "Derdim Olsun",
+    "yil": 2019
+   },
+   {
+    "no": "043",
+    "sanatci": "Mahsun Kırmızıgül",
+    "sarki": "Alem Buysa Kral Sensin",
+    "yil": 1993
+   },
+   {
+    "no": "044",
+    "sanatci": "Adamlar",
+    "sarki": "Koca Yaşlı Şişko Dünya",
+    "yil": 2014
+   },
+   {
+    "no": "045",
+    "sanatci": "Gripin",
+    "sarki": "Durma Yağmur Durma",
+    "yil": 2010
+   },
+   {
+    "no": "046",
+    "sanatci": "MFÖ",
+    "sarki": "Diday Diday Day",
+    "yil": 1985
+   },
+   {
+    "no": "047",
+    "sanatci": "Gripin",
+    "sarki": "Böyle Kahpedir Dünya",
+    "yil": 2007
+   },
+   {
+    "no": "048",
+    "sanatci": "Tarkan",
+    "sarki": "Yolla",
+    "yil": 2017
+   },
+   {
+    "no": "049",
+    "sanatci": "Güneş",
+    "sarki": "Suçlarımdan Biri",
+    "yil": 2022
+   },
+   {
+    "no": "050",
+    "sanatci": "Pinhani",
+    "sarki": "Dön Bak Dünyaya",
+    "yil": 2006
+   },
+   {
+    "no": "051",
+    "sanatci": "Müslüm Gürses",
+    "sarki": "İkimizin Yerine",
+    "yil": 2003
+   },
+   {
+    "no": "052",
+    "sanatci": "Barış Manço",
+    "sarki": "Kol Düğmeleri",
+    "yil": 1967
+   },
+   {
+    "no": "053",
+    "sanatci": "Duman",
+    "sarki": "Köprüaltı",
+    "yil": 1999
+   },
+   {
+    "no": "054",
+    "sanatci": "Gülşen",
+    "sarki": "Yatcaz Kalkcaz Oradayım",
+    "yil": 2013
+   },
+   {
+    "no": "055",
+    "sanatci": "Zakkum",
+    "sarki": "Anason",
+    "yil": 2011
+   },
+   {
+    "no": "056",
+    "sanatci": "Emel Müftüoğlu",
+    "sarki": "Hovarda",
+    "yil": 1995
+   },
+   {
+    "no": "057",
+    "sanatci": "Yüzyüzeyken Konuşuruz",
+    "sarki": "Kazılı Kuyum",
+    "yil": 2020
+   },
+   {
+    "no": "058",
+    "sanatci": "Murat Boz",
+    "sarki": "Maximum",
+    "yil": 2007
+   },
+   {
+    "no": "059",
+    "sanatci": "Atilla Taş",
+    "sarki": "Ham Çökelek",
+    "yil": 1998
+   },
+   {
+    "no": "060",
+    "sanatci": "Orhan Gencebay",
+    "sarki": "Hor Görme Garibi",
+    "yil": 1971
+   },
+   {
+    "no": "061",
+    "sanatci": "Zeynep Bastık",
+    "sarki": "Uslanmıyor Bu",
+    "yil": 2020
+   },
+   {
+    "no": "062",
+    "sanatci": "Nilüfer",
+    "sarki": "Dünya Dönüyor",
+    "yil": 1973
+   },
+   {
+    "no": "063",
+    "sanatci": "Oğuzhan Koç",
+    "sarki": "Kendime Sardım",
+    "yil": 2020
+   },
+   {
+    "no": "064",
+    "sanatci": "Ogün Sanlısoy",
+    "sarki": "Saydım",
+    "yil": 2004
+   },
+   {
+    "no": "065",
+    "sanatci": "Petek Dinçöz",
+    "sarki": "Foolish Casanova",
+    "yil": 2002
+   },
+   {
+    "no": "066",
+    "sanatci": "manifest & Ajda Pekkan",
+    "sarki": "Hileli",
+    "yil": 2026
+   },
+   {
+    "no": "067",
+    "sanatci": "Hadise",
+    "sarki": "Deli Oğlan",
+    "yil": 2008
+   },
+   {
+    "no": "068",
+    "sanatci": "Doğuş",
+    "sarki": "Uyan",
+    "yil": 1997
+   },
+   {
+    "no": "069",
+    "sanatci": "Erol Evgin",
+    "sarki": "İşte Öyle Bir Şey",
+    "yil": 1977
+   },
+   {
+    "no": "070",
+    "sanatci": "Yaşar",
+    "sarki": "Kumralım",
+    "yil": 1996
+   },
+   {
+    "no": "071",
+    "sanatci": "Levent Yüksel",
+    "sarki": "Zalim",
+    "yil": 1996
+   },
+   {
+    "no": "072",
+    "sanatci": "Simge",
+    "sarki": "Miş Miş",
+    "yil": 2015
+   },
+   {
+    "no": "073",
+    "sanatci": "Sezen Aksu",
+    "sarki": "Gülümse",
+    "yil": 1991
+   },
+   {
+    "no": "074",
+    "sanatci": "Yıldız Tilbe",
+    "sarki": "Aşk Yok Olmaktır",
+    "yil": 1996
+   },
+   {
+    "no": "075",
+    "sanatci": "Ebru Gündeş",
+    "sarki": "Fırtınalar",
+    "yil": 1995
+   },
+   {
+    "no": "076",
+    "sanatci": "Kalben",
+    "sarki": "Sadece",
+    "yil": 2016
+   },
+   {
+    "no": "077",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Ahu",
+    "yil": 2013
+   },
+   {
+    "no": "078",
+    "sanatci": "Mustafa Ceceli",
+    "sarki": "Es",
+    "yil": 2012
+   },
+   {
+    "no": "079",
+    "sanatci": "Grup Hepsi",
+    "sarki": "Yalan",
+    "yil": 2005
+   },
+   {
+    "no": "080",
+    "sanatci": "Cem Karaca",
+    "sarki": "Islak Islak",
+    "yil": 1992
+   },
+   {
+    "no": "081",
+    "sanatci": "Lvbel C5",
+    "sarki": "Sezen Aksu",
+    "yil": 2024
+   },
+   {
+    "no": "082",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Vazgeçtim Dünyadan",
+    "yil": 1996
+   },
+   {
+    "no": "083",
+    "sanatci": "Barış Manço",
+    "sarki": "Dağlar Dağlar",
+    "yil": 1970
+   },
+   {
+    "no": "084",
+    "sanatci": "Gülşen",
+    "sarki": "Bangır Bangır",
+    "yil": 2015
+   },
+   {
+    "no": "085",
+    "sanatci": "Bergen",
+    "sarki": "Sen Affetsen Ben Affetmem",
+    "yil": 1986
+   },
+   {
+    "no": "086",
+    "sanatci": "Teoman",
+    "sarki": "Paramparça",
+    "yil": 2000
+   },
+   {
+    "no": "087",
+    "sanatci": "Aleyna Tilki",
+    "sarki": "Cevapsız Çınlama",
+    "yil": 2016
+   },
+   {
+    "no": "088",
+    "sanatci": "Murat Dalkılıç",
+    "sarki": "Leyla",
+    "yil": 2014
+   },
+   {
+    "no": "089",
+    "sanatci": "Tarkan",
+    "sarki": "Hepsi Senin mi?",
+    "yil": 1994
+   },
+   {
+    "no": "090",
+    "sanatci": "Teoman",
+    "sarki": "İstanbul'da Sonbahar",
+    "yil": 2001
+   },
+   {
+    "no": "091",
+    "sanatci": "Emre Aydın",
+    "sarki": "Afili Yalnızlık",
+    "yil": 2006
+   },
+   {
+    "no": "092",
+    "sanatci": "Sıla",
+    "sarki": "Vaziyetler",
+    "yil": 2014
+   },
+   {
+    "no": "093",
+    "sanatci": "Rafet El Roman",
+    "sarki": "Sürgün…",
+    "yil": 2004
+   },
+   {
+    "no": "094",
+    "sanatci": "Murat Dalkılıç",
+    "sarki": "Bir Güzellik Yap",
+    "yil": 2012
+   },
+   {
+    "no": "095",
+    "sanatci": "Melek Mosso",
+    "sarki": "Vursalar Ölemem",
+    "yil": 2019
+   },
+   {
+    "no": "096",
+    "sanatci": "Kazım Koyuncu",
+    "sarki": "Gelevera Deresi",
+    "yil": 2004
+   },
+   {
+    "no": "097",
+    "sanatci": "Erkin Koray",
+    "sarki": "Öyle Bir Geçer Zaman Ki",
+    "yil": 1982
+   },
+   {
+    "no": "098",
+    "sanatci": "Göksel",
+    "sarki": "Depresyondayım",
+    "yil": 2001
+   },
+   {
+    "no": "099",
+    "sanatci": "İbrahim Erkal",
+    "sarki": "Canısı",
+    "yil": 1996
+   },
+   {
+    "no": "100",
+    "sanatci": "Ceza",
+    "sarki": "Holocaust",
+    "yil": 2004
+   },
+   {
+    "no": "101",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Can Kırıkları",
+    "yil": 2005
+   },
+   {
+    "no": "102",
+    "sanatci": "Athena",
+    "sarki": "Tam Zamanı Şimdi",
+    "yil": 2000
+   },
+   {
+    "no": "103",
+    "sanatci": "Bendeniz",
+    "sarki": "Günahlar",
+    "yil": 1998
+   },
+   {
+    "no": "104",
+    "sanatci": "Orhan Gencebay",
+    "sarki": "Hatasız Kul Olmaz",
+    "yil": 1976
+   },
+   {
+    "no": "105",
+    "sanatci": "Sertab Erener",
+    "sarki": "Sevdam Ağlıyor",
+    "yil": 1994
+   },
+   {
+    "no": "106",
+    "sanatci": "Edis",
+    "sarki": "Çok Çok",
+    "yil": 2017
+   },
+   {
+    "no": "107",
+    "sanatci": "Merve Özbey",
+    "sarki": "Helal Ettim",
+    "yil": 2013
+   },
+   {
+    "no": "108",
+    "sanatci": "Sıla",
+    "sarki": "Kafa",
+    "yil": 2010
+   },
+   {
+    "no": "109",
+    "sanatci": "Athena",
+    "sarki": "Holigan",
+    "yil": 1998
+   },
+   {
+    "no": "110",
+    "sanatci": "Cem Karaca",
+    "sarki": "Resimdeki Gözyaşları",
+    "yil": 1968
+   },
+   {
+    "no": "111",
+    "sanatci": "Fikret Kızılok",
+    "sarki": "Bu Kalp Seni Unutur mu",
+    "yil": 1990
+   },
+   {
+    "no": "112",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Aşk Yeniden",
+    "yil": 1992
+   },
+   {
+    "no": "113",
+    "sanatci": "Levent Yüksel",
+    "sarki": "Bi' Daha",
+    "yil": 1997
+   },
+   {
+    "no": "114",
+    "sanatci": "Demet Sağıroğlu",
+    "sarki": "Arnavut Kaldırımı",
+    "yil": 1994
+   },
+   {
+    "no": "115",
+    "sanatci": "Bulutsuzluk Özlemi",
+    "sarki": "Sözlerimi Geri Alamam",
+    "yil": 1989
+   },
+   {
+    "no": "116",
+    "sanatci": "Hakan Peker",
+    "sarki": "Ateşini Yolla Bana",
+    "yil": 1995
+   },
+   {
+    "no": "117",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Maskeli Balo",
+    "yil": 1983
+   },
+   {
+    "no": "118",
+    "sanatci": "Rafet El Roman",
+    "sarki": "Affetmem",
+    "yil": 1997
+   },
+   {
+    "no": "119",
+    "sanatci": "Ezhel & Murda",
+    "sarki": "Bi Sonraki Hayatımda Gel",
+    "yil": 2020
+   },
+   {
+    "no": "120",
+    "sanatci": "Bülent Ersoy",
+    "sarki": "Biz Ayrılamayız",
+    "yil": 1988
+   },
+   {
+    "no": "121",
+    "sanatci": "Sagopa Kajmer",
+    "sarki": "Galiba",
+    "yil": 2011
+   },
+   {
+    "no": "122",
+    "sanatci": "Gülşen",
+    "sarki": "Of Of",
+    "yil": 2004
+   },
+   {
+    "no": "123",
+    "sanatci": "Kolpa & Ece Seçkin",
+    "sarki": "Hoşgeldin Ayrılığa",
+    "yil": 2016
+   },
+   {
+    "no": "124",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Kum Gibi",
+    "yil": 1994
+   },
+   {
+    "no": "125",
+    "sanatci": "Kayahan",
+    "sarki": "Odalarda Işıksızım",
+    "yil": 1992
+   },
+   {
+    "no": "126",
+    "sanatci": "Hande Yener",
+    "sarki": "Kim Bilebilir Aşkı",
+    "yil": 2006
+   },
+   {
+    "no": "127",
+    "sanatci": "MFÖ",
+    "sarki": "Ele Güne Karşı Yapayalnız",
+    "yil": 1984
+   },
+   {
+    "no": "128",
+    "sanatci": "Sefo",
+    "sarki": "Affettim",
+    "yil": 2022
+   },
+   {
+    "no": "129",
+    "sanatci": "Emir Can İğrek",
+    "sarki": "Nalan",
+    "yil": 2019
+   },
+   {
+    "no": "130",
+    "sanatci": "Murat Boz",
+    "sarki": "Sallana Sallana",
+    "yil": 2009
+   },
+   {
+    "no": "131",
+    "sanatci": "UZI",
+    "sarki": "Arasan Da",
+    "yil": 2022
+   },
+   {
+    "no": "132",
+    "sanatci": "KÖFN",
+    "sarki": "Bi' Tek Ben Anlarım",
+    "yil": 2022
+   },
+   {
+    "no": "133",
+    "sanatci": "Yonca Evcimik",
+    "sarki": "Abone",
+    "yil": 1991
+   },
+   {
+    "no": "134",
+    "sanatci": "Nilüfer",
+    "sarki": "Kim Arar Seni",
+    "yil": 1977
+   },
+   {
+    "no": "135",
+    "sanatci": "Şanışer",
+    "sarki": "Susamam",
+    "yil": 2019
+   },
+   {
+    "no": "136",
+    "sanatci": "Bedo & Patron",
+    "sarki": "Ölebilirim",
+    "yil": 2020
+   },
+   {
+    "no": "137",
+    "sanatci": "Grup Seksendört",
+    "sarki": "Şimdi Hayat",
+    "yil": 2011
+   },
+   {
+    "no": "138",
+    "sanatci": "Murat Boz",
+    "sarki": "Janti",
+    "yil": 2016
+   },
+   {
+    "no": "139",
+    "sanatci": "Ümit Besen",
+    "sarki": "Nikah Masası",
+    "yil": 1982
+   },
+   {
+    "no": "140",
+    "sanatci": "UZI",
+    "sarki": "Caney",
+    "yil": 2023
+   },
+   {
+    "no": "141",
+    "sanatci": "Sibel Can",
+    "sarki": "Canım Seni İstiyor",
+    "yil": 1994
+   },
+   {
+    "no": "142",
+    "sanatci": "Candan Erçetin",
+    "sarki": "Hazırım",
+    "yil": 1995
+   },
+   {
+    "no": "143",
+    "sanatci": "Haluk Levent",
+    "sarki": "Anlasana",
+    "yil": 1997
+   },
+   {
+    "no": "144",
+    "sanatci": "Mustafa Sandal",
+    "sarki": "Aya Benzer",
+    "yil": 1998
+   },
+   {
+    "no": "145",
+    "sanatci": "Gülben Ergen",
+    "sarki": "Uçacaksın",
+    "yil": 2004
+   },
+   {
+    "no": "146",
+    "sanatci": "Melike Şahin",
+    "sarki": "Öpmem Lazım",
+    "yil": 2021
+   },
+   {
+    "no": "147",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Nerden Bileceksiniz",
+    "yil": 1998
+   },
+   {
+    "no": "148",
+    "sanatci": "Azer Bülbül",
+    "sarki": "Aman Güzel Yavaş Yürü",
+    "yil": 1998
+   },
+   {
+    "no": "149",
+    "sanatci": "Ajda Pekkan",
+    "sarki": "Bambaşka Biri",
+    "yil": 1979
+   },
+   {
+    "no": "150",
+    "sanatci": "İbrahim Tatlıses",
+    "sarki": "Mavi Mavi",
+    "yil": 1985
+   },
+   {
+    "no": "151",
+    "sanatci": "Mazhar Alanson",
+    "sarki": "Ah Bu Ben",
+    "yil": 2002
+   },
+   {
+    "no": "152",
+    "sanatci": "Burak Kut",
+    "sarki": "Benimle Oynama",
+    "yil": 1994
+   },
+   {
+    "no": "153",
+    "sanatci": "Era7capone & Poizi & SN",
+    "sarki": "Sonbahar",
+    "yil": 2025
+   },
+   {
+    "no": "154",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Öyle Kolaysa",
+    "yil": 2018
+   },
+   {
+    "no": "155",
+    "sanatci": "İkiye On Kala",
+    "sarki": "Kafamda Kentsel Dönüşümler",
+    "yil": 2020
+   },
+   {
+    "no": "156",
+    "sanatci": "Volkan Konak",
+    "sarki": "Cerrahpaşa",
+    "yil": 2003
+   },
+   {
+    "no": "157",
+    "sanatci": "Didomido & Eglo G",
+    "sarki": "Nimet",
+    "yil": 2020
+   },
+   {
+    "no": "158",
+    "sanatci": "Mavi Sakal",
+    "sarki": "Çektir Git",
+    "yil": 1992
+   },
+   {
+    "no": "159",
+    "sanatci": "Bengü",
+    "sarki": "Korkumdan Ağladım",
+    "yil": 2005
+   },
+   {
+    "no": "160",
+    "sanatci": "Zerrin Özer",
+    "sarki": "Dünya Tatlısı",
+    "yil": 1988
+   },
+   {
+    "no": "161",
+    "sanatci": "Kargo",
+    "sarki": "Yıldızların Altında",
+    "yil": 2005
+   },
+   {
+    "no": "162",
+    "sanatci": "manifest",
+    "sarki": "Toz Pembe",
+    "yil": 2026
+   },
+   {
+    "no": "163",
+    "sanatci": "Murat Boz",
+    "sarki": "Aşkı Bulamam Ben",
+    "yil": 2006
+   },
+   {
+    "no": "164",
+    "sanatci": "Simge",
+    "sarki": "Aşkın Olayım",
+    "yil": 2018
+   },
+   {
+    "no": "165",
+    "sanatci": "Seyyal Taner & Grup Lokomotif",
+    "sarki": "Şarkım Sevgi Üstüne",
+    "yil": 1987
+   },
+   {
+    "no": "166",
+    "sanatci": "Semicenk & Doğu Swag",
+    "sarki": "Küle Dönmüşsün",
+    "yil": 2024
+   },
+   {
+    "no": "167",
+    "sanatci": "Yıldız Tilbe",
+    "sarki": "Delikanlım",
+    "yil": 1994
+   },
+   {
+    "no": "168",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Benimle Oynar mısın",
+    "yil": 1974
+   },
+   {
+    "no": "169",
+    "sanatci": "Emre Aydın",
+    "sarki": "Git",
+    "yil": 2006
+   },
+   {
+    "no": "170",
+    "sanatci": "Göksel",
+    "sarki": "Allı Pullu",
+    "yil": 2003
+   },
+   {
+    "no": "171",
+    "sanatci": "Ajda Pekkan",
+    "sarki": "Eğlen Güzelim",
+    "yil": 1996
+   },
+   {
+    "no": "172",
+    "sanatci": "Buray",
+    "sarki": "Sen Sevda mısın",
+    "yil": 2015
+   },
+   {
+    "no": "173",
+    "sanatci": "Era7capone & Batuflex & Narco",
+    "sarki": "CISTAK",
+    "yil": 2024
+   },
+   {
+    "no": "174",
+    "sanatci": "UZI",
+    "sarki": "Krvn",
+    "yil": 2021
+   },
+   {
+    "no": "175",
+    "sanatci": "Kayahan",
+    "sarki": "Gönül Sayfam",
+    "yil": 2000
+   },
+   {
+    "no": "176",
+    "sanatci": "İbrahim Tatlıses",
+    "sarki": "Mutlu Ol Yeter",
+    "yil": 1982
+   },
+   {
+    "no": "177",
+    "sanatci": "İbrahim Tatlıses",
+    "sarki": "Haydi Söyle",
+    "yil": 1994
+   },
+   {
+    "no": "178",
+    "sanatci": "Ümit Besen",
+    "sarki": "Bayramın Olsun",
+    "yil": 1982
+   },
+   {
+    "no": "179",
+    "sanatci": "Oğuzhan Koç",
+    "sarki": "Küsme Aşka",
+    "yil": 2017
+   },
+   {
+    "no": "180",
+    "sanatci": "Mustafa Ceceli",
+    "sarki": "Hüsran",
+    "yil": 2014
+   },
+   {
+    "no": "181",
+    "sanatci": "Aleyna Tilki",
+    "sarki": "Yalnız Çiçek",
+    "yil": 2018
+   },
+   {
+    "no": "182",
+    "sanatci": "Hayko Cepkin",
+    "sarki": "Fırtınam",
+    "yil": 2005
+   },
+   {
+    "no": "183",
+    "sanatci": "ElMusto",
+    "sarki": "Dale Don Dale",
+    "yil": 2024
+   },
+   {
+    "no": "184",
+    "sanatci": "Selda Bağcan",
+    "sarki": "Yaz Gazeteci Yaz",
+    "yil": 1976
+   },
+   {
+    "no": "185",
+    "sanatci": "maNga",
+    "sarki": "We Could Be the Same",
+    "yil": 2010
+   },
+   {
+    "no": "186",
+    "sanatci": "Mahsun Kırmızıgül",
+    "sarki": "Sarı Sarı",
+    "yil": 2004
+   },
+   {
+    "no": "187",
+    "sanatci": "Can Koç",
+    "sarki": "Gökyüzünü Tutamam",
+    "yil": 2021
+   },
+   {
+    "no": "188",
+    "sanatci": "Kargo",
+    "sarki": "Şairin Elinde",
+    "yil": 1997
+   },
+   {
+    "no": "189",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Sevda Çiçeği",
+    "yil": 2004
+   },
+   {
+    "no": "190",
+    "sanatci": "Ben Fero",
+    "sarki": "Motivasyon",
+    "yil": 2019
+   },
+   {
+    "no": "191",
+    "sanatci": "Duman",
+    "sarki": "Bu Akşam",
+    "yil": 2002
+   },
+   {
+    "no": "192",
+    "sanatci": "Yüksek Sadakat",
+    "sarki": "Belki Üstümüzden Bir Kuş Geçer",
+    "yil": 2005
+   },
+   {
+    "no": "193",
+    "sanatci": "BLOK3 & Ati242",
+    "sarki": "Keşke",
+    "yil": 2025
+   },
+   {
+    "no": "194",
+    "sanatci": "Hadise",
+    "sarki": "Düm Tek Tek",
+    "yil": 2009
+   },
+   {
+    "no": "195",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Ağlama Bebeğim",
+    "yil": 1985
+   },
+   {
+    "no": "196",
+    "sanatci": "Ferdi Özbeğen",
+    "sarki": "Kaç Yıl Geçti Aradan",
+    "yil": 1979
+   },
+   {
+    "no": "197",
+    "sanatci": "Hande Yener",
+    "sarki": "Yalanın Batsın",
+    "yil": 2000
+   },
+   {
+    "no": "198",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Antidepresan",
+    "yil": 2022
+   },
+   {
+    "no": "199",
+    "sanatci": "BLOK3",
+    "sarki": "KUSURA BAKMA",
+    "yil": 2025
+   },
+   {
+    "no": "200",
+    "sanatci": "Ozan Doğulu & Sıla",
+    "sarki": "Alain Delon",
+    "yil": 2010
+   },
+   {
+    "no": "201",
+    "sanatci": "Atiye",
+    "sarki": "Salla",
+    "yil": 2009
+   },
+   {
+    "no": "202",
+    "sanatci": "Feridun Düzağaç",
+    "sarki": "Alev Alev",
+    "yil": 2003
+   },
+   {
+    "no": "203",
+    "sanatci": "Gazapizm",
+    "sarki": "Heyecanı Yok",
+    "yil": 2017
+   },
+   {
+    "no": "204",
+    "sanatci": "Semicenk & Reynmen",
+    "sarki": "Yana Yana",
+    "yil": 2023
+   },
+   {
+    "no": "205",
+    "sanatci": "Işın Karaca",
+    "sarki": "Mandalinalar",
+    "yil": 2006
+   },
+   {
+    "no": "206",
+    "sanatci": "Barış Manço",
+    "sarki": "Ahmet Bey'in Ceketi",
+    "yil": 1983
+   },
+   {
+    "no": "207",
+    "sanatci": "Kenan Doğulu",
+    "sarki": "Yaparım Bilirsin",
+    "yil": 1993
+   },
+   {
+    "no": "208",
+    "sanatci": "Ajda Pekkan",
+    "sarki": "Sen Mutlu Ol",
+    "yil": 1981
+   },
+   {
+    "no": "209",
+    "sanatci": "Ebru Gündeş",
+    "sarki": "Sen Allah'ın Bir Lütfusun",
+    "yil": 1998
+   },
+   {
+    "no": "210",
+    "sanatci": "manifest",
+    "sarki": "Snap",
+    "yil": 2025
+   },
+   {
+    "no": "211",
+    "sanatci": "Norm Ender",
+    "sarki": "Mekanın Sahibi",
+    "yil": 2019
+   },
+   {
+    "no": "212",
+    "sanatci": "Harun Kolçak",
+    "sarki": "Gir Kanıma",
+    "yil": 1991
+   },
+   {
+    "no": "213",
+    "sanatci": "Ziynet Sali",
+    "sarki": "Amman Kuzum",
+    "yil": 2004
+   },
+   {
+    "no": "214",
+    "sanatci": "Can Ozan",
+    "sarki": "Toprak Yağmura",
+    "yil": 2018
+   },
+   {
+    "no": "215",
+    "sanatci": "Candan Erçetin",
+    "sarki": "Sevdim Sevilmedim",
+    "yil": 1996
+   },
+   {
+    "no": "216",
+    "sanatci": "Kenan Doğulu",
+    "sarki": "Çakkıdı",
+    "yil": 2006
+   },
+   {
+    "no": "217",
+    "sanatci": "Emre Altuğ",
+    "sarki": "Bu Kadar Mı?",
+    "yil": 2004
+   },
+   {
+    "no": "218",
+    "sanatci": "Badem",
+    "sarki": "Kalpsiz",
+    "yil": 2008
+   },
+   {
+    "no": "219",
+    "sanatci": "Ezhel",
+    "sarki": "Bul Beni",
+    "yil": 2021
+   },
+   {
+    "no": "220",
+    "sanatci": "Sıla",
+    "sarki": "Kenar Süsü",
+    "yil": 2007
+   },
+   {
+    "no": "221",
+    "sanatci": "Mert Demir",
+    "sarki": "Ateşe Düştüm",
+    "yil": 2023
+   },
+   {
+    "no": "222",
+    "sanatci": "MFÖ",
+    "sarki": "Sufi",
+    "yil": 1988
+   },
+   {
+    "no": "223",
+    "sanatci": "Tan Taşçı",
+    "sarki": "Sözümü Tutamadım",
+    "yil": 2007
+   },
+   {
+    "no": "224",
+    "sanatci": "Demet Akalın",
+    "sarki": "Afedersin",
+    "yil": 2006
+   },
+   {
+    "no": "225",
+    "sanatci": "Emel Sayın",
+    "sarki": "Kadehinde Zehir Olsa",
+    "yil": 1974
+   },
+   {
+    "no": "226",
+    "sanatci": "Cem Karaca",
+    "sarki": "Tamirci Çırağı",
+    "yil": 1975
+   },
+   {
+    "no": "227",
+    "sanatci": "Mustafa Sandal",
+    "sarki": "Araba",
+    "yil": 1996
+   },
+   {
+    "no": "228",
+    "sanatci": "Mustafa Sandal",
+    "sarki": "Suç Bende",
+    "yil": 1994
+   },
+   {
+    "no": "229",
+    "sanatci": "Serdar Ortaç",
+    "sarki": "Ben Adam Olmam",
+    "yil": 1996
+   },
+   {
+    "no": "230",
+    "sanatci": "Murat Göğebakan",
+    "sarki": "Yaralı",
+    "yil": 2004
+   },
+   {
+    "no": "231",
+    "sanatci": "Çelik",
+    "sarki": "Hercai",
+    "yil": 1995
+   },
+   {
+    "no": "232",
+    "sanatci": "Levent Yüksel",
+    "sarki": "Medcezir",
+    "yil": 1993
+   },
+   {
+    "no": "233",
+    "sanatci": "Selami Şahin",
+    "sarki": "Seni Sevmediğim Yalan",
+    "yil": 1994
+   },
+   {
+    "no": "234",
+    "sanatci": "Semicenk",
+    "sarki": "Sen Kaldın",
+    "yil": 2024
+   },
+   {
+    "no": "235",
+    "sanatci": "Zakkum",
+    "sarki": "Acıta Acıta",
+    "yil": 2013
+   },
+   {
+    "no": "236",
+    "sanatci": "Zeki Müren",
+    "sarki": "Gözlerin Doğuyor Gecelerime",
+    "yil": 1988
+   },
+   {
+    "no": "237",
+    "sanatci": "İbrahim Tatlıses",
+    "sarki": "Ölürsem Kabrime Gelme",
+    "yil": 1980
+   },
+   {
+    "no": "238",
+    "sanatci": "Hande Yener",
+    "sarki": "Acele Etme",
+    "yil": 2004
+   },
+   {
+    "no": "239",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Ya Bu İşler Ne",
+    "yil": 2017
+   },
+   {
+    "no": "240",
+    "sanatci": "Nil Karaibrahimgil",
+    "sarki": "Bu mudur?",
+    "yil": 2006
+   },
+   {
+    "no": "241",
+    "sanatci": "Hadise",
+    "sarki": "Aşk Kaç Beden Giyer?",
+    "yil": 2011
+   },
+   {
+    "no": "242",
+    "sanatci": "Erkin Koray",
+    "sarki": "Cemalım",
+    "yil": 1974
+   },
+   {
+    "no": "243",
+    "sanatci": "BLOK3",
+    "sarki": "AFFETMEM",
+    "yil": 2023
+   },
+   {
+    "no": "244",
+    "sanatci": "Ferdi Tayfur",
+    "sarki": "Bana Gerçekleri Söyle",
+    "yil": 1974
+   },
+   {
+    "no": "245",
+    "sanatci": "maNga",
+    "sarki": "Bir Kadın Çizeceksin",
+    "yil": 2004
+   },
+   {
+    "no": "246",
+    "sanatci": "Edip Akbayram",
+    "sarki": "Hasretinle Yandı Gönlüm",
+    "yil": 1982
+   },
+   {
+    "no": "247",
+    "sanatci": "Motive",
+    "sarki": "YIN YANG",
+    "yil": 2026
+   },
+   {
+    "no": "248",
+    "sanatci": "Zeynep Bastık",
+    "sarki": "Ara",
+    "yil": 2022
+   },
+   {
+    "no": "249",
+    "sanatci": "Pinhani",
+    "sarki": "Ne Güzel Güldün",
+    "yil": 2008
+   },
+   {
+    "no": "250",
+    "sanatci": "Serdar Ortaç",
+    "sarki": "Karabiberim",
+    "yil": 1994
+   },
+   {
+    "no": "251",
+    "sanatci": "İbrahim Tatlıses",
+    "sarki": "Ayağında Kundura",
+    "yil": 1975
+   },
+   {
+    "no": "252",
+    "sanatci": "Simge",
+    "sarki": "Yankı",
+    "yil": 2016
+   },
+   {
+    "no": "253",
+    "sanatci": "Orhan Gencebay",
+    "sarki": "Bırakın da Yaşayalım",
+    "yil": 1977
+   },
+   {
+    "no": "254",
+    "sanatci": "Sertab Erener",
+    "sarki": "Zor Kadın",
+    "yil": 1999
+   },
+   {
+    "no": "255",
+    "sanatci": "Aylin Aslım",
+    "sarki": "Senin Gibi",
+    "yil": 2000
+   },
+   {
+    "no": "256",
+    "sanatci": "Aleyna Tilki",
+    "sarki": "Sen Olsan Bari",
+    "yil": 2017
+   },
+   {
+    "no": "257",
+    "sanatci": "Sibel Can",
+    "sarki": "Padişah",
+    "yil": 1997
+   },
+   {
+    "no": "258",
+    "sanatci": "Nil Karaibrahimgil",
+    "sarki": "Peri",
+    "yil": 2006
+   },
+   {
+    "no": "259",
+    "sanatci": "İskender Doğan",
+    "sarki": "Kan ve Gül",
+    "yil": 1975
+   },
+   {
+    "no": "260",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Bir Derdim Var",
+    "yil": 2004
+   },
+   {
+    "no": "261",
+    "sanatci": "Gülşen",
+    "sarki": "Be Adam",
+    "yil": 1996
+   },
+   {
+    "no": "262",
+    "sanatci": "Ece Seçkin",
+    "sarki": "Aman Aman",
+    "yil": 2015
+   },
+   {
+    "no": "263",
+    "sanatci": "Yonca Evcimik",
+    "sarki": "Bandıra Bandıra",
+    "yil": 1994
+   },
+   {
+    "no": "264",
+    "sanatci": "Model",
+    "sarki": "Değmesin Ellerimiz",
+    "yil": 2011
+   },
+   {
+    "no": "265",
+    "sanatci": "Madrigal",
+    "sarki": "Seni Dert Etmeler",
+    "yil": 2020
+   },
+   {
+    "no": "266",
+    "sanatci": "Burak Kut",
+    "sarki": "Yaşandı Bitti",
+    "yil": 1995
+   },
+   {
+    "no": "267",
+    "sanatci": "Nalan",
+    "sarki": "Hadi Yarim",
+    "yil": 1995
+   },
+   {
+    "no": "268",
+    "sanatci": "Mahsun Kırmızıgül",
+    "sarki": "Belalım",
+    "yil": 1998
+   },
+   {
+    "no": "269",
+    "sanatci": "Yaşar",
+    "sarki": "Divane",
+    "yil": 1996
+   },
+   {
+    "no": "270",
+    "sanatci": "Edis",
+    "sarki": "Martılar",
+    "yil": 2021
+   },
+   {
+    "no": "271",
+    "sanatci": "Aşkın Nur Yengi",
+    "sarki": "Yalancı Bahar",
+    "yil": 2002
+   },
+   {
+    "no": "272",
+    "sanatci": "Derya Uluğ",
+    "sarki": "Okyanus",
+    "yil": 2016
+   },
+   {
+    "no": "273",
+    "sanatci": "Cem Karaca",
+    "sarki": "Yoksulluk Kader Olamaz",
+    "yil": 1977
+   },
+   {
+    "no": "274",
+    "sanatci": "Sefo",
+    "sarki": "Bilmem Mi?",
+    "yil": 2021
+   },
+   {
+    "no": "275",
+    "sanatci": "Semicenk & Doğu Swag",
+    "sarki": "Pişman Değilim",
+    "yil": 2023
+   },
+   {
+    "no": "276",
+    "sanatci": "İrem Derici",
+    "sarki": "Kalbimin Tek Sahibine",
+    "yil": 2014
+   },
+   {
+    "no": "277",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Sigara",
+    "yil": 2001
+   },
+   {
+    "no": "278",
+    "sanatci": "Zeynep Bastık",
+    "sarki": "Her Mevsim Yazım",
+    "yil": 2020
+   },
+   {
+    "no": "279",
+    "sanatci": "Ezhel",
+    "sarki": "Felaket",
+    "yil": 2019
+   },
+   {
+    "no": "280",
+    "sanatci": "MFÖ",
+    "sarki": "Ali Desidero",
+    "yil": 1990
+   },
+   {
+    "no": "281",
+    "sanatci": "Edip Akbayram",
+    "sarki": "Aldırma Gönül",
+    "yil": 1977
+   },
+   {
+    "no": "282",
+    "sanatci": "Mirkelam",
+    "sarki": "Her Gece",
+    "yil": 1995
+   },
+   {
+    "no": "283",
+    "sanatci": "Yüzyüzeyken Konuşuruz",
+    "sarki": "Dinle Beni Bi'",
+    "yil": 2018
+   },
+   {
+    "no": "284",
+    "sanatci": "Erol Evgin",
+    "sarki": "Sevdan Olmasa",
+    "yil": 1976
+   },
+   {
+    "no": "285",
+    "sanatci": "Zerrin Özer",
+    "sarki": "Basit Numaralar",
+    "yil": 2023
+   },
+   {
+    "no": "286",
+    "sanatci": "İzel & Çelik & Ercan",
+    "sarki": "Dönmelisin",
+    "yil": 1991
+   },
+   {
+    "no": "287",
+    "sanatci": "Ferdi Tayfur",
+    "sarki": "Çeşme",
+    "yil": 1975
+   },
+   {
+    "no": "288",
+    "sanatci": "Cem Adrian",
+    "sarki": "Sen Benim Şarkılarımsın",
+    "yil": 2018
+   },
+   {
+    "no": "289",
+    "sanatci": "Hakan Peker",
+    "sarki": "Karam",
+    "yil": 2000
+   },
+   {
+    "no": "290",
+    "sanatci": "Bergen",
+    "sarki": "Acıların Kadını",
+    "yil": 1986
+   },
+   {
+    "no": "291",
+    "sanatci": "Kenan Doğulu",
+    "sarki": "Shake It Up Şekerim",
+    "yil": 2007
+   },
+   {
+    "no": "292",
+    "sanatci": "Yeşim Salkım",
+    "sarki": "Hiç Keyfim Yok",
+    "yil": 1994
+   },
+   {
+    "no": "293",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Nereye Böyle?",
+    "yil": 2003
+   },
+   {
+    "no": "294",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Cambaz",
+    "yil": 2004
+   },
+   {
+    "no": "295",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Dillere Düşeceğiz Seninle",
+    "yil": 1994
+   },
+   {
+    "no": "296",
+    "sanatci": "Kayahan",
+    "sarki": "Yemin Ettim",
+    "yil": 1991
+   },
+   {
+    "no": "297",
+    "sanatci": "cakal",
+    "sarki": "İmdat",
+    "yil": 2022
+   },
+   {
+    "no": "298",
+    "sanatci": "Hande Yener",
+    "sarki": "Romeo",
+    "yil": 2007
+   },
+   {
+    "no": "299",
+    "sanatci": "Tarkan",
+    "sarki": "Kuzu Kuzu",
+    "yil": 2001
+   },
+   {
+    "no": "300",
+    "sanatci": "Kamuran Akkor",
+    "sarki": "Bir Teselli Ver",
+    "yil": 1975
+   }
+  ]
+ },
+ "2": {
+  "ad": "Türkçe Rock",
+  "sarkilar": [
+   {
+    "no": "001",
+    "sanatci": "Mavi Sakal",
+    "sarki": "İki Yol",
+    "yil": 1997
+   },
+   {
+    "no": "002",
+    "sanatci": "Barış Manço",
+    "sarki": "Gülpembe",
+    "yil": 1981
+   },
+   {
+    "no": "003",
+    "sanatci": "Duman",
+    "sarki": "Her Şeyi Yak",
+    "yil": 2002
+   },
+   {
+    "no": "004",
+    "sanatci": "Pinhani",
+    "sarki": "Beni Al",
+    "yil": 2006
+   },
+   {
+    "no": "005",
+    "sanatci": "Cem Karaca & Apaşlar",
+    "sarki": "Bu Son Olsun",
+    "yil": 1969
+   },
+   {
+    "no": "006",
+    "sanatci": "Cem Karaca",
+    "sarki": "Hasret",
+    "yil": 1980
+   },
+   {
+    "no": "007",
+    "sanatci": "Cem Karaca",
+    "sarki": "Bindik Bir Alamete",
+    "yil": 1999
+   },
+   {
+    "no": "008",
+    "sanatci": "Teoman",
+    "sarki": "Gemiler",
+    "yil": 1998
+   },
+   {
+    "no": "009",
+    "sanatci": "Cem Karaca & Dervişan",
+    "sarki": "Mutlaka Yavrum",
+    "yil": 1975
+   },
+   {
+    "no": "010",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Bu Aşk Fazla Sana",
+    "yil": 1996
+   },
+   {
+    "no": "011",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Günebakan",
+    "yil": 1986
+   },
+   {
+    "no": "012",
+    "sanatci": "Haluk Levent",
+    "sarki": "Yollarda Bulurum Seni",
+    "yil": 1993
+   },
+   {
+    "no": "013",
+    "sanatci": "maNga",
+    "sarki": "Fly to Stay Alive",
+    "yil": 2010
+   },
+   {
+    "no": "014",
+    "sanatci": "Dedublüman",
+    "sarki": "Belki",
+    "yil": 2022
+   },
+   {
+    "no": "015",
+    "sanatci": "Athena",
+    "sarki": "Geberiyorum",
+    "yil": 2017
+   },
+   {
+    "no": "016",
+    "sanatci": "Cem Karaca",
+    "sarki": "Bekle Beni",
+    "yil": 1982
+   },
+   {
+    "no": "017",
+    "sanatci": "Model",
+    "sarki": "Pembe Mezarlık",
+    "yil": 2011
+   },
+   {
+    "no": "018",
+    "sanatci": "Teoman",
+    "sarki": "En Güzel Hikayem",
+    "yil": 2004
+   },
+   {
+    "no": "019",
+    "sanatci": "Evdeki Saat",
+    "sarki": "Uzunlar",
+    "yil": 2020
+   },
+   {
+    "no": "020",
+    "sanatci": "Teoman",
+    "sarki": "Renkli Rüyalar Oteli",
+    "yil": 2006
+   },
+   {
+    "no": "021",
+    "sanatci": "Gripin",
+    "sarki": "Elalem",
+    "yil": 2004
+   },
+   {
+    "no": "022",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Araf",
+    "yil": 2010
+   },
+   {
+    "no": "023",
+    "sanatci": "MFÖ",
+    "sarki": "Aşkın Kenarından",
+    "yil": 2017
+   },
+   {
+    "no": "024",
+    "sanatci": "Teoman",
+    "sarki": "Aşk Kırıntıları",
+    "yil": 2006
+   },
+   {
+    "no": "025",
+    "sanatci": "Haluk Levent",
+    "sarki": "Vefasız",
+    "yil": 1997
+   },
+   {
+    "no": "026",
+    "sanatci": "Teoman",
+    "sarki": "Gönülçelen",
+    "yil": 2001
+   },
+   {
+    "no": "027",
+    "sanatci": "MFÖ",
+    "sarki": "Vak the Rock",
+    "yil": 1986
+   },
+   {
+    "no": "028",
+    "sanatci": "MFÖ",
+    "sarki": "Mazeretim Var Asabiyim Ben",
+    "yil": 1995
+   },
+   {
+    "no": "029",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Anlatamıyorum",
+    "yil": 2016
+   },
+   {
+    "no": "030",
+    "sanatci": "maNga",
+    "sarki": "Dünyanın Sonuna Doğmuşum",
+    "yil": 2009
+   },
+   {
+    "no": "031",
+    "sanatci": "Erkin Koray",
+    "sarki": "Gaddar",
+    "yil": 1986
+   },
+   {
+    "no": "032",
+    "sanatci": "Haluk Levent",
+    "sarki": "Elfida",
+    "yil": 2006
+   },
+   {
+    "no": "033",
+    "sanatci": "Teoman",
+    "sarki": "Senden Önce Senden Sonra",
+    "yil": 2003
+   },
+   {
+    "no": "034",
+    "sanatci": "maNga",
+    "sarki": "Süper Güçlerimiz Var",
+    "yil": 2019
+   },
+   {
+    "no": "035",
+    "sanatci": "Cem Adrian & Mark Eliyahu",
+    "sarki": "Derinlerde",
+    "yil": 2021
+   },
+   {
+    "no": "036",
+    "sanatci": "Teoman",
+    "sarki": "Kırılganlar Kralı",
+    "yil": 2025
+   },
+   {
+    "no": "037",
+    "sanatci": "MFÖ",
+    "sarki": "Peki Peki Anladık",
+    "yil": 1985
+   },
+   {
+    "no": "038",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Belki",
+    "yil": 2017
+   },
+   {
+    "no": "039",
+    "sanatci": "maNga",
+    "sarki": "Zor",
+    "yil": 2020
+   },
+   {
+    "no": "040",
+    "sanatci": "Cem Karaca & Dervişan",
+    "sarki": "Mor Perşembe",
+    "yil": 1977
+   },
+   {
+    "no": "041",
+    "sanatci": "MFÖ",
+    "sarki": "Güllerin İçinden",
+    "yil": 1984
+   },
+   {
+    "no": "042",
+    "sanatci": "Pinhani",
+    "sarki": "Üzülmeyelim",
+    "yil": 2019
+   },
+   {
+    "no": "043",
+    "sanatci": "Haluk Levent",
+    "sarki": "Ankara",
+    "yil": 1993
+   },
+   {
+    "no": "044",
+    "sanatci": "Adamlar",
+    "sarki": "Koca Yaşlı Şişko Dünya",
+    "yil": 2014
+   },
+   {
+    "no": "045",
+    "sanatci": "Gripin",
+    "sarki": "Durma Yağmur Durma",
+    "yil": 2010
+   },
+   {
+    "no": "046",
+    "sanatci": "MFÖ",
+    "sarki": "Diday Diday Day",
+    "yil": 1985
+   },
+   {
+    "no": "047",
+    "sanatci": "Gripin",
+    "sarki": "Böyle Kahpedir Dünya",
+    "yil": 2007
+   },
+   {
+    "no": "048",
+    "sanatci": "Büyük Ev Ablukada",
+    "sarki": "Hoşçakal Kadar",
+    "yil": 2017
+   },
+   {
+    "no": "049",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Hiç İyi Değilim",
+    "yil": 2022
+   },
+   {
+    "no": "050",
+    "sanatci": "Pinhani",
+    "sarki": "Dön Bak Dünyaya",
+    "yil": 2006
+   },
+   {
+    "no": "051",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Gözlerimin Etrafındaki Çizgiler",
+    "yil": 2003
+   },
+   {
+    "no": "052",
+    "sanatci": "Barış Manço",
+    "sarki": "Kol Düğmeleri",
+    "yil": 1967
+   },
+   {
+    "no": "053",
+    "sanatci": "Duman",
+    "sarki": "Köprüaltı",
+    "yil": 1999
+   },
+   {
+    "no": "054",
+    "sanatci": "Duman",
+    "sarki": "Yürek",
+    "yil": 2013
+   },
+   {
+    "no": "055",
+    "sanatci": "Zakkum",
+    "sarki": "Anason",
+    "yil": 2011
+   },
+   {
+    "no": "056",
+    "sanatci": "MFÖ",
+    "sarki": "Sakın Gelme",
+    "yil": 1995
+   },
+   {
+    "no": "057",
+    "sanatci": "Yüzyüzeyken Konuşuruz",
+    "sarki": "Kazılı Kuyum",
+    "yil": 2020
+   },
+   {
+    "no": "058",
+    "sanatci": "Gripin",
+    "sarki": "Sana Ne Bundan",
+    "yil": 2007
+   },
+   {
+    "no": "059",
+    "sanatci": "Mavi Sakal",
+    "sarki": "Kan Kokusu",
+    "yil": 1998
+   },
+   {
+    "no": "060",
+    "sanatci": "Cem Karaca & Kardaşlar",
+    "sarki": "Tatlı Dillim",
+    "yil": 1971
+   },
+   {
+    "no": "061",
+    "sanatci": "Pinhani",
+    "sarki": "Hikayeler Tükendi",
+    "yil": 2020
+   },
+   {
+    "no": "062",
+    "sanatci": "Barış Manço & Kurtalan Ekspres",
+    "sarki": "Gönül Dağı",
+    "yil": 1973
+   },
+   {
+    "no": "063",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Neyin Nesi",
+    "yil": 2020
+   },
+   {
+    "no": "064",
+    "sanatci": "Gripin",
+    "sarki": "Karışmasın Kimseler",
+    "yil": 2004
+   },
+   {
+    "no": "065",
+    "sanatci": "Duman",
+    "sarki": "Oje",
+    "yil": 2002
+   },
+   {
+    "no": "066",
+    "sanatci": "manifest & Ajda Pekkan",
+    "sarki": "Hileli",
+    "yil": 2026
+   },
+   {
+    "no": "067",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Deli",
+    "yil": 2008
+   },
+   {
+    "no": "068",
+    "sanatci": "Haluk Levent",
+    "sarki": "Mektup",
+    "yil": 1997
+   },
+   {
+    "no": "069",
+    "sanatci": "Zülfü Livaneli",
+    "sarki": "Mapushane",
+    "yil": 1977
+   },
+   {
+    "no": "070",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Deli Kızım Uyan",
+    "yil": 1996
+   },
+   {
+    "no": "071",
+    "sanatci": "Teoman",
+    "sarki": "Ne Ekmek Ne de Su",
+    "yil": 1996
+   },
+   {
+    "no": "072",
+    "sanatci": "Teoman",
+    "sarki": "N'apim Tabiatım Böyle",
+    "yil": 2015
+   },
+   {
+    "no": "073",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Aşk Nereye Kadar",
+    "yil": 1991
+   },
+   {
+    "no": "074",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Fırtına",
+    "yil": 1996
+   },
+   {
+    "no": "075",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Gidelim Buralardan",
+    "yil": 1995
+   },
+   {
+    "no": "076",
+    "sanatci": "Kalben",
+    "sarki": "Sadece",
+    "yil": 2016
+   },
+   {
+    "no": "077",
+    "sanatci": "Duman",
+    "sarki": "Öyle Dertli",
+    "yil": 2013
+   },
+   {
+    "no": "078",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Oyunbozan",
+    "yil": 2012
+   },
+   {
+    "no": "079",
+    "sanatci": "Duman",
+    "sarki": "Seni Kendime Sakladım",
+    "yil": 2005
+   },
+   {
+    "no": "080",
+    "sanatci": "Cem Karaca",
+    "sarki": "Islak Islak",
+    "yil": 1992
+   },
+   {
+    "no": "081",
+    "sanatci": "Duman",
+    "sarki": "Kufi",
+    "yil": 2024
+   },
+   {
+    "no": "082",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Vazgeçtim Dünyadan",
+    "yil": 1996
+   },
+   {
+    "no": "083",
+    "sanatci": "Barış Manço",
+    "sarki": "Dağlar Dağlar",
+    "yil": 1970
+   },
+   {
+    "no": "084",
+    "sanatci": "Cem Adrian",
+    "sarki": "İlk ve Son Kez",
+    "yil": 2015
+   },
+   {
+    "no": "085",
+    "sanatci": "Barış Manço",
+    "sarki": "Unutamadım",
+    "yil": 1986
+   },
+   {
+    "no": "086",
+    "sanatci": "Teoman",
+    "sarki": "Paramparça",
+    "yil": 2000
+   },
+   {
+    "no": "087",
+    "sanatci": "Adamlar",
+    "sarki": "Acının İlacı",
+    "yil": 2016
+   },
+   {
+    "no": "088",
+    "sanatci": "maNga",
+    "sarki": "Hint Kumaşı",
+    "yil": 2014
+   },
+   {
+    "no": "089",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Telgrafın Telleri",
+    "yil": 1994
+   },
+   {
+    "no": "090",
+    "sanatci": "Teoman",
+    "sarki": "İstanbul'da Sonbahar",
+    "yil": 2001
+   },
+   {
+    "no": "091",
+    "sanatci": "Emre Aydın",
+    "sarki": "Afili Yalnızlık",
+    "yil": 2006
+   },
+   {
+    "no": "092",
+    "sanatci": "maNga",
+    "sarki": "Fazla Aşkı Olan Var Mı?",
+    "yil": 2014
+   },
+   {
+    "no": "093",
+    "sanatci": "maNga",
+    "sarki": "Kal Yanımda",
+    "yil": 2004
+   },
+   {
+    "no": "094",
+    "sanatci": "Gripin",
+    "sarki": "Yalnızlığın Çaresini Bulmuşlar",
+    "yil": 2012
+   },
+   {
+    "no": "095",
+    "sanatci": "Ben Fero",
+    "sarki": "Biladerim İçin",
+    "yil": 2019
+   },
+   {
+    "no": "096",
+    "sanatci": "Kazım Koyuncu",
+    "sarki": "Gelevera Deresi",
+    "yil": 2004
+   },
+   {
+    "no": "097",
+    "sanatci": "Erkin Koray",
+    "sarki": "Öyle Bir Geçer Zaman Ki",
+    "yil": 1982
+   },
+   {
+    "no": "098",
+    "sanatci": "Göksel",
+    "sarki": "Depresyondayım",
+    "yil": 2001
+   },
+   {
+    "no": "099",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Yalnız Şarkı",
+    "yil": 1996
+   },
+   {
+    "no": "100",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Uyan",
+    "yil": 2004
+   },
+   {
+    "no": "101",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Can Kırıkları",
+    "yil": 2005
+   },
+   {
+    "no": "102",
+    "sanatci": "Athena",
+    "sarki": "Tam Zamanı Şimdi",
+    "yil": 2000
+   },
+   {
+    "no": "103",
+    "sanatci": "Haluk Levent",
+    "sarki": "Deli Gönlüm",
+    "yil": 1998
+   },
+   {
+    "no": "104",
+    "sanatci": "Cem Karaca & Dervişan",
+    "sarki": "Parka",
+    "yil": 1976
+   },
+   {
+    "no": "105",
+    "sanatci": "Sertab Erener",
+    "sarki": "Sevdam Ağlıyor",
+    "yil": 1994
+   },
+   {
+    "no": "106",
+    "sanatci": "Büyük Ev Ablukada",
+    "sarki": "Güneş Yerinde",
+    "yil": 2017
+   },
+   {
+    "no": "107",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Kalbim Mezar",
+    "yil": 2013
+   },
+   {
+    "no": "108",
+    "sanatci": "Gripin",
+    "sarki": "Sen Gidiyorsun",
+    "yil": 2010
+   },
+   {
+    "no": "109",
+    "sanatci": "Athena",
+    "sarki": "Holigan",
+    "yil": 1998
+   },
+   {
+    "no": "110",
+    "sanatci": "Cem Karaca",
+    "sarki": "Resimdeki Gözyaşları",
+    "yil": 1968
+   },
+   {
+    "no": "111",
+    "sanatci": "Fikret Kızılok",
+    "sarki": "Bu Kalp Seni Unutur mu",
+    "yil": 1990
+   },
+   {
+    "no": "112",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Aşk Yeniden",
+    "yil": 1992
+   },
+   {
+    "no": "113",
+    "sanatci": "Ayna",
+    "sarki": "Gittiğin Yağmurla Gel",
+    "yil": 1997
+   },
+   {
+    "no": "114",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Geceler Kara Tren",
+    "yil": 1994
+   },
+   {
+    "no": "115",
+    "sanatci": "Bulutsuzluk Özlemi",
+    "sarki": "Sözlerimi Geri Alamam",
+    "yil": 1989
+   },
+   {
+    "no": "116",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Sen Beni Öldürüyorsun",
+    "yil": 1995
+   },
+   {
+    "no": "117",
+    "sanatci": "Yeni Türkü",
+    "sarki": "Maskeli Balo",
+    "yil": 1983
+   },
+   {
+    "no": "118",
+    "sanatci": "Ezginin Günlüğü",
+    "sarki": "Mutlu Olmak Varken",
+    "yil": 1997
+   },
+   {
+    "no": "119",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Kaçar Gider",
+    "yil": 2020
+   },
+   {
+    "no": "120",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Başkaldırıyorum",
+    "yil": 1988
+   },
+   {
+    "no": "121",
+    "sanatci": "Model",
+    "sarki": "Buzdan Şato",
+    "yil": 2011
+   },
+   {
+    "no": "122",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Aşk İçinde",
+    "yil": 2004
+   },
+   {
+    "no": "123",
+    "sanatci": "Athena",
+    "sarki": "Geblo",
+    "yil": 2016
+   },
+   {
+    "no": "124",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Bu Şarkılar Adam Olmaz",
+    "yil": 1994
+   },
+   {
+    "no": "125",
+    "sanatci": "Cem Karaca",
+    "sarki": "Herkes Gibisin",
+    "yil": 1992
+   },
+   {
+    "no": "126",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Küçük Sevgilim",
+    "yil": 2006
+   },
+   {
+    "no": "127",
+    "sanatci": "MFÖ",
+    "sarki": "Ele Güne Karşı Yapayalnız",
+    "yil": 1984
+   },
+   {
+    "no": "128",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Sana Bu Kadar Uzakken",
+    "yil": 2022
+   },
+   {
+    "no": "129",
+    "sanatci": "Emir Can İğrek",
+    "sarki": "Nalan",
+    "yil": 2019
+   },
+   {
+    "no": "130",
+    "sanatci": "Duman",
+    "sarki": "Dibine Kadar",
+    "yil": 2009
+   },
+   {
+    "no": "131",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Bir Bildiğin Vardır",
+    "yil": 2022
+   },
+   {
+    "no": "132",
+    "sanatci": "KÖFN",
+    "sarki": "Bi' Tek Ben Anlarım",
+    "yil": 2022
+   },
+   {
+    "no": "133",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Bu Su Hiç Durmaz",
+    "yil": 1991
+   },
+   {
+    "no": "134",
+    "sanatci": "Cem Karaca & Dervişan",
+    "sarki": "Bir Öğretmene Ağıt",
+    "yil": 1977
+   },
+   {
+    "no": "135",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Karanlık",
+    "yil": 2019
+   },
+   {
+    "no": "136",
+    "sanatci": "Can Bonomo",
+    "sarki": "Yine Karşılaşırsak",
+    "yil": 2020
+   },
+   {
+    "no": "137",
+    "sanatci": "Grup Seksendört",
+    "sarki": "Şimdi Hayat",
+    "yil": 2011
+   },
+   {
+    "no": "138",
+    "sanatci": "Kalben",
+    "sarki": "Doya Doya",
+    "yil": 2016
+   },
+   {
+    "no": "139",
+    "sanatci": "Ümit Besen",
+    "sarki": "Nikah Masası",
+    "yil": 1982
+   },
+   {
+    "no": "140",
+    "sanatci": "maNga",
+    "sarki": "Uzun İnce Bir Yoldayım",
+    "yil": 2023
+   },
+   {
+    "no": "141",
+    "sanatci": "Ezginin Günlüğü",
+    "sarki": "Düşler Sokağı",
+    "yil": 1994
+   },
+   {
+    "no": "142",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Ağlama Gönlüm",
+    "yil": 1995
+   },
+   {
+    "no": "143",
+    "sanatci": "Haluk Levent",
+    "sarki": "Anlasana",
+    "yil": 1997
+   },
+   {
+    "no": "144",
+    "sanatci": "Haluk Levent",
+    "sarki": "Ayrılık",
+    "yil": 1998
+   },
+   {
+    "no": "145",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Re",
+    "yil": 2004
+   },
+   {
+    "no": "146",
+    "sanatci": "Melike Şahin",
+    "sarki": "Öpmem Lazım",
+    "yil": 2021
+   },
+   {
+    "no": "147",
+    "sanatci": "Bulutsuzluk Özlemi",
+    "sarki": "Yine Düştük Yollara",
+    "yil": 1998
+   },
+   {
+    "no": "148",
+    "sanatci": "Haramiler",
+    "sarki": "Alın Yazısı",
+    "yil": 1998
+   },
+   {
+    "no": "149",
+    "sanatci": "Barış Manço",
+    "sarki": "Yeni Bir Gün",
+    "yil": 1979
+   },
+   {
+    "no": "150",
+    "sanatci": "Barış Manço",
+    "sarki": "Gibi Gibi",
+    "yil": 1985
+   },
+   {
+    "no": "151",
+    "sanatci": "Athena",
+    "sarki": "Öpücük",
+    "yil": 2002
+   },
+   {
+    "no": "152",
+    "sanatci": "Moğollar",
+    "sarki": "Issızlığın Ortasında",
+    "yil": 1994
+   },
+   {
+    "no": "153",
+    "sanatci": "Era7capone & Poizi & SN",
+    "sarki": "Sonbahar",
+    "yil": 2025
+   },
+   {
+    "no": "154",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Öyle Kolaysa",
+    "yil": 2018
+   },
+   {
+    "no": "155",
+    "sanatci": "İkiye On Kala",
+    "sarki": "Kafamda Kentsel Dönüşümler",
+    "yil": 2020
+   },
+   {
+    "no": "156",
+    "sanatci": "Teoman",
+    "sarki": "Kupa Kızı ve Sinek Valesi",
+    "yil": 2003
+   },
+   {
+    "no": "157",
+    "sanatci": "Teoman",
+    "sarki": "Yaz Yanığı (2020 Model)",
+    "yil": 2020
+   },
+   {
+    "no": "158",
+    "sanatci": "Mavi Sakal",
+    "sarki": "Çektir Git",
+    "yil": 1992
+   },
+   {
+    "no": "159",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Okyanus",
+    "yil": 2005
+   },
+   {
+    "no": "160",
+    "sanatci": "Cem Karaca",
+    "sarki": "Töre",
+    "yil": 1988
+   },
+   {
+    "no": "161",
+    "sanatci": "Kargo",
+    "sarki": "Yıldızların Altında",
+    "yil": 2005
+   },
+   {
+    "no": "162",
+    "sanatci": "Ezhel",
+    "sarki": "Bana Ne Bu Sevdalardan",
+    "yil": 2026
+   },
+   {
+    "no": "163",
+    "sanatci": "Teoman",
+    "sarki": "İki Çocuk",
+    "yil": 2006
+   },
+   {
+    "no": "164",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Şarkılar Yalan Söylemez",
+    "yil": 2018
+   },
+   {
+    "no": "165",
+    "sanatci": "Erkin Koray",
+    "sarki": "Çukulatam",
+    "yil": 1987
+   },
+   {
+    "no": "166",
+    "sanatci": "Duman",
+    "sarki": "Nerde Benim Kafam",
+    "yil": 2024
+   },
+   {
+    "no": "167",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Ağladıkça",
+    "yil": 1994
+   },
+   {
+    "no": "168",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Benimle Oynar mısın",
+    "yil": 1974
+   },
+   {
+    "no": "169",
+    "sanatci": "Emre Aydın",
+    "sarki": "Git",
+    "yil": 2006
+   },
+   {
+    "no": "170",
+    "sanatci": "Göksel",
+    "sarki": "Allı Pullu",
+    "yil": 2003
+   },
+   {
+    "no": "171",
+    "sanatci": "Haluk Levent",
+    "sarki": "Nerelerdesin",
+    "yil": 1996
+   },
+   {
+    "no": "172",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Yapma N'olursun",
+    "yil": 2015
+   },
+   {
+    "no": "173",
+    "sanatci": "Duman",
+    "sarki": "İçimde Aşk Var",
+    "yil": 2024
+   },
+   {
+    "no": "174",
+    "sanatci": "maNga",
+    "sarki": "Kırıla Kırıla",
+    "yil": 2021
+   },
+   {
+    "no": "175",
+    "sanatci": "Kargo",
+    "sarki": "Renklerin İçinde",
+    "yil": 2000
+   },
+   {
+    "no": "176",
+    "sanatci": "Erkin Koray",
+    "sarki": "Ay Bir Tane",
+    "yil": 1982
+   },
+   {
+    "no": "177",
+    "sanatci": "Edip Akbayram",
+    "sarki": "Türküler Yanmaz",
+    "yil": 1994
+   },
+   {
+    "no": "178",
+    "sanatci": "Erkin Koray",
+    "sarki": "Ankara Sokakları",
+    "yil": 1982
+   },
+   {
+    "no": "179",
+    "sanatci": "Gripin",
+    "sarki": "Nasılım Biliyor musun?",
+    "yil": 2017
+   },
+   {
+    "no": "180",
+    "sanatci": "Adamlar",
+    "sarki": "Bi Öyle Bi Böyle",
+    "yil": 2014
+   },
+   {
+    "no": "181",
+    "sanatci": "Pinhani",
+    "sarki": "Kendinden Usandırma",
+    "yil": 2018
+   },
+   {
+    "no": "182",
+    "sanatci": "Hayko Cepkin",
+    "sarki": "Fırtınam",
+    "yil": 2005
+   },
+   {
+    "no": "183",
+    "sanatci": "Duman",
+    "sarki": "Kamikaze",
+    "yil": 2024
+   },
+   {
+    "no": "184",
+    "sanatci": "Selda Bağcan",
+    "sarki": "Yaz Gazeteci Yaz",
+    "yil": 1976
+   },
+   {
+    "no": "185",
+    "sanatci": "maNga",
+    "sarki": "We Could Be the Same",
+    "yil": 2010
+   },
+   {
+    "no": "186",
+    "sanatci": "mor ve ötesi & Şebnem Ferah",
+    "sarki": "Yardım Et",
+    "yil": 2004
+   },
+   {
+    "no": "187",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Öylece Durdun",
+    "yil": 2021
+   },
+   {
+    "no": "188",
+    "sanatci": "Kargo",
+    "sarki": "Şairin Elinde",
+    "yil": 1997
+   },
+   {
+    "no": "189",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Sevda Çiçeği",
+    "yil": 2004
+   },
+   {
+    "no": "190",
+    "sanatci": "Adamlar",
+    "sarki": "Zombi",
+    "yil": 2019
+   },
+   {
+    "no": "191",
+    "sanatci": "Duman",
+    "sarki": "Bu Akşam",
+    "yil": 2002
+   },
+   {
+    "no": "192",
+    "sanatci": "Yüksek Sadakat",
+    "sarki": "Belki Üstümüzden Bir Kuş Geçer",
+    "yil": 2005
+   },
+   {
+    "no": "193",
+    "sanatci": "BLOK3 & Ati242",
+    "sarki": "Keşke",
+    "yil": 2025
+   },
+   {
+    "no": "194",
+    "sanatci": "Duman",
+    "sarki": "Senden Daha Güzel",
+    "yil": 2009
+   },
+   {
+    "no": "195",
+    "sanatci": "Erkin Koray",
+    "sarki": "Ceylan",
+    "yil": 1985
+   },
+   {
+    "no": "196",
+    "sanatci": "Edip Akbayram & Dostlar",
+    "sarki": "Eşkiya Dünyaya Hükümdar Olmaz",
+    "yil": 1979
+   },
+   {
+    "no": "197",
+    "sanatci": "Teoman",
+    "sarki": "Onyedi",
+    "yil": 2000
+   },
+   {
+    "no": "198",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Antidepresan",
+    "yil": 2022
+   },
+   {
+    "no": "199",
+    "sanatci": "BLOK3",
+    "sarki": "KUSURA BAKMA",
+    "yil": 2025
+   },
+   {
+    "no": "200",
+    "sanatci": "Gripin",
+    "sarki": "Sal Sensizliği Üstüme",
+    "yil": 2010
+   },
+   {
+    "no": "201",
+    "sanatci": "maNga",
+    "sarki": "Cevapsız Sorular",
+    "yil": 2009
+   },
+   {
+    "no": "202",
+    "sanatci": "Feridun Düzağaç",
+    "sarki": "Alev Alev",
+    "yil": 2003
+   },
+   {
+    "no": "203",
+    "sanatci": "Can Bonomo",
+    "sarki": "Kal Bugün",
+    "yil": 2017
+   },
+   {
+    "no": "204",
+    "sanatci": "Teoman",
+    "sarki": "Nevrozumun Zindanı",
+    "yil": 2023
+   },
+   {
+    "no": "205",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Şirket",
+    "yil": 2006
+   },
+   {
+    "no": "206",
+    "sanatci": "Barış Manço",
+    "sarki": "Ahmet Bey'in Ceketi",
+    "yil": 1983
+   },
+   {
+    "no": "207",
+    "sanatci": "Mavi Sakal",
+    "sarki": "Şaşkın",
+    "yil": 1993
+   },
+   {
+    "no": "208",
+    "sanatci": "Barış Manço",
+    "sarki": "Dönence",
+    "yil": 1981
+   },
+   {
+    "no": "209",
+    "sanatci": "Athena",
+    "sarki": "Senden Benden Bizden",
+    "yil": 1998
+   },
+   {
+    "no": "210",
+    "sanatci": "manifest",
+    "sarki": "Snap",
+    "yil": 2025
+   },
+   {
+    "no": "211",
+    "sanatci": "Fatma Turgut",
+    "sarki": "Bir Varmış Bir Yokmuş",
+    "yil": 2019
+   },
+   {
+    "no": "212",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Kızıma Mektup",
+    "yil": 1991
+   },
+   {
+    "no": "213",
+    "sanatci": "maNga",
+    "sarki": "Bitti Rüya",
+    "yil": 2004
+   },
+   {
+    "no": "214",
+    "sanatci": "Can Ozan",
+    "sarki": "Toprak Yağmura",
+    "yil": 2018
+   },
+   {
+    "no": "215",
+    "sanatci": "Teoman",
+    "sarki": "Papatya",
+    "yil": 1996
+   },
+   {
+    "no": "216",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Ayıp Olmaz Mı?",
+    "yil": 2006
+   },
+   {
+    "no": "217",
+    "sanatci": "maNga",
+    "sarki": "Yalan",
+    "yil": 2004
+   },
+   {
+    "no": "218",
+    "sanatci": "mor ve ötesi",
+    "sarki": "İddia",
+    "yil": 2008
+   },
+   {
+    "no": "219",
+    "sanatci": "Dolu Kadehi Ters Tut & Dilan Balkay",
+    "sarki": "Zor",
+    "yil": 2021
+   },
+   {
+    "no": "220",
+    "sanatci": "Gripin",
+    "sarki": "Olduğu Kadar",
+    "yil": 2007
+   },
+   {
+    "no": "221",
+    "sanatci": "Dolu Kadehi Ters Tut",
+    "sarki": "Ölüm Dansı",
+    "yil": 2023
+   },
+   {
+    "no": "222",
+    "sanatci": "MFÖ",
+    "sarki": "Sufi",
+    "yil": 1988
+   },
+   {
+    "no": "223",
+    "sanatci": "Gripin & Emre Aydın",
+    "sarki": "Sensiz İstanbul'a Düşmanım",
+    "yil": 2007
+   },
+   {
+    "no": "224",
+    "sanatci": "maNga",
+    "sarki": "Kandırma Kendini",
+    "yil": 2006
+   },
+   {
+    "no": "225",
+    "sanatci": "Cem Karaca & Moğollar",
+    "sarki": "Namus Belası",
+    "yil": 1974
+   },
+   {
+    "no": "226",
+    "sanatci": "Cem Karaca",
+    "sarki": "Tamirci Çırağı",
+    "yil": 1975
+   },
+   {
+    "no": "227",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Ben Sokak Kızıyım",
+    "yil": 1996
+   },
+   {
+    "no": "228",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Ben Böyle Aşk Görmedim",
+    "yil": 1994
+   },
+   {
+    "no": "229",
+    "sanatci": "Kargo",
+    "sarki": "Yarına Ne Kaldı?",
+    "yil": 1996
+   },
+   {
+    "no": "230",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Serseri",
+    "yil": 2004
+   },
+   {
+    "no": "231",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Bir Şarkı Tut",
+    "yil": 1995
+   },
+   {
+    "no": "232",
+    "sanatci": "Haluk Levent",
+    "sarki": "Bu Ateş Sönmez",
+    "yil": 1993
+   },
+   {
+    "no": "233",
+    "sanatci": "Ezginin Günlüğü",
+    "sarki": "Küçük Hanım'ın Şarkısı",
+    "yil": 1994
+   },
+   {
+    "no": "234",
+    "sanatci": "MFÖ",
+    "sarki": "Küsme Bana",
+    "yil": 2024
+   },
+   {
+    "no": "235",
+    "sanatci": "Zakkum",
+    "sarki": "Acıta Acıta",
+    "yil": 2013
+   },
+   {
+    "no": "236",
+    "sanatci": "Edip Akbayram",
+    "sarki": "Deli Olmak İşten Değil",
+    "yil": 1988
+   },
+   {
+    "no": "237",
+    "sanatci": "Zülfü Livaneli",
+    "sarki": "Kardeşin Duymaz",
+    "yil": 1980
+   },
+   {
+    "no": "238",
+    "sanatci": "maNga",
+    "sarki": "Kapkaç",
+    "yil": 2004
+   },
+   {
+    "no": "239",
+    "sanatci": "Mabel Matiz",
+    "sarki": "Ya Bu İşler Ne",
+    "yil": 2017
+   },
+   {
+    "no": "240",
+    "sanatci": "Nil Karaibrahimgil",
+    "sarki": "Bu mudur?",
+    "yil": 2006
+   },
+   {
+    "no": "241",
+    "sanatci": "Model",
+    "sarki": "Bir Melek Vardı",
+    "yil": 2011
+   },
+   {
+    "no": "242",
+    "sanatci": "Erkin Koray",
+    "sarki": "Cemalım",
+    "yil": 1974
+   },
+   {
+    "no": "243",
+    "sanatci": "BLOK3",
+    "sarki": "AFFETMEM",
+    "yil": 2023
+   },
+   {
+    "no": "244",
+    "sanatci": "Cem Karaca & Dervişan",
+    "sarki": "Beyaz Atlı",
+    "yil": 1974
+   },
+   {
+    "no": "245",
+    "sanatci": "maNga",
+    "sarki": "Bir Kadın Çizeceksin",
+    "yil": 2004
+   },
+   {
+    "no": "246",
+    "sanatci": "Edip Akbayram",
+    "sarki": "Hasretinle Yandı Gönlüm",
+    "yil": 1982
+   },
+   {
+    "no": "247",
+    "sanatci": "Motive",
+    "sarki": "YIN YANG",
+    "yil": 2026
+   },
+   {
+    "no": "248",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Kaptan",
+    "yil": 2022
+   },
+   {
+    "no": "249",
+    "sanatci": "Pinhani",
+    "sarki": "Ne Güzel Güldün",
+    "yil": 2008
+   },
+   {
+    "no": "250",
+    "sanatci": "Bülent Ortaçgil",
+    "sarki": "Sensiz Olmaz",
+    "yil": 1994
+   },
+   {
+    "no": "251",
+    "sanatci": "Barış Manço & Kurtalan Ekspres",
+    "sarki": "2023",
+    "yil": 1975
+   },
+   {
+    "no": "252",
+    "sanatci": "Adamlar",
+    "sarki": "Rüyalarda Buruşmuşum",
+    "yil": 2016
+   },
+   {
+    "no": "253",
+    "sanatci": "Edip Akbayram & Dostlar",
+    "sarki": "Sen Açtın Yarayı",
+    "yil": 1977
+   },
+   {
+    "no": "254",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Artık Kısa Cümleler Kuruyorum",
+    "yil": 1999
+   },
+   {
+    "no": "255",
+    "sanatci": "Aylin Aslım",
+    "sarki": "Senin Gibi",
+    "yil": 2000
+   },
+   {
+    "no": "256",
+    "sanatci": "Büyük Ev Ablukada",
+    "sarki": "Evren Bozması",
+    "yil": 2017
+   },
+   {
+    "no": "257",
+    "sanatci": "Düş Sokağı Sakinleri",
+    "sarki": "Yaşadıkça",
+    "yil": 1997
+   },
+   {
+    "no": "258",
+    "sanatci": "Nil Karaibrahimgil",
+    "sarki": "Peri",
+    "yil": 2006
+   },
+   {
+    "no": "259",
+    "sanatci": "Cem Karaca & Dervişan",
+    "sarki": "Beni Siz Delirttiniz",
+    "yil": 1975
+   },
+   {
+    "no": "260",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Bir Derdim Var",
+    "yil": 2004
+   },
+   {
+    "no": "261",
+    "sanatci": "Kargo",
+    "sarki": "Son Defa",
+    "yil": 1996
+   },
+   {
+    "no": "262",
+    "sanatci": "Teoman",
+    "sarki": "Limanında",
+    "yil": 2015
+   },
+   {
+    "no": "263",
+    "sanatci": "Moğollar",
+    "sarki": "Dinleyiverin Gayri",
+    "yil": 1994
+   },
+   {
+    "no": "264",
+    "sanatci": "Model",
+    "sarki": "Değmesin Ellerimiz",
+    "yil": 2011
+   },
+   {
+    "no": "265",
+    "sanatci": "Madrigal",
+    "sarki": "Seni Dert Etmeler",
+    "yil": 2020
+   },
+   {
+    "no": "266",
+    "sanatci": "Fikret Kızılok",
+    "sarki": "Demirbaş",
+    "yil": 1995
+   },
+   {
+    "no": "267",
+    "sanatci": "MFÖ",
+    "sarki": "Allah Allah",
+    "yil": 1995
+   },
+   {
+    "no": "268",
+    "sanatci": "Mavi Sakal",
+    "sarki": "Aşk Öldü",
+    "yil": 1998
+   },
+   {
+    "no": "269",
+    "sanatci": "Yaşar",
+    "sarki": "Divane",
+    "yil": 1996
+   },
+   {
+    "no": "270",
+    "sanatci": "maNga",
+    "sarki": "Bize Her Yer Stat",
+    "yil": 2021
+   },
+   {
+    "no": "271",
+    "sanatci": "Ceza",
+    "sarki": "Med Cezir",
+    "yil": 2002
+   },
+   {
+    "no": "272",
+    "sanatci": "Adamlar",
+    "sarki": "Ah Benim Hayatım",
+    "yil": 2016
+   },
+   {
+    "no": "273",
+    "sanatci": "Edip Akbayram & Dostlar",
+    "sarki": "Arabam Kaldı Yolda",
+    "yil": 1977
+   },
+   {
+    "no": "274",
+    "sanatci": "Teoman",
+    "sarki": "Gecenin Sonuna Yolculuk",
+    "yil": 2021
+   },
+   {
+    "no": "275",
+    "sanatci": "Teoman",
+    "sarki": "Ben, Zargana, Deus Ex Machina",
+    "yil": 2023
+   },
+   {
+    "no": "276",
+    "sanatci": "Adamlar",
+    "sarki": "Kapısı Kapalı",
+    "yil": 2014
+   },
+   {
+    "no": "277",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Sigara",
+    "yil": 2001
+   },
+   {
+    "no": "278",
+    "sanatci": "Patron & Sagopa Kajmer",
+    "sarki": "Siyah",
+    "yil": 2020
+   },
+   {
+    "no": "279",
+    "sanatci": "Feridun Düzağaç",
+    "sarki": "Dinle",
+    "yil": 2019
+   },
+   {
+    "no": "280",
+    "sanatci": "MFÖ",
+    "sarki": "Ali Desidero",
+    "yil": 1990
+   },
+   {
+    "no": "281",
+    "sanatci": "Edip Akbayram",
+    "sarki": "Aldırma Gönül",
+    "yil": 1977
+   },
+   {
+    "no": "282",
+    "sanatci": "MFÖ",
+    "sarki": "Belalın Oldum",
+    "yil": 1995
+   },
+   {
+    "no": "283",
+    "sanatci": "Yüzyüzeyken Konuşuruz",
+    "sarki": "Dinle Beni Bi'",
+    "yil": 2018
+   },
+   {
+    "no": "284",
+    "sanatci": "Barış Manço & Kurtalan Ekspres",
+    "sarki": "Vur Ha Vur",
+    "yil": 1976
+   },
+   {
+    "no": "285",
+    "sanatci": "ALIZADE & BEGE",
+    "sarki": "24/7",
+    "yil": 2023
+   },
+   {
+    "no": "286",
+    "sanatci": "Kesmeşeker",
+    "sarki": "Dipten ve Derinden",
+    "yil": 1991
+   },
+   {
+    "no": "287",
+    "sanatci": "Cem Karaca",
+    "sarki": "Nem Kaldı",
+    "yil": 1975
+   },
+   {
+    "no": "288",
+    "sanatci": "Cem Adrian",
+    "sarki": "Sen Benim Şarkılarımsın",
+    "yil": 2018
+   },
+   {
+    "no": "289",
+    "sanatci": "Haluk Levent",
+    "sarki": "Kamyoncu Türküsü",
+    "yil": 2000
+   },
+   {
+    "no": "290",
+    "sanatci": "Bulutsuzluk Özlemi",
+    "sarki": "Güneye Giderken",
+    "yil": 1986
+   },
+   {
+    "no": "291",
+    "sanatci": "Hayko Cepkin",
+    "sarki": "Yalnız Kalsın",
+    "yil": 2007
+   },
+   {
+    "no": "292",
+    "sanatci": "Yeşim Salkım",
+    "sarki": "Hiç Keyfim Yok",
+    "yil": 1994
+   },
+   {
+    "no": "293",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Nereye Böyle?",
+    "yil": 2003
+   },
+   {
+    "no": "294",
+    "sanatci": "Mor ve Ötesi",
+    "sarki": "Cambaz",
+    "yil": 2004
+   },
+   {
+    "no": "295",
+    "sanatci": "Nazan Öncel",
+    "sarki": "Dillere Düşeceğiz Seninle",
+    "yil": 1994
+   },
+   {
+    "no": "296",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Başım Belada",
+    "yil": 1991
+   },
+   {
+    "no": "297",
+    "sanatci": "cakal",
+    "sarki": "İmdat",
+    "yil": 2022
+   },
+   {
+    "no": "298",
+    "sanatci": "Sagopa Kajmer & Kolera",
+    "sarki": "Monotonluk Maratonu",
+    "yil": 2007
+   },
+   {
+    "no": "299",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Sil Baştan",
+    "yil": 2001
+   },
+   {
+    "no": "300",
+    "sanatci": "Barış Manço & Kurtalan Ekspres",
+    "sarki": "Ben Bilirim",
+    "yil": 1975
+   }
+  ]
+ }
+}

@@ -153,7 +153,7 @@ def footer(ctx, line1, line2):
     text_c(ctx, line2, W / 2, H - 120, WHITE, "SemiBold", 34)
 
 
-def card_for_year(year, px=600):
+def card_for_year(year, px=600, no=None):
     """O yıla ait gerçek kartı baskı PDF'inden (taşma payı kesilmiş) PNG olarak döndürür.
     Kutuda o yıldan kart yoksa dönemin örnek kartına düşer (yıl farklı görünür, uyarı verilir)."""
     import json
@@ -162,7 +162,7 @@ def card_for_year(year, px=600):
     from PIL import Image
 
     idx = json.loads((ROOT / "brand" / "kartlar" / "kart_yillari.json").read_text())
-    hits = [v["sayfa"] for v in idx.values() if v["yil"] == year]
+    hits = [idx[no]["sayfa"]] if no else [v["sayfa"] for v in idx.values() if v["yil"] == year]
     if not hits:
         print(f"UYARI: kutuda {year} yılına ait kart yok; dönem örnek kartı kullanılıyor.")
         return ROOT / "brand" / "kartlar" / f"kart_{decade(year)}.png"
@@ -199,7 +199,7 @@ def card_image(ctx, path, cx, cy, size, angle=-5):
     ctx.restore()
 
 
-def build(artist, song, year, opts, out):
+def build(artist, song, year, opts, out, no=None):
     out.mkdir(parents=True, exist_ok=True)
     slug = re.sub(r"[^a-z0-9]+", "_", song.lower().translate(str.maketrans("çğıöşü", "cgiosu"))).strip("_")
 
@@ -229,7 +229,7 @@ def build(artist, song, year, opts, out):
     background(c)
     logo(c, W / 2, 230, 92)
     text_c(c, f"{artist.upper()} · {song}", W / 2, 520, WHITE, "Bold", 54)
-    card_image(c, card_for_year(year), W / 2, 900, 560)
+    card_image(c, card_for_year(year, no=no), W / 2, 900, 560)
     options(c, opts, 1280, correct=year)
     text_c(c, "Bildin mi?", W / 2, 1560, GOLD, "Black", 72)
     footer(c, "Çal Bakalım çok yakında!", "Lansman indirimi için WhatsApp kanalı: calbakalim.com")
@@ -240,14 +240,30 @@ def build(artist, song, year, opts, out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sanatci", required=True)
-    ap.add_argument("--sarki", required=True)
-    ap.add_argument("--yil", type=int, required=True)
-    ap.add_argument("--secenekler", required=True, help="virgülle: 1994,1997,2001")
+    ap.add_argument("--sezon", type=int, help="1 = Efsane Klasikler, 2 = Türkçe Rock")
+    ap.add_argument("--kart", help="kart numarası, ör. 016 (şarkı, sanatçı ve yıl listeden gelir)")
+    ap.add_argument("--sanatci")
+    ap.add_argument("--sarki")
+    ap.add_argument("--yil", type=int)
+    ap.add_argument("--secenekler", help="virgülle: 1994,1997,2001 (boşsa otomatik)")
     ap.add_argument("--out", default=str(ROOT / "out" / "shorts"))
     a = ap.parse_args()
-    opts = [int(x) for x in a.secenekler.split(",")]
-    for p in build(a.sanatci, a.sarki, a.yil, opts, Path(a.out)):
+    no = None
+    if a.kart:
+        import json
+        db = json.loads((ROOT / "brand" / "sarki_listesi.json").read_text())
+        no = f"{int(a.kart):03d}"
+        row = next(r for r in db[str(a.sezon or 1)]["sarkilar"] if r["no"] == no)
+        a.sanatci, a.sarki, a.yil = row["sanatci"], row["sarki"], row["yil"]
+    if not (a.sanatci and a.sarki and a.yil):
+        ap.error("--kart (ve --sezon) ya da --sanatci/--sarki/--yil verin")
+    if a.secenekler:
+        opts = [int(x) for x in a.secenekler.split(",")]
+    else:
+        rnd = random.Random(f"{a.sarki}{a.yil}")
+        near = [y for y in range(a.yil - 7, a.yil + 8) if abs(y - a.yil) >= 2 and y <= 2026]
+        opts = sorted([a.yil] + rnd.sample(near, 2))
+    for p in build(a.sanatci, a.sarki, a.yil, opts, Path(a.out), no=no):
         print(p)
 
 

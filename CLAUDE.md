@@ -9,7 +9,11 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   arkasında QR kod var. Oyuncu QR'ı uygulamayla okutur, şarkı adı gizli çalar, oyuncu yılı tahmin edip kartı kendi
   zaman tünelinde doğru yere koyar. Jetonlar: Geri Sar, İpucu ve rakibin kartını kapmak için "Çal Bakalım!".
   Yani oyunun özü "şarkının YILINI tahmin et ve sıraya diz"; şarkı adını bilmek değil.
-- Görsel kimlik: `brand/MARKA.md` (renk kodları, fontlar, dönem kartları). Shorts soru/cevap kareleri için `tools/shorts_kare.py` kullan (cairocffi gerekir).
+- Görsel kimlik: `brand/MARKA.md` (renk kodları, fontlar, dönem kartları).
+- Şarkı listesi: `brand/sarki_listesi.json` (Sezon 1: Efsane Klasikler, Sezon 2: Türkçe Rock; her sezon 300 şarkı, kart no + sanatçı + şarkı + yıl).
+  Yıl bulmacası sorularını bu listeden seç (insanların yılını yanlış tahmin edeceği "sürpriz" şarkıları tercih et).
+  Ekranlar: `python3 tools/shorts_kare.py --sezon 1 --kart 016` (cairocffi gerekir) → soru + cevap karesi, cevapta o şarkının gerçek kartı.
+  Aynı şarkıyı iki kez kullanma; kullanılanları planda belirt.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
 - **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için calbakalim.com'daki WhatsApp kanalına yönlendir (kanala katılanlara lansmanda %10 indirim); "sipariş ver", fiyat veya tarih verme.

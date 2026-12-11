@@ -44,3 +44,7 @@ Renk kodları kutu ve kart tasarımlarından ölçüldü (ekran/RGB). Baskı iç
 - Shorts cevap karesi, sorulan yılın **gerçek kartını** PDF'ten çizer. Kutuda o yıl yoksa dönem örneğine düşer;
   bu yüzden bulmaca sorularında mümkünse `kart_yillari.json` içindeki yılları seç.
 - Shorts kareleri üretmek için: `python3 tools/shorts_kare.py --sanatci ... --sarki ... --yil ... --secenekler ...`
+
+## Şarkı listeleri
+- `sezon_1_sarki_listesi.pdf`, `sezon_2_sarki_listesi.pdf` ve ikisinin birleşik hali `sarki_listesi.json`.
+- Kart yılları iki sezonda da aynı (kart 001 her sezonda 1997). Bu yüzden bir kart her iki sezonda da kullanılabilir.
