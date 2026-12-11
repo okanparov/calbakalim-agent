@@ -9,7 +9,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   arkasında QR kod var. Oyuncu QR'ı uygulamayla okutur, şarkı adı gizli çalar, oyuncu yılı tahmin edip kartı kendi
   zaman tünelinde doğru yere koyar. Jetonlar: Geri Sar, İpucu ve rakibin kartını kapmak için "Çal Bakalım!".
   Yani oyunun özü "şarkının YILINI tahmin et ve sıraya diz"; şarkı adını bilmek değil.
-- Görsel kimlik: lacivert zemin, altın renkli kalın yazı (Montserrat Black), logoda turuncu ve turkuaz ofset gölge katmanları.
+- Görsel kimlik: `brand/MARKA.md` (renk kodları, fontlar, dönem kartları). Shorts soru/cevap kareleri için `tools/shorts_kare.py` kullan (cairocffi gerekir).
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
 - **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için calbakalim.com'daki WhatsApp kanalına yönlendir (kanala katılanlara lansmanda %10 indirim); "sipariş ver", fiyat veya tarih verme.
