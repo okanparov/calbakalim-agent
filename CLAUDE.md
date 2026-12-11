@@ -13,6 +13,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - Şarkı listesi: `brand/sarki_listesi.json` (Sezon 1: Efsane Klasikler, Sezon 2: Türkçe Rock; her sezon 300 şarkı, kart no + sanatçı + şarkı + yıl).
   Yıl bulmacası sorularını bu listeden seç (insanların yılını yanlış tahmin edeceği "sürpriz" şarkıları tercih et).
   Ekranlar: `python3 tools/shorts_kare.py --sezon 1 --kart 016` (cairocffi gerekir) → soru + cevap karesi, cevapta o şarkının gerçek kartı.
+  Tam video için: `python3 tools/shorts_seri.py --ad videoNN --sezon 1 --kartlar 299,002,073,227` → giriş, soru/cevaplar, kapanış.
   Aynı şarkıyı iki kez kullanma; kullanılanları planda belirt.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
