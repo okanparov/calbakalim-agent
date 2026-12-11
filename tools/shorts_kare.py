@@ -16,6 +16,24 @@ from pathlib import Path
 import cairocffi as cairo
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def _ensure_fonts():
+    """Temiz bir oturumda Montserrat'ı kullanıcı font klasörüne kurar."""
+    import shutil
+    import subprocess
+    dest = Path.home() / ".fonts"
+    dest.mkdir(exist_ok=True)
+    new = False
+    for f in (ROOT / "brand" / "fonts").glob("*.ttf"):
+        if not (dest / f.name).exists():
+            shutil.copy(f, dest / f.name)
+            new = True
+    if new:
+        subprocess.run(["fc-cache", "-f"], check=False)
+
+
+_ensure_fonts()
 W, H = 1080, 1920
 
 # Marka renkleri (kutu ve kart tasarımlarından)
@@ -26,6 +44,10 @@ ORANGE = "#F14624"
 CYAN = "#40C0D8"
 WHITE = "#FFFFFF"
 PANEL = "#1D2538"
+
+
+def tr_upper(s):
+    return s.replace("i", "İ").replace("ı", "I").upper()
 
 
 def rgb(h):
@@ -47,9 +69,13 @@ def ext(ctx, s):
     return _E(ctx.text_extents(s))
 
 
-def text_c(ctx, s, cx, y, color, weight="Black", size=60):
+def text_c(ctx, s, cx, y, color, weight="Black", size=60, maxw=None):
     font(ctx, weight, size)
     e = ext(ctx, s)
+    while maxw and e.width > maxw and size > 20:
+        size *= 0.95
+        font(ctx, weight, size)
+        e = ext(ctx, s)
     ctx.move_to(cx - e.width / 2 - e.x_bearing, y)
     ctx.set_source_rgb(*rgb(color))
     ctx.show_text(s)
@@ -119,8 +145,8 @@ def song_panel(ctx, artist, song, y):
     rrect(ctx, 90, y, W - 180, 250, 36)
     ctx.set_source_rgb(*rgb(PANEL))
     ctx.fill()
-    text_c(ctx, artist.upper(), W / 2, y + 100, GOLD, "Black", 62)
-    text_c(ctx, song, W / 2, y + 190, WHITE, "Bold", 70)
+    text_c(ctx, tr_upper(artist), W / 2, y + 100, GOLD, "Black", 62, maxw=W - 260)
+    text_c(ctx, song, W / 2, y + 190, WHITE, "Bold", 70, maxw=W - 260)
 
 
 def options(ctx, opts, y, correct=None):
@@ -239,7 +265,7 @@ def build(artist, song, year, opts, out, no=None):
     c = cairo.Context(s)
     background(c)
     logo(c, W / 2, 230, 92)
-    text_c(c, f"{artist.upper()} · {song}", W / 2, 520, WHITE, "Bold", 54)
+    text_c(c, f"{tr_upper(artist)} · {song}", W / 2, 520, WHITE, "Bold", 54, maxw=W - 100)
     card_image(c, card_for_year(year, no=no), W / 2, 900, 560)
     options(c, opts, 1280, correct=year)
     text_c(c, "Bildin mi?", W / 2, 1560, GOLD, "Black", 72)

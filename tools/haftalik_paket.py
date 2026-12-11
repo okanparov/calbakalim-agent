@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Haftanın bulmaca videolarını tek pakette üretir.
+
+Girdi: plans/<hafta>-videolar.json, örnek:
+{
+  "hafta": "2026-W52",
+  "videolar": [
+    {"ad": "video07", "tarih": "2026-12-23", "saat": "19:00", "sezon": 1,
+     "kartlar": ["036", "162", "210", "247"],
+     "baslik": "...", "aciklama": "...", "etiketler": ["...", "..."]}
+  ]
+}
+"aciklama" alanına sadece videoya özel giriş yazılır; marka çağrısı (WhatsApp linki vb.) otomatik eklenir.
+
+Kullanım:  python3 tools/haftalik_paket.py plans/2026-W52-videolar.json
+Çıktı:     out/<hafta>/ (her video için MP4 + ekranlar) ve out/<hafta>.zip
+           İçinde YUKLEME_REHBERI.txt: Studio'da zamanlayarak yüklemek için her şey.
+Kullanılan kartlar data/kullanilan_sarkilar.json'a işlenir (tekrar engeli).
+"""
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+USED = ROOT / "data" / "kullanilan_sarkilar.json"
+
+CTA = """🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!
+WhatsApp kanalımıza katıl, lansmanda %10 indirim 👉 https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
+Web: calbakalim.com
+Instagram/TikTok @calbakalimoyun"""
+
+
+def main():
+    spec_path = Path(sys.argv[1])
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    hafta = spec["hafta"]
+    db = json.loads((ROOT / "brand" / "sarki_listesi.json").read_text(encoding="utf-8"))
+    used = json.loads(USED.read_text(encoding="utf-8")) if USED.exists() else []
+    used_keys = {u["anahtar"] for u in used}
+
+    # tekrar kontrolü (aynı sezon + kart)
+    for v in spec["videolar"]:
+        for k in v["kartlar"]:
+            key = f"S{v.get('sezon', 1)}-{int(k):03d}"
+            if key in used_keys:
+                raise SystemExit(f"{v['ad']}: {key} daha önce kullanıldı, başka kart seç.")
+
+    out = ROOT / "out" / hafta
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+
+    lines = [f"ÇAL BAKALIM · {hafta} YÜKLEME REHBERİ", "=" * 48, "",
+             "YouTube Studio → Oluştur → Video yükle. Her video için:",
+             "  1) MP4'ü seç  2) Başlık/açıklama/etiketleri yapıştır",
+             "  3) Kitle: 'Hayır, çocuklar için yapılmadı'  4) Kategori: Eğlence",
+             "  5) Görünürlük → PLANLA → aşağıdaki tarih ve saati gir (Türkiye saati)", ""]
+    for v in spec["videolar"]:
+        sezon = v.get("sezon", 1)
+        kartlar = ",".join(f"{int(k):03d}" for k in v["kartlar"])
+        subprocess.run([sys.executable, str(ROOT / "tools" / "shorts_seri.py"), "--ad", v["ad"],
+                        "--sezon", str(sezon), "--kartlar", kartlar], check=True, capture_output=True)
+        src = ROOT / "out" / v["ad"]
+        shutil.move(str(src), str(out / v["ad"]))
+        rows = [r for r in db[str(sezon)]["sarkilar"] if r["no"] in kartlar.split(",")]
+        for r in rows:
+            used.append({"anahtar": f"S{sezon}-{r['no']}", "sanatci": r["sanatci"], "sarki": r["sarki"],
+                         "yil": r["yil"], "video": v["ad"], "hafta": hafta})
+        lines += ["-" * 48,
+                  f"{v['ad']}.mp4   →   {v['tarih']} saat {v['saat']}", "",
+                  "BAŞLIK:", v["baslik"], "",
+                  "AÇIKLAMA:", v["aciklama"].strip(), "", CTA, "",
+                  "ETİKETLER:", ", ".join(v["etiketler"]), "",
+                  "Sorulan şarkılar: " + "; ".join(f"{r['sanatci']} – {r['sarki']} ({r['yil']})" for r in rows), ""]
+        # MP4'ü klasörün en üstüne kolay bulunsun diye kopyala
+        shutil.copy(out / v["ad"] / f"{v['ad']}.mp4", out / f"{v['ad']}.mp4")
+    (out / "YUKLEME_REHBERI.txt").write_text("\n".join(lines), encoding="utf-8")
+    USED.write_text(json.dumps(used, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    z = shutil.make_archive(str(ROOT / "out" / hafta), "zip", ROOT / "out", hafta)
+    print(z)
+
+
+if __name__ == "__main__":
+    main()
