@@ -94,5 +94,37 @@
   "yil": 2016,
   "video": "video07",
   "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-015",
+  "sanatci": "Ezhel",
+  "sarki": "Geceler",
+  "yil": 2017,
+  "video": "video03",
+  "hafta": "2026-W51"
+ },
+ {
+  "anahtar": "S1-036",
+  "sanatci": "BLOK3",
+  "sarki": "Git",
+  "yil": 2025,
+  "video": "video03",
+  "hafta": "2026-W51"
+ },
+ {
+  "anahtar": "S1-140",
+  "sanatci": "UZI",
+  "sarki": "Caney",
+  "yil": 2023,
+  "video": "video03",
+  "hafta": "2026-W51"
+ },
+ {
+  "anahtar": "S1-210",
+  "sanatci": "manifest",
+  "sarki": "Snap",
+  "yil": 2025,
+  "video": "video03",
+  "hafta": "2026-W51"
  }
 ]

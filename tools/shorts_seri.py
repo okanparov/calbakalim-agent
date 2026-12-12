@@ -113,6 +113,21 @@ def main():
         blk = [0, 1, 2]
         prnd.shuffle(blk)
         positions += blk
+    # yeni şarkılar (sol konum mümkün değil) önce sağ/orta alsın, sol konum eski şarkılara kalsın
+    rows_all = [next(x for x in db if x["no"] == n) for n in nos]
+    young = [i for i, r in enumerate(rows_all) if r["yil"] >= 2025]
+    if young:
+        free = list(positions)
+        assigned = [None] * len(nos)
+        for i in young:
+            p = 1 if 1 in free else 2
+            if p in free:
+                free.remove(p)
+            assigned[i] = p
+        for i in range(len(nos)):
+            if assigned[i] is None:
+                assigned[i] = free.pop(0) if free else prnd.choice([0, 1, 2])
+        positions = assigned
     for q, no in enumerate(nos, 1):
         r = next(x for x in db if x["no"] == no)
         opts = K.make_options(r["yil"], f"{r['sarki']}{r['yil']}", pos=positions[q - 1])

@@ -51,6 +51,9 @@ def main():
     hafta = spec["hafta"]
     db = json.loads((ROOT / "brand" / "sarki_listesi.json").read_text(encoding="utf-8"))
     used = json.loads(USED.read_text(encoding="utf-8")) if USED.exists() else []
+    # aynı paket yeniden üretiliyorsa bu videoların eski kayıtlarını düş (tekrar çalıştırılabilir)
+    names = {v["ad"] for v in spec["videolar"]}
+    used = [u for u in used if u.get("video") not in names]
     used_keys = {u["anahtar"] for u in used}
 
     # tekrar kontrolü (aynı sezon + kart)

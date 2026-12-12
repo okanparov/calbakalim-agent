@@ -132,9 +132,13 @@ def make_options(year, seed, pos=None):
     rnd = random.Random(seed)
     below = [y for y in range(year - 8, year - 1)]
     above = [y for y in range(year + 2, min(year + 9, 2027))]
+    if len(above) < 2 and year + 1 <= 2026:
+        above = [year + 1] + above  # yeni şarkılarda 1 yıl sonrası da çeldirici olabilir
     allowed = [0, 1, 2] if len(above) >= 2 else [1, 2] if above else [2]
-    if pos not in allowed:
+    if pos is None:
         pos = rnd.choice(allowed)
+    elif pos not in allowed:
+        pos = min(allowed, key=lambda a: abs(a - pos))  # istenen konuma en yakın uygun konum
     if pos == 0:
         d = rnd.sample(above, 2)
     elif pos == 1:
