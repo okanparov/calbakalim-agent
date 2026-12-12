@@ -40,6 +40,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Sabitleme API'de yok: yeni bir kayıt eklendiyse günlük özette kullanıcıya "şu videodaki yorumu sabitle" diye hatırlat.
 - `data/olaylar.json` – verileri etkileyen dış olaylar (ör. arkadaş grubuna link paylaşımı). Rapor/plan yorumlarken bu tarihlerdeki
   artışları organik saymadan ayrı belirt.
+- `data/kanal_ara/latest.md|json` – kutu oyunu tanıtımı yapan Türkçe YouTube kanalları (abone, son yükleme, herkese açık e-posta).
+  `scripts/kanal_ara.py` değişip push edilince ya da Actions'tan elle çalıştırılınca yenilenir. Influencer aday tablosu:
+  https://claude.ai/artifact/GM32uLSEbb6ZJqTFf4eyZq (iletişim e-postaları iletisim@calbakalim.com'dan gider).
 - `plans/` – haftalık/aylık içerik planları
 
 ## Görevler
