@@ -1,0 +1,27 @@
+{
+ "not": "Instagram otomasyonu kurulunca bu sırayla Reels olarak yayınlanacak. MP4'ler plans/*-videolar.json'daki kartlardan yeniden üretilir.",
+ "sira": [
+  {
+   "video": "video01",
+   "sezon": 1,
+   "kartlar": [
+    "299",
+    "002",
+    "073",
+    "227"
+   ]
+  },
+  {
+   "video": "video07",
+   "spec": "plans/2026-W52-videolar.json"
+  },
+  {
+   "video": "video02",
+   "spec": "plans/2026-W50-videolar.json"
+  },
+  {
+   "video": "video03",
+   "spec": "plans/2026-W51-videolar.json"
+  }
+ ]
+}

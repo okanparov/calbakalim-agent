@@ -12,7 +12,12 @@
    "S1-073",
    "S1-227"
   ],
-  "not": "Planda 14 Aralık'tı, erken yayınlandı."
+  "not": "Planda 14 Aralık'tı, erken yayınlandı.",
+  "platformlar": {
+   "youtube": "yayında/planlı",
+   "tiktok": "planlandı (12 Aralık)",
+   "instagram": "bekliyor: otomatik yayın kurulunca"
+  }
  },
  {
   "video": "video07",
@@ -27,7 +32,12 @@
    "S1-054",
    "S1-138"
   ],
-  "not": "12 Aralık 11:50'de yüklendi, 19:00'a planlandı (varsayım)."
+  "not": "12 Aralık 11:50'de yüklendi, 19:00'a planlandı (varsayım).",
+  "platformlar": {
+   "youtube": "yayında/planlı",
+   "tiktok": "planlandı (12 Aralık)",
+   "instagram": "bekliyor: otomatik yayın kurulunca"
+  }
  },
  {
   "video": "video02",
@@ -42,6 +52,30 @@
    "S1-089",
    "S1-033"
   ],
-  "not": "12 Aralık'ta yüklendi, 13 Aralık 19:00'a planlandı (varsayım)."
+  "not": "12 Aralık'ta yüklendi, 13 Aralık 19:00'a planlandı (varsayım).",
+  "platformlar": {
+   "youtube": "yayında/planlı",
+   "tiktok": "planlandı (12 Aralık)",
+   "instagram": "bekliyor: otomatik yayın kurulunca"
+  }
+ },
+ {
+  "video": "video03",
+  "youtube_id": null,
+  "url": null,
+  "yayin": "2026-12-14T19:00+03:00",
+  "baslik": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
+  "format": "yıl bulmacası",
+  "sarkilar": [
+   "S1-210",
+   "S1-140",
+   "S1-036",
+   "S1-015"
+  ],
+  "platformlar": {
+   "youtube": "bekliyor (kullanıcı yükleyecek)",
+   "tiktok": "planlandı (12 Aralık)",
+   "instagram": "bekliyor: otomatik yayın kurulunca"
+  }
  }
 ]
