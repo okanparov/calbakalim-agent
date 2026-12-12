@@ -7,7 +7,7 @@
   "hedef_ulke": "Türkiye",
   "hedef": "görüntüleme",
   "sonuc": {
-   "izlenme": 2100,
+   "izlenme": 2160,
    "turkiye_orani": 97.6,
    "yas": {
     "18-24": 16,
@@ -18,9 +18,11 @@
    },
    "erkek": 57,
    "kadin": 42,
-   "takipci": 0
+   "takipci": 0,
+   "profil_goruntuleme": 4,
+   "maliyet_tl": 30
   },
-  "not": "Organik TikTok videolarında Almanya %65, Türkiye %2–7 iken tanıtımlı video %97,6 Türkiye. ~14 TL / 1000 izlenme. Görüntüleme hedefiyle 0 takipçi geldi."
+  "not": "Organik TikTok videolarında Almanya %65, Türkiye %2–7 iken tanıtımlı video %97,6 Türkiye. ~14 TL / 1000 izlenme. Görüntüleme hedefiyle 0 takipçi geldi. Kesin sonuç: 2.160 izlenme → 4 profil ziyareti (%0,19) → 0 takipçi."
  },
  {
   "platform": "tiktok",
