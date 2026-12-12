@@ -7,7 +7,7 @@
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
-    "subscribers": 9,
+    "subscribers": 15,
     "total_views": 1063,
     "videos": 2
   },
@@ -305,6 +305,17 @@
       "likes": 0,
       "comments": 0,
       "shares": 0
+    },
+    {
+      "day": "2026-12-10",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
     }
   ],
   "top_videos": [],
@@ -315,9 +326,9 @@
       "video": "r5VN-ISzaD4",
       "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
       "published": "2026-12-12",
-      "views": 286,
+      "views": 313,
       "likes": 4,
-      "comments": 1
+      "comments": 2
     },
     {
       "video": "PAgEFfCpix8",
@@ -333,7 +344,7 @@
       "published": "2026-12-11",
       "views": 1067,
       "likes": 8,
-      "comments": 5
+      "comments": 6
     }
   ]
 }
