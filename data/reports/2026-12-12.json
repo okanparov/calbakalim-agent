@@ -7,9 +7,9 @@
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
-    "subscribers": 1,
-    "total_views": 0,
-    "videos": 1
+    "subscribers": 9,
+    "total_views": 1063,
+    "videos": 2
   },
   "summary": {
     "views": 0,
@@ -315,6 +315,14 @@
       "video": "r5VN-ISzaD4",
       "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
       "published": "2026-12-12",
+      "views": 286,
+      "likes": 4,
+      "comments": 1
+    },
+    {
+      "video": "PAgEFfCpix8",
+      "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
+      "published": "2026-12-12",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -323,9 +331,9 @@
       "video": "JB_9Xn1pnj8",
       "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
       "published": "2026-12-11",
-      "views": 1064,
-      "likes": 6,
-      "comments": 3
+      "views": 1067,
+      "likes": 8,
+      "comments": 5
     }
   ]
 }
