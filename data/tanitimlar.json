@@ -17,9 +17,10 @@
     "55+": 22
    },
    "erkek": 57,
-   "kadin": 42
+   "kadin": 42,
+   "takipci": 0
   },
-  "not": "Organik TikTok videolarında Almanya %65, Türkiye %2–7 iken tanıtımlı video %97,6 Türkiye. ~14 TL / 1000 izlenme."
+  "not": "Organik TikTok videolarında Almanya %65, Türkiye %2–7 iken tanıtımlı video %97,6 Türkiye. ~14 TL / 1000 izlenme. Görüntüleme hedefiyle 0 takipçi geldi."
  },
  {
   "platform": "tiktok",
@@ -27,7 +28,7 @@
   "tarih": "2026-12-12",
   "butce_tl": null,
   "hedef_ulke": "Türkiye",
-  "hedef": null,
+  "hedef": "takipçi kazanma",
   "sonuc": null,
   "not": "Tanıtım devam ediyor; bitince kullanıcı sonuçları paylaşacak (izlenme, Türkiye oranı, ort. izlenme süresi, takipçi, profil ziyareti)."
  }
