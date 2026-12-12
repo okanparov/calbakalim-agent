@@ -65,6 +65,12 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
    o hafta çekmesi gerekenleri kısa bir liste olarak ayrıca yaz.
 4. `plans/*-videolar.json` ve `data/kullanilan_sarkilar.json` değişikliklerini commit et (MP4'ler repoya girmez, `out/` git dışı).
 
+### Tanıtım önerisi (pazartesi raporunun sonunda)
+- TikTok reklamı şimdilik yok: Promote konumu İngiltere'ye bağlı, Ads Manager VPN'le açılmıyor (12 Aralık kararı). TikTok'a sadece organik yükleme.
+- Pazartesi raporunda YouTube ve Instagram'ı karşılaştır (izlenme, aktif izlenme oranı, abone/takipçi, Türkiye oranı) ve
+  küçük bütçeli (≈30–50 TL) tanıtım için platform + video öner: Instagram'da Türkiye hedefli öne çıkarma ya da YouTube.
+  Karar kullanıcıda; öneriyi gerekçesiyle ver, harcama yapma.
+
 ### Aylık değerlendirme (ayın ilk günü)
 `plans/<yıl>-<ay>-aylik.md`: büyüme, en iyi/en kötü içerikler ve nedenleri, gelecek ay için 3 strateji değişikliği.
 
