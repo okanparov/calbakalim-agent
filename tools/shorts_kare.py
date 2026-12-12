@@ -127,6 +127,21 @@ def logo(ctx, cx, cy, size=120, angle=-6):
     ctx.restore()
 
 
+def make_options(year, seed):
+    """Doğru yılın konumunu (sol/orta/sağ) rastgele seçip çeldiricileri buna göre üretir."""
+    rnd = random.Random(seed)
+    below = [y for y in range(year - 8, year - 1)]
+    above = [y for y in range(year + 2, min(year + 9, 2027))]
+    pos = rnd.choice([0, 1, 2] if len(above) >= 2 else [1, 2] if above else [2])
+    if pos == 0:
+        d = rnd.sample(above, 2)
+    elif pos == 1:
+        d = [rnd.choice(below), rnd.choice(above)]
+    else:
+        d = rnd.sample(below, 2)
+    return sorted([year] + d)
+
+
 def decade(year):
     if year < 1980:
         return "70ler"
@@ -297,9 +312,7 @@ def main():
     if a.secenekler:
         opts = [int(x) for x in a.secenekler.split(",")]
     else:
-        rnd = random.Random(f"{a.sarki}{a.yil}")
-        near = [y for y in range(a.yil - 7, a.yil + 8) if abs(y - a.yil) >= 2 and y <= 2026]
-        opts = sorted([a.yil] + rnd.sample(near, 2))
+        opts = make_options(a.yil, f"{a.sarki}{a.yil}")
     for p in build(a.sanatci, a.sarki, a.yil, opts, Path(a.out), no=no):
         print(p)
 

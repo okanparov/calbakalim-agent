@@ -109,9 +109,7 @@ def main():
     used = []
     for q, no in enumerate(nos, 1):
         r = next(x for x in db if x["no"] == no)
-        rnd = random.Random(f"{r['sarki']}{r['yil']}")
-        near = [y for y in range(r["yil"] - 7, r["yil"] + 8) if abs(y - r["yil"]) >= 2 and y <= 2026]
-        opts = sorted([r["yil"]] + rnd.sample(near, 2))
+        opts = K.make_options(r["yil"], f"{r['sarki']}{r['yil']}")
         p_soru, p_cevap = K.build(r["sanatci"], r["sarki"], r["yil"], opts, tmp, no=no)
         i += 1
         shutil.move(p_soru, out / f"{i:02d}_soru{q}.png")

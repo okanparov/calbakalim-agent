@@ -32,38 +32,6 @@
   "hafta": "2026-W51"
  },
  {
-  "anahtar": "S1-029",
-  "sanatci": "Sıla",
-  "sarki": "Yan Benimle",
-  "yil": 2016,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-048",
-  "sanatci": "Tarkan",
-  "sarki": "Yolla",
-  "yil": 2017,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-054",
-  "sanatci": "Gülşen",
-  "sarki": "Yatcaz Kalkcaz Oradayım",
-  "yil": 2013,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-138",
-  "sanatci": "Murat Boz",
-  "sarki": "Janti",
-  "yil": 2016,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
   "anahtar": "S1-033",
   "sanatci": "Sertab Erener",
   "sarki": "Everyway That I Can",
@@ -94,5 +62,37 @@
   "yil": 1979,
   "video": "video02",
   "hafta": "2026-W50"
+ },
+ {
+  "anahtar": "S1-029",
+  "sanatci": "Sıla",
+  "sarki": "Yan Benimle",
+  "yil": 2016,
+  "video": "video07",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-048",
+  "sanatci": "Tarkan",
+  "sarki": "Yolla",
+  "yil": 2017,
+  "video": "video07",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-054",
+  "sanatci": "Gülşen",
+  "sarki": "Yatcaz Kalkcaz Oradayım",
+  "yil": 2013,
+  "video": "video07",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-138",
+  "sanatci": "Murat Boz",
+  "sarki": "Janti",
+  "yil": 2016,
+  "video": "video07",
+  "hafta": "2026-W52"
  }
 ]
