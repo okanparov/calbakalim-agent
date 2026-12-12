@@ -3,7 +3,7 @@
  "videolar": [
   {
    "ad": "video07",
-   "tarih": "2026-12-23",
+   "tarih": "2026-12-12",
    "saat": "19:00",
    "sezon": 1,
    "kartlar": [
@@ -26,7 +26,8 @@
     "gülşen",
     "murat boz",
     "çal bakalım"
-   ]
+   ],
+   "not": "Kullanıcı isteğiyle 23 Aralık yerine 12 Aralık 19:00'a alındı."
   }
  ]
 }
