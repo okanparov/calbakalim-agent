@@ -35,6 +35,8 @@ Instagram/TikTok @calbakalimoyun"""
 CTA_SOSYAL = """🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!
 Lansmanda %10 indirim için WhatsApp kanalımıza katıl, link profilde 🔗"""
 
+TT_SAAT = "22:00"  # TikTok'ta 19:00 TR kullanıcının plan videolarına ayrıldı
+
 TAGS_IG = "#şarkıtahmin #müziktesti #nostalji #türkçepop #kutuoyunu #oyungecesi #çalbakalım"
 TAGS_TT = "#şarkıtahmin #müzik #nostalji #türkçepop #fyp #keşfet #çalbakalım"
 
@@ -75,7 +77,8 @@ def main():
              "  5) Görünürlük → PLANLA → aşağıdaki tarih ve saati gir (Türkiye saati)", "",
              "Aynı MP4 Instagram Reels ve TikTok'ta da kullanılır (açıklamaları aşağıda):",
              "  - Instagram: Reels olarak paylaş; uygulamada 'Planla' ile aynı saate ayarlayabilirsin.",
-             "  - TikTok: tiktok.com/tiktokstudio → Yükle → 'Planla' ile aynı saate ayarla.",
+             f"  - TikTok: tiktok.com/tiktokstudio → Yükle → 'Planla' ile TikTok saatine ayarla (varsayılan {TT_SAAT} TR).",
+             "    TikTok zamanlayıcısı bilgisayarın saat dilimini kullanır: İngiltere saati = Türkiye saati − 3.",
              "  - Ses: TikTok/Instagram'da telifli müzik ekleme; videodaki kendi seslerimiz yeterli.",
              "  - Profil bağlantısına (bio) WhatsApp kanal linkini koy, açıklamalar oraya yönlendiriyor.", ""]
     for v in spec["videolar"]:
@@ -96,7 +99,7 @@ def main():
                   "ETİKETLER:", ", ".join(v["etiketler"]), "",
                   "INSTAGRAM REELS AÇIKLAMASI:", v.get("baslik_sosyal", v["baslik"]), "", social_text(v), "",
                   CTA_SOSYAL, "", v.get("ig_etiketler", TAGS_IG), "",
-                  "TIKTOK AÇIKLAMASI:", f"{v.get('baslik_sosyal', v['baslik'])} {social_text(v)}", "",
+                  f"TIKTOK AÇIKLAMASI (TikTok'ta {v['tarih']} saat {v.get('tt_saat', TT_SAAT)} TR = {int(v.get('tt_saat', TT_SAAT)[:2]) - 3:02d}{v.get('tt_saat', TT_SAAT)[2:]} UK):", f"{v.get('baslik_sosyal', v['baslik'])} {social_text(v)}", "",
                   "Çok yakında! Lansman indirimi için link profilde 🔗 " + v.get("tt_etiketler", TAGS_TT), "",
                   "Sorulan şarkılar: " + "; ".join(f"{r['sanatci']} – {r['sarki']} ({r['yil']})" for r in rows), ""]
         # MP4'ü klasörün en üstüne kolay bulunsun diye kopyala

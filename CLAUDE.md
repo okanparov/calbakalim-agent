@@ -54,7 +54,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 1. Haftanın planındaki **yıl bulmacası** videoları için `plans/<yıl>-W<hafta>-videolar.json` yaz
    (biçim: `tools/haftalik_paket.py` başındaki açıklama; örnek: `plans/2026-W52-videolar.json`).
    - Her videoda 4 şarkı; `data/kullanilan_sarkilar.json` içindekileri tekrar kullanma.
-   - Yayın saati varsayılan 19:00 (Türkiye). Başlık merak uyandırsın; açıklamaya sadece videoya özel giriş + hashtag yaz,
+   - Yayın saati varsayılan 19:00 (Türkiye). TikTok'ta bulmacalar 22:00 TR'de (19:00 TR kullanıcının elle çektiği
+     plan videolarına ayrılmış; kullanıcı İngiltere saatiyle çalışıyor, UK = TR − 3). Aynı platformda 4–5 saatten yakın iki paylaşım koyma. Başlık merak uyandırsın; açıklamaya sadece videoya özel giriş + hashtag yaz,
      marka çağrısı otomatik eklenir.
 2. Gerekirse `pip install --break-system-packages cairocffi pillow`, sonra `python3 tools/haftalik_paket.py plans/...-videolar.json`.
 3. Oluşan `out/<hafta>.zip` dosyasını SendUserFile ile kullanıcıya gönder ve Studio'da tarih/saat vererek
