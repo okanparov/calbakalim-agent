@@ -15,4 +15,5 @@
 ## Kanalınızı bulduran aramalar
 
 ## Son yüklemeler
-- 2026-12-11 · Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor — 444 izlenme, 1 yorum
+- 2026-12-12 · Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin — 0 izlenme, 0 yorum
+- 2026-12-11 · Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor — 1064 izlenme, 3 yorum
