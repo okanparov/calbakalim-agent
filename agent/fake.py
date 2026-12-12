@@ -50,14 +50,22 @@ def _call(name, kw):
     if name == "search.list":
         return {"items": [{"id": {"videoId": "s1"}}, {"id": {"videoId": "s2"}}]}
     if name == "commentThreads.list":
-        def th(i, mine_reply=False, text="Harika oyun!"):
-            t = {"snippet": {"videoId": "vid1", "topLevelComment": {"id": f"c{i}", "snippet": {
-                "authorDisplayName": f"izleyici{i}", "authorChannelId": {"value": f"UCx{i}"}, "textDisplay": text,
-                "likeCount": 1, "publishedAt": "2026-12-05T12:00:00Z"}}}}
-            if mine_reply:
-                t["replies"] = {"comments": [{"snippet": {"authorChannelId": {"value": CID}}}]}
+        def c(i, author, text, t):
+            return {"id": i, "snippet": {"authorDisplayName": author, "authorChannelId": {"value": author},
+                                         "textDisplay": text, "likeCount": 0, "publishedAt": t}}
+
+        def th(i, text, replies=()):
+            t = {"snippet": {"videoId": "vid1", "totalReplyCount": len(replies),
+                             "topLevelComment": c(f"c{i}", f"UCx{i}", text, "2026-12-05T12:00:00Z")}}
+            if replies:
+                t["replies"] = {"comments": [c(f"c{i}.{k}", a, tx, f"2026-12-05T13:0{k}:00Z")
+                                             for k, (a, tx) in enumerate(replies)]}
             return t
-        return {"items": [th(1, text="Nereden alabilirim?"), th(2, mine_reply=True), th(3, text="Çok eğlendik 😂")]}
+        return {"items": [
+            th(1, "Nereden alabilirim?"),                                   # cevapsız -> bekler
+            th(2, "Harika oyun!", [(CID, "Teşekkürler!")]),                 # son söz kanalda -> beklemez
+            th(3, "Çok eğlendik", [(CID, "Ne güzel!"), ("UCx3", "Ne zaman çıkıyor?")]),  # kanal sonrası yanıt -> bekler
+        ]}
     if name == "comments.insert":
         return {"id": "reply_" + kw["body"]["snippet"]["parentId"]}
     if name == "videos.insert":

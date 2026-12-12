@@ -1,7 +1,12 @@
-"""Kanaldaki cevaplanmamış yorumları toplar.
+"""Kanaldaki cevap bekleyen yorumları toplar.
 
-Çıktı: data/comments/pending.json  (Claude bunu okuyup data/comments/drafts.json içine cevap taslakları yazar)
-Cevaplanmış, onaylanmış veya atlanmış yorumlar tekrar listelenmez.
+Bir yorum dizisi (ana yorum + altındaki yanıtlar), dizideki SON mesaj kanaldan değilse cevap bekliyor sayılır.
+Böylece kanalın cevabından sonra gelen yanıtlar da yakalanır.
+
+Çıktı: data/comments/pending.json
+  comment_id   : ana yorumun kimliği (YouTube'da cevap bu diziye yazılır)
+  reply_to_id  : cevap beklenen son mesajın kimliği (tekrar listelememek için)
+  text         : son mesaj;  context: dizideki önceki mesajlar (varsa)
 """
 import sys
 from pathlib import Path
@@ -12,15 +17,22 @@ from agent.common import DATA, config, my_channel, read_json, services, today, w
 C = DATA / "comments"
 
 
+def msg(c):
+    sn = c["snippet"]
+    return {"id": c["id"], "author": sn.get("authorDisplayName"),
+            "author_id": sn.get("authorChannelId", {}).get("value"), "text": sn.get("textDisplay"),
+            "likes": sn.get("likeCount", 0), "published": sn.get("publishedAt")}
+
+
 def main():
     limit = config()["comments"]["fetch_limit"]
     yt, _ = services()
-    ch = my_channel(yt)
-    cid = ch["id"]
+    cid = my_channel(yt)["id"]
 
     handled = set(read_json(C / "handled.json", []))
-    handled |= {d["comment_id"] for d in read_json(C / "drafts.json", [])}
-    handled |= {d["comment_id"] for d in read_json(C / "approved.json", [])}
+    for f in ("drafts.json", "approved.json"):
+        for d in read_json(C / f, []):
+            handled.add(d.get("reply_to_id") or d["comment_id"])
 
     pending, token, seen = [], None, 0
     while seen < limit:
@@ -30,25 +42,35 @@ def main():
         for th in res.get("items", []):
             seen += 1
             top = th["snippet"]["topLevelComment"]
-            sn = top["snippet"]
-            if sn.get("authorChannelId", {}).get("value") == cid:
-                continue  # kendi yorumumuz
-            replies = th.get("replies", {}).get("comments", [])
-            if any(r["snippet"].get("authorChannelId", {}).get("value") == cid for r in replies):
-                handled.add(top["id"])
-                continue  # zaten cevaplamışız
-            if top["id"] in handled:
+            msgs = [msg(top)]
+            n_replies = th["snippet"].get("totalReplyCount", 0)
+            if n_replies:
+                if n_replies > len(th.get("replies", {}).get("comments", [])):
+                    reps = yt.comments().list(part="snippet", parentId=top["id"], maxResults=100,
+                                              textFormat="plainText").execute().get("items", [])
+                else:
+                    reps = th.get("replies", {}).get("comments", [])
+                msgs += [msg(r) for r in reps]
+            msgs.sort(key=lambda m: m["published"] or "")
+            last = msgs[-1]
+            if last["author_id"] == cid:
+                for m in msgs:
+                    handled.add(m["id"])  # son söz bizde
                 continue
-            pending.append({"comment_id": top["id"], "video_id": th["snippet"].get("videoId"),
-                            "author": sn.get("authorDisplayName"), "text": sn.get("textDisplay"),
-                            "likes": sn.get("likeCount", 0), "published": sn.get("publishedAt")})
+            if last["id"] in handled:
+                continue
+            pending.append({"comment_id": top["id"], "reply_to_id": last["id"],
+                            "video_id": th["snippet"].get("videoId"), "author": last["author"],
+                            "text": last["text"], "likes": last["likes"], "published": last["published"],
+                            "context": [{"author": m["author"], "kanal": m["author_id"] == cid, "text": m["text"]}
+                                        for m in msgs[:-1]]})
         token = res.get("nextPageToken")
         if not token:
             break
 
     write_json(C / "pending.json", {"fetched": today(), "channel_id": cid, "items": pending})
     write_json(C / "handled.json", sorted(handled))
-    print(f"{len(pending)} cevaplanmamış yorum -> data/comments/pending.json")
+    print(f"{len(pending)} cevap bekleyen yorum -> data/comments/pending.json")
 
 
 if __name__ == "__main__":

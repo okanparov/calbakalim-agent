@@ -37,7 +37,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 ## Görevler
 ### Yorum taslakları (günlük)
 `pending.json` içindeki her yorum için `drafts.json` listesine şu biçimde ekle:
-`{"comment_id": "...", "video_id": "...", "author": "...", "text": "...", "reply": "...", "note": "..."}`
+`{"comment_id": "...", "reply_to_id": "...", "video_id": "...", "author": "...", "text": "...", "reply": "...", "note": "..."}`
+(`comment_id` ve `reply_to_id` pending.json'dan aynen kopyalanır. `context` varsa konuşmanın öncesini okuyup ona göre cevap yaz.)
 - Kısa (1–2 cümle), kişiye özel, yorumun içeriğine cevap ver. Kopyala-yapıştır cevap verme.
 - Satın alma sorularında henüz satışta olmadığını, çok yakında geleceğini söyle; lansman indirimi için WhatsApp kanalına katılmalarını öner (linki ver). Fiyat, kargo, stok gibi bilgileri uydurma; emin değilsen `note` alanına "kullanıcıya sor" yaz.
 - Hakaret, spam, siyaset, şikâyet/iade içeren yorumlara cevap yazma; `reply` boş bırak, `note` alanında nedenini yaz.

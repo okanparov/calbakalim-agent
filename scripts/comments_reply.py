@@ -29,7 +29,9 @@ def main():
         try:
             res = yt.comments().insert(part="snippet", body={"snippet": {"parentId": a["comment_id"], "textOriginal": text}}).execute()
             sent.append({**a, "reply_id": res.get("id"), "sent": today()})
-            handled.add(a["comment_id"])
+            handled.add(a.get("reply_to_id") or a["comment_id"])
+            if res.get("id"):
+                handled.add(res["id"])
             print(f"Gönderildi: {a['comment_id']}")
         except Exception as e:
             print(f"HATA {a['comment_id']}: {e}")
