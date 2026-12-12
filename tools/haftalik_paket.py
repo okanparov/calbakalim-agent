@@ -32,6 +32,19 @@ Web: calbakalim.com
 Instagram/TikTok @calbakalimoyun"""
 
 
+CTA_SOSYAL = """🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!
+Lansmanda %10 indirim için WhatsApp kanalımıza katıl, link profilde 🔗"""
+
+TAGS_IG = "#şarkıtahmin #müziktesti #nostalji #türkçepop #kutuoyunu #oyungecesi #çalbakalım"
+TAGS_TT = "#şarkıtahmin #müzik #nostalji #türkçepop #fyp #keşfet #çalbakalım"
+
+
+def social_text(v):
+    """YouTube açıklamasındaki girişi alır, YouTube'a özel hashtag satırlarını atar."""
+    intro = "\n".join(l for l in v["aciklama"].strip().splitlines() if not l.strip().startswith("#")).strip()
+    return intro
+
+
 def main():
     spec_path = Path(sys.argv[1])
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
@@ -56,7 +69,12 @@ def main():
              "YouTube Studio → Oluştur → Video yükle. Her video için:",
              "  1) MP4'ü seç  2) Başlık/açıklama/etiketleri yapıştır",
              "  3) Kitle: 'Hayır, çocuklar için yapılmadı'  4) Kategori: Eğlence",
-             "  5) Görünürlük → PLANLA → aşağıdaki tarih ve saati gir (Türkiye saati)", ""]
+             "  5) Görünürlük → PLANLA → aşağıdaki tarih ve saati gir (Türkiye saati)", "",
+             "Aynı MP4 Instagram Reels ve TikTok'ta da kullanılır (açıklamaları aşağıda):",
+             "  - Instagram: Reels olarak paylaş; uygulamada 'Planla' ile aynı saate ayarlayabilirsin.",
+             "  - TikTok: tiktok.com/tiktokstudio → Yükle → 'Planla' ile aynı saate ayarla.",
+             "  - Ses: TikTok/Instagram'da telifli müzik ekleme; videodaki kendi seslerimiz yeterli.",
+             "  - Profil bağlantısına (bio) WhatsApp kanal linkini koy, açıklamalar oraya yönlendiriyor.", ""]
     for v in spec["videolar"]:
         sezon = v.get("sezon", 1)
         kartlar = ",".join(f"{int(k):03d}" for k in v["kartlar"])
@@ -73,6 +91,10 @@ def main():
                   "BAŞLIK:", v["baslik"], "",
                   "AÇIKLAMA:", v["aciklama"].strip(), "", CTA, "",
                   "ETİKETLER:", ", ".join(v["etiketler"]), "",
+                  "INSTAGRAM REELS AÇIKLAMASI:", v.get("baslik_sosyal", v["baslik"]), "", social_text(v), "",
+                  CTA_SOSYAL, "", v.get("ig_etiketler", TAGS_IG), "",
+                  "TIKTOK AÇIKLAMASI:", f"{v.get('baslik_sosyal', v['baslik'])} {social_text(v)}", "",
+                  "Çok yakında! Lansman indirimi için link profilde 🔗 " + v.get("tt_etiketler", TAGS_TT), "",
                   "Sorulan şarkılar: " + "; ".join(f"{r['sanatci']} – {r['sarki']} ({r['yil']})" for r in rows), ""]
         # MP4'ü klasörün en üstüne kolay bulunsun diye kopyala
         shutil.copy(out / v["ad"] / f"{v['ad']}.mp4", out / f"{v['ad']}.mp4")
