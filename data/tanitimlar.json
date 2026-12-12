@@ -1,0 +1,34 @@
+[
+ {
+  "platform": "tiktok",
+  "video": "ilk TikTok gönderisi",
+  "tarih": "2026-12-1x",
+  "butce_tl": 30,
+  "hedef_ulke": "Türkiye",
+  "hedef": "görüntüleme",
+  "sonuc": {
+   "izlenme": 2100,
+   "turkiye_orani": 97.6,
+   "yas": {
+    "18-24": 16,
+    "25-34": 25,
+    "35-44": 21,
+    "45-54": 16,
+    "55+": 22
+   },
+   "erkek": 57,
+   "kadin": 42
+  },
+  "not": "Organik TikTok videolarında Almanya %65, Türkiye %2–7 iken tanıtımlı video %97,6 Türkiye. ~14 TL / 1000 izlenme."
+ },
+ {
+  "platform": "tiktok",
+  "video": "Nasıl oynanır (YouTube ile nasıl oynanır anlatımı)",
+  "tarih": "2026-12-12",
+  "butce_tl": null,
+  "hedef_ulke": "Türkiye",
+  "hedef": null,
+  "sonuc": null,
+  "not": "Tanıtım devam ediyor; bitince kullanıcı sonuçları paylaşacak (izlenme, Türkiye oranı, ort. izlenme süresi, takipçi, profil ziyareti)."
+ }
+]

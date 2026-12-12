@@ -33,6 +33,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - `data/uploads/queue.json` – yükleme sırası (push edilince otomatik yüklenir)
 - `data/yayinlar.json` – yayınlanan videolar (elle yüklenenler dahil: video adı, YouTube ID, tarih, format, şarkılar).
   Kullanıcı yeni bir video linki paylaştığında buraya ekle; raporlarda videoları format bazında karşılaştırmak için kullan.
+- `data/tanitimlar.json` – ücretli tanıtım denemeleri ve sonuçları (bütçe, izlenme, ülke oranı, takipçi).
+  Not: TikTok organik dağıtımı kullanıcı İngiltere'den yüklediği için Almanya ağırlıklı gidiyor; Türkiye hedefli küçük tanıtım çok etkili.
 - `plans/` – haftalık/aylık içerik planları
 
 ## Görevler
