@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "period": [
-    "2026-11-13",
-    "2026-12-10"
+    "2026-11-14",
+    "2026-12-11"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 1,
     "total_views": 0,
-    "videos": 0
+    "videos": 1
   },
   "summary": {
     "views": 0,
@@ -20,17 +20,6 @@
     "shares": 0
   },
   "daily": [
-    {
-      "day": "2026-11-13",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-14",
       "views": 0,
@@ -305,10 +294,30 @@
       "likes": 0,
       "comments": 0,
       "shares": 0
+    },
+    {
+      "day": "2026-12-09",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
     }
   ],
   "top_videos": [],
   "traffic_sources": [],
   "search_terms": [],
-  "recent_uploads": []
+  "recent_uploads": [
+    {
+      "video": "JB_9Xn1pnj8",
+      "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
+      "published": "2026-12-11",
+      "views": 444,
+      "likes": 5,
+      "comments": 1
+    }
+  ]
 }
