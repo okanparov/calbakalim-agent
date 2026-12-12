@@ -36,6 +36,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Kullanıcı yeni bir video linki paylaştığında buraya ekle; raporlarda videoları format bazında karşılaştırmak için kullan.
 - `data/tanitimlar.json` – ücretli tanıtım denemeleri ve sonuçları (bütçe, izlenme, ülke oranı, takipçi).
   Not: TikTok organik dağıtımı kullanıcı İngiltere'den yüklediği için Almanya ağırlıklı gidiyor; Türkiye hedefli küçük tanıtım çok etkili.
+- `data/promo_comments.json` – yayındaki videolara otomatik yazılan WhatsApp linkli tanıtım yorumları (promo.yml, 19:30 ve 08:00 TR).
+  Sabitleme API'de yok: yeni bir kayıt eklendiyse günlük özette kullanıcıya "şu videodaki yorumu sabitle" diye hatırlat.
 - `plans/` – haftalık/aylık içerik planları
 
 ## Görevler
