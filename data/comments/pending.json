@@ -1,5 +1,27 @@
 {
   "fetched": "2026-12-12",
   "channel_id": "UC_s8BCXlZGStLZf1lE02ESA",
-  "items": []
+  "items": [
+    {
+      "comment_id": "Ugz9gS46ut_M9kiKiDl4AaABAg",
+      "reply_to_id": "Ugz9gS46ut_M9kiKiDl4AaABAg.AeI7iDpy45yAeJj-65_c41",
+      "video_id": "JB_9Xn1pnj8",
+      "author": "@okanilker",
+      "text": "@CalBakalimOyunteşekkürler. Kanalı takibe başladım. Yalnız bir indirim kodu yok. Onu sonra mı paylaşacaksınız?",
+      "likes": 0,
+      "published": "2026-12-12T11:41:45Z",
+      "context": [
+        {
+          "author": "@okanilker",
+          "kanal": false,
+          "text": "4 te 3 yapabildim😢 oyunu ne zaman ve nereden alabiliriz?"
+        },
+        {
+          "author": "@CalBakalimOyun",
+          "kanal": true,
+          "text": "\"4'te 3 hiç fena değil, çoğu kişi 1'de kalıyor! 😄 Çal Bakalım çok yakında geliyor; WhatsApp kanalımıza katılırsan lansmanda %10 indirimle ilk sen haberdar olursun: https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z"
+        }
+      ]
+    }
+  ]
 }
