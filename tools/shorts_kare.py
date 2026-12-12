@@ -127,12 +127,14 @@ def logo(ctx, cx, cy, size=120, angle=-6):
     ctx.restore()
 
 
-def make_options(year, seed):
-    """Doğru yılın konumunu (sol/orta/sağ) rastgele seçip çeldiricileri buna göre üretir."""
+def make_options(year, seed, pos=None):
+    """Doğru yılı istenen konuma (0 sol, 1 orta, 2 sağ; yoksa rastgele) koyup çeldiricileri buna göre üretir."""
     rnd = random.Random(seed)
     below = [y for y in range(year - 8, year - 1)]
     above = [y for y in range(year + 2, min(year + 9, 2027))]
-    pos = rnd.choice([0, 1, 2] if len(above) >= 2 else [1, 2] if above else [2])
+    allowed = [0, 1, 2] if len(above) >= 2 else [1, 2] if above else [2]
+    if pos not in allowed:
+        pos = rnd.choice(allowed)
     if pos == 0:
         d = rnd.sample(above, 2)
     elif pos == 1:

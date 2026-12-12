@@ -107,9 +107,15 @@ def main():
     i = 1
     intro(out / f"{i:02d}_giris.png", len(nos))
     used = []
+    prnd = random.Random(a.ad + a.kartlar)
+    positions = []
+    while len(positions) < len(nos):
+        blk = [0, 1, 2]
+        prnd.shuffle(blk)
+        positions += blk
     for q, no in enumerate(nos, 1):
         r = next(x for x in db if x["no"] == no)
-        opts = K.make_options(r["yil"], f"{r['sarki']}{r['yil']}")
+        opts = K.make_options(r["yil"], f"{r['sarki']}{r['yil']}", pos=positions[q - 1])
         p_soru, p_cevap = K.build(r["sanatci"], r["sarki"], r["yil"], opts, tmp, no=no)
         i += 1
         shutil.move(p_soru, out / f"{i:02d}_soru{q}.png")
@@ -119,7 +125,7 @@ def main():
             K.soru_frame(r["sanatci"], r["sarki"], opts, n, sayim / f"soru{q}_{n}.png")
         i += 1
         shutil.move(p_cevap, out / f"{i:02d}_cevap{q}.png")
-        used.append(f"S{a.sezon}-{no} {r['sanatci']} – {r['sarki']} ({r['yil']}), seçenekler {opts}")
+        used.append(f"S{a.sezon}-{no} {r['sanatci']} – {r['sarki']} ({r['yil']}), seçenekler {opts}, doğru: {'sol orta sağ'.split()[opts.index(r['yil'])]}")
     i += 1
     outro(out / f"{i:02d}_kapanis.png")
     shutil.rmtree(tmp)
