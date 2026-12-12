@@ -18,7 +18,7 @@ def _video(i, title, views):
     return {"id": f"vid{i}", "snippet": {"title": title, "channelTitle": "Kanal", "publishedAt": "2026-12-01T10:00:00Z",
                                          "tags": ["oyun"]},
             "statistics": {"viewCount": str(views), "likeCount": "10", "commentCount": "2"},
-            "contentDetails": {"duration": "PT45S"}}
+            "contentDetails": {"duration": "PT45S"}, "status": {"privacyStatus": "public" if i % 2 == 0 else "private"}}
 
 
 def _call(name, kw):
@@ -44,7 +44,8 @@ def _call(name, kw):
         if kw.get("chart") == "mostPopular":
             return {"items": [_video(i, f"Popüler video {i}", 100000 - i) for i in range(3)]}
         ids = kw.get("id", "").split(",")
-        return {"items": [_video(i, f"Video {v}", 500) | {"id": v} for i, v in enumerate(ids) if v]}
+        return {"items": [_video(i, f"Video {v}", 500) | {"id": v, "status": {"privacyStatus": "private" if v.endswith("2") else "public"}}
+                          for i, v in enumerate(ids) if v]}
     if name == "playlistItems.list":
         return {"items": [{"contentDetails": {"videoId": "vid1"}}, {"contentDetails": {"videoId": "vid2"}}]}
     if name == "search.list":
@@ -66,6 +67,8 @@ def _call(name, kw):
             th(2, "Harika oyun!", [(CID, "Teşekkürler!")]),                 # son söz kanalda -> beklemez
             th(3, "Çok eğlendik", [(CID, "Ne güzel!"), ("UCx3", "Ne zaman çıkıyor?")]),  # kanal sonrası yanıt -> bekler
         ]}
+    if name == "commentThreads.insert":
+        return {"id": "promo_" + kw["body"]["snippet"]["videoId"]}
     if name == "comments.insert":
         return {"id": "reply_" + kw["body"]["snippet"]["parentId"]}
     if name == "videos.insert":

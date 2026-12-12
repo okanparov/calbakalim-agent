@@ -31,3 +31,8 @@ upload:
   audited: false
   default_privacy: "private"
   category_id: "24"
+
+promo_comment:
+  # Yayındaki her videoya WhatsApp linkli bir yorum yazar (kullanıcı onayıyla açılır; sabitleme elle yapılır)
+  enabled: false
+  text: "🎶 Çal Bakalım çok yakında! WhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim 👉 https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z"

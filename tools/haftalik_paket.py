@@ -27,13 +27,13 @@ ROOT = Path(__file__).resolve().parent.parent
 USED = ROOT / "data" / "kullanilan_sarkilar.json"
 
 CTA = """🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!
-WhatsApp kanalımıza katıl, lansmanda %10 indirim 👉 https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
+WhatsApp kanalımıza katıl: lansmanda ilk 100 kişiye %50 indirim 👉 https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
 Web: calbakalim.com
 Instagram/TikTok @calbakalimoyun"""
 
 
 CTA_SOSYAL = """🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!
-Lansmanda %10 indirim için WhatsApp kanalımıza katıl, link profilde 🔗"""
+WhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗"""
 
 TT_SAAT = "22:00"  # TikTok'ta 19:00 TR kullanıcının plan videolarına ayrıldı
 
@@ -100,7 +100,7 @@ def main():
                   "INSTAGRAM REELS AÇIKLAMASI:", v.get("baslik_sosyal", v["baslik"]), "", social_text(v), "",
                   CTA_SOSYAL, "", v.get("ig_etiketler", TAGS_IG), "",
                   f"TIKTOK AÇIKLAMASI (TikTok'ta {v['tarih']} saat {v.get('tt_saat', TT_SAAT)} TR = {int(v.get('tt_saat', TT_SAAT)[:2]) - 3:02d}{v.get('tt_saat', TT_SAAT)[2:]} UK):", f"{v.get('baslik_sosyal', v['baslik'])} {social_text(v)}", "",
-                  "Çok yakında! Lansman indirimi için link profilde 🔗 " + v.get("tt_etiketler", TAGS_TT), "",
+                  "Çok yakında! İlk 100 kişiye %50 indirim, link profilde 🔗 " + v.get("tt_etiketler", TAGS_TT), "",
                   "Sorulan şarkılar: " + "; ".join(f"{r['sanatci']} – {r['sarki']} ({r['yil']})" for r in rows), ""]
         # MP4'ü klasörün en üstüne kolay bulunsun diye kopyala
         shutil.copy(out / v["ad"] / f"{v['ad']}.mp4", out / f"{v['ad']}.mp4")

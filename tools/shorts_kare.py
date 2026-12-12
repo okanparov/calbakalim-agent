@@ -290,7 +290,7 @@ def build(artist, song, year, opts, out, no=None):
     card_image(c, card_for_year(year, no=no), W / 2, 900, 560)
     options(c, opts, 1280, correct=year)
     text_c(c, "Bildin mi?", W / 2, 1560, GOLD, "Black", 72)
-    footer(c, "Çal Bakalım çok yakında!", "WhatsApp kanalımıza katıl, lansmanda %10 indirim!", "calbakalim.com")
+    footer(c, "Çal Bakalım çok yakında!", "WhatsApp kanalına katıl: ilk 100 kişiye %50 indirim!", "calbakalim.com")
     p2 = out / f"{year}_{slug}_cevap.png"
     s.write_to_png(str(p2))
     return p1, p2

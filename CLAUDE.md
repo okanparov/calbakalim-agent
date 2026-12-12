@@ -19,8 +19,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
 - WhatsApp kanalı (lansman indirimi): https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
   Video açıklamalarına ve satın alma sorusu soran yorum cevaplarına bu linki doğrudan koy.
-- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için WhatsApp kanalına yönlendir (kanala katılanlara lansmanda %10 indirim); "sipariş ver", fiyat veya tarih verme.
-  İndirim kodu lansman günü WhatsApp kanalında açıklanacak (kullanıcı teyidi, 12 Aralık).
+- **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için WhatsApp kanalına yönlendir (teklif: lansmanda indirim kodu kanalda paylaşılacak, **kodu ilk kullanan 100 kişiye %50 indirim**; kodun ikas'ta 100 kullanım sınırıyla açılması kullanıcıda); "sipariş ver", fiyat veya tarih verme.
+  İndirim kodu lansman günü WhatsApp kanalında açıklanacak (kullanıcı teyidi, 12 Aralık). "%50 ilk 100 kişi" teklifi 12 Aralık kararı.
+  Başlangıç: 12 Aralık WhatsApp kanalı 0 takipçi. Kullanıcıdan haftalık takipçi sayısını iste ve raporda izle.
   (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
 - Telif: videolarda şarkı kaydı duyulmaz; yıl bulmacalarında şarkı adı/sanatçı ekranda yazıyla verilir, oyun çekimlerinde müzik sesi kısılıp oyuncu tepkileri bırakılır.
 

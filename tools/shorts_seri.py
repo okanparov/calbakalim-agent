@@ -40,9 +40,9 @@ def outro(path):
     K.text_c(c, "Kaç puan aldın?", K.W / 2, 900, K.WHITE, "Black", 84)
     K.text_c(c, "Yorumlara yaz!", K.W / 2, 1000, K.GOLD, "Black", 84)
     K.text_c(c, "Çal Bakalım çok yakında!", K.W / 2, 1330, K.CYAN, "Bold", 54)
-    K.text_c(c, "WhatsApp kanalımıza katıl,", K.W / 2, 1430, K.WHITE, "SemiBold", 44)
-    K.text_c(c, "lansmanda %10 indirim!", K.W / 2, 1495, K.WHITE, "SemiBold", 44)
-    K.text_c(c, "Link açıklamada", K.W / 2, 1600, K.GOLD, "Bold", 44)
+    K.text_c(c, "WhatsApp kanalına katılan", K.W / 2, 1430, K.WHITE, "SemiBold", 44)
+    K.text_c(c, "ilk 100 kişiye %50 indirim!", K.W / 2, 1495, K.GOLD, "Black", 50)
+    K.text_c(c, "Link profilde ve sabit yorumda", K.W / 2, 1600, K.CYAN, "Bold", 44)
     K.text_c(c, "calbakalim.com", K.W / 2, 1760, K.CYAN, "SemiBold", 38)
     s.write_to_png(str(path))
 
