@@ -38,6 +38,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Not: TikTok organik dağıtımı kullanıcı İngiltere'den yüklediği için Almanya ağırlıklı gidiyor; Türkiye hedefli küçük tanıtım çok etkili.
 - `data/promo_comments.json` – yayındaki videolara otomatik yazılan WhatsApp linkli tanıtım yorumları (promo.yml, 19:30 ve 08:00 TR).
   Sabitleme API'de yok: yeni bir kayıt eklendiyse günlük özette kullanıcıya "şu videodaki yorumu sabitle" diye hatırlat.
+- `data/olaylar.json` – verileri etkileyen dış olaylar (ör. arkadaş grubuna link paylaşımı). Rapor/plan yorumlarken bu tarihlerdeki
+  artışları organik saymadan ayrı belirt.
 - `plans/` – haftalık/aylık içerik planları
 
 ## Görevler
