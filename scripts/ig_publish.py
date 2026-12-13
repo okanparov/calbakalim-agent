@@ -32,6 +32,21 @@ def render(item):
     return ROOT / "out" / ad / f"{ad}.mp4"
 
 
+def dene():
+    """Sıradaki ilk videoyu yayınlamadan üretir (sıra her değiştiğinde Actions'ta kontrol)."""
+    q = [x for x in read_json(Q, []) if x.get("durum") == "bekliyor"]
+    if not q:
+        return
+    item = sorted(q, key=lambda x: x["zaman"])[0]
+    path = render(item)
+    import json
+    dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True).stdout.strip()
+    write_json(DATA / "instagram" / "deneme.json", {"ad": item["ad"], "boyut_kb": path.stat().st_size // 1024, "sure_sn": dur,
+                                                    "hesap": ig.me().get("username")})
+    print(json.dumps({"ad": item["ad"], "sure": dur}))
+
+
 def main():
     q = read_json(Q, [])
     now = dt.datetime.now(dt.timezone.utc)
@@ -54,4 +69,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    dene() if sys.argv[1:] == ["dene"] else main()

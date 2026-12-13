@@ -31,7 +31,11 @@ jobs:
           p = pathlib.Path("data/instagram/yayin_sirasi.json")
           q = json.loads(p.read_text()) if p.exists() else []
           now = dt.datetime.now(dt.timezone.utc)
-          print("var=" + str(any(x.get("durum") == "bekliyor" and dt.datetime.fromisoformat(x["zaman"]) <= now for x in q)).lower())
+          due = any(x.get("durum") == "bekliyor" and dt.datetime.fromisoformat(x["zaman"]) <= now for x in q)
+          import os
+          deneme = (not due) and os.environ.get("GITHUB_EVENT_NAME") == "push" and any(x.get("durum") == "bekliyor" for x in q)
+          print("var=" + str(due or deneme).lower())
+          print("mod=" + ("dene" if deneme else "yayin"))
           PY
       - uses: actions/setup-python@v5
         if: steps.kontrol.outputs.var == 'true'
@@ -45,7 +49,7 @@ jobs:
           pip install -r requirements.txt cairocffi pillow
       - name: Yayınla
         if: steps.kontrol.outputs.var == 'true'
-        run: python scripts/ig_publish.py
+        run: python scripts/ig_publish.py ${{ steps.kontrol.outputs.mod == 'dene' && 'dene' || '' }}
       - name: Kaydet
         if: always() && steps.kontrol.outputs.var == 'true'
         run: |
