@@ -10,7 +10,6 @@ on:
       - agent/ig.py
       - scripts/ig_report.py
       - scripts/ig_comments.py
-      - scripts/ig_tani.py
       - config.yaml
 
 permissions:
@@ -44,9 +43,6 @@ jobs:
       - name: Cevaplanmamış yorumlar
         if: always()
         run: python scripts/comments_fetch.py
-      - name: Instagram token teşhisi
-        if: always()
-        run: python scripts/ig_tani.py
       - name: Instagram raporu
         if: always()
         run: python scripts/ig_report.py
