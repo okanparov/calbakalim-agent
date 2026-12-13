@@ -11,6 +11,7 @@ on:
       - scripts/ig_report.py
       - scripts/ig_comments.py
       - scripts/ig_tani.py
+      - config.yaml
 
 permissions:
   contents: write
