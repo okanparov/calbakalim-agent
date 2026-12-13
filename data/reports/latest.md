@@ -49,5 +49,5 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 
 ## Son yüklemeler
 - 2026-12-13 · Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin — 20 izlenme, 1 yorum
-- 2026-12-12 · Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin — 596 izlenme, 3 yorum
+- 2026-12-12 · Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin — 612 izlenme, 3 yorum
 - 2026-12-11 · Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor — 1233 izlenme, 7 yorum
