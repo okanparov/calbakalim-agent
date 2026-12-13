@@ -28,7 +28,9 @@ def render(item):
         cmd = ["python3", "tools/shorts_kapisma.py", "--ad", ad, "--sezon", str(item.get("sezon", 1)), "--turlar", item["turlar"]]
     else:
         cmd = ["python3", "tools/shorts_seri.py", "--ad", ad, "--sezon", str(item.get("sezon", 1)), "--kartlar", item["kartlar"]]
-    subprocess.run(cmd, cwd=ROOT, check=True)
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError(f"Video üretilemedi: {(r.stderr or r.stdout)[-800:]}")
     return ROOT / "out" / ad / f"{ad}.mp4"
 
 
@@ -69,4 +71,12 @@ def main():
 
 
 if __name__ == "__main__":
-    dene() if sys.argv[1:] == ["dene"] else main()
+    if sys.argv[1:] == ["dene"]:
+        try:
+            dene()
+        except BaseException as e:
+            import traceback
+            write_json(DATA / "instagram" / "deneme.json", {"hata": str(e)[:300], "iz": traceback.format_exc()[-1500:]})
+            raise
+    else:
+        main()
