@@ -15,6 +15,10 @@ from agent.common import DATA, today, write_json  # noqa: E402
 
 
 def main():
+    if ig.facebook_token():  # sistem kullanıcısı token'ı: süresiz, yenileme gerekmez
+        write_json(DATA / "instagram" / "token.json", {"kontrol": today(), "bitis": "süresiz (sistem kullanıcısı)", "yeni_token_gerekli": False})
+        print("Sistem kullanıcısı token'ı: süresiz.")
+        return
     r = requests.get("https://graph.instagram.com/refresh_access_token",
                      params={"grant_type": "ig_refresh_token", "access_token": ig.token()}, timeout=60).json()
     if "error" in r:

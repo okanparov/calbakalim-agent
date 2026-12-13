@@ -8,7 +8,6 @@ import time
 import requests
 
 VER = "v23.0"
-BASE = f"https://graph.instagram.com/{VER}"
 
 
 def token():
@@ -22,8 +21,31 @@ class IGError(RuntimeError):
     pass
 
 
+def facebook_token():
+    """Sistem kullanıcısı / Facebook girişi token'ı (EAA…) graph.facebook.com'da çalışır; Instagram girişi token'ı graph.instagram.com'da."""
+    return token().startswith("EAA")
+
+
+def base():
+    return f"https://graph.{'facebook' if facebook_token() else 'instagram'}.com/{VER}"
+
+
+def user_id():
+    """Instagram hesap kimliği. Facebook token'ında me/ ucu Instagram hesabını vermez: config.yaml > instagram.user_id."""
+    if not facebook_token():
+        j = get("me", fields="user_id")
+        return j.get("user_id") or j["id"]
+    import yaml
+    from pathlib import Path
+    cfg = yaml.safe_load(open(Path(__file__).resolve().parent.parent / "config.yaml", encoding="utf-8"))
+    uid = str((cfg.get("instagram") or {}).get("user_id") or os.environ.get("IG_USER_ID") or "").strip()
+    if not uid:
+        raise SystemExit("config.yaml > instagram.user_id eksik (Instagram hesap kimliği).")
+    return uid
+
+
 def call(method, path, **params):
-    url = path if path.startswith("http") else f"{BASE}/{path.lstrip('/')}"
+    url = path if path.startswith("http") else f"{base()}/{path.lstrip('/')}"
     params["access_token"] = token()
     for attempt in range(3):
         r = requests.request(method, url, params=params if method == "GET" else None,
@@ -51,11 +73,14 @@ def post(path, **p):
 
 def me():
     """{'user_id': ..., 'username': ..., 'followers_count': ..., 'media_count': ...}"""
-    return get("me", fields="user_id,username,name,followers_count,follows_count,media_count")
+    uid = user_id()
+    j = get(uid if facebook_token() else "me", fields="username,name,followers_count,follows_count,media_count")
+    j["user_id"] = uid
+    return j
 
 
 def recent_media(limit=15):
-    return get("me/media", limit=limit,
+    return get(f"{user_id() if facebook_token() else 'me'}/media", limit=limit,
                fields="id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count").get("data", [])
 
 
