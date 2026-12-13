@@ -75,8 +75,20 @@ def main():
         ).execute())
         pts = {round(float(x["elapsedVideoTimeRatio"]), 2): round(float(x["audienceWatchRatio"]), 3) for x in r}
         pick = lambda t: pts[min(pts, key=lambda k: abs(k - t))] if pts else None  # noqa: E731
-        return {"video": vid, "points": len(pts), "at_05": pick(0.05), "at_10": pick(0.10), "at_25": pick(0.25),
+        secs = iso_secs(durations.get(vid))
+        at_s = lambda sec: pick(sec / secs) if secs else None  # noqa: E731
+        return {"video": vid, "points": len(pts), "seconds": secs, "at_1s": at_s(1), "at_2s": at_s(2), "at_05": pick(0.05), "at_10": pick(0.10), "at_25": pick(0.25),
                 "at_50": pick(0.50), "at_75": pick(0.75), "at_100": pick(1.0)}
+
+    import re
+    def iso_secs(d):
+        m = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+        return (int(m[1] or 0) * 3600 + int(m[2] or 0) * 60 + int(m[3] or 0)) if m else None
+    vids5 = [r["video"] for r in top[:5] if "video" in r]
+    durations = {}
+    if vids5:
+        durations = {v["id"]: v["contentDetails"]["duration"] for v in
+                     yt.videos().list(part="contentDetails", id=",".join(vids5)).execute().get("items", [])}
 
     retention_rows = []
     for r in top[:5]:
@@ -152,8 +164,9 @@ def main():
     md += [f"- {titles_by_id.get(r['video'], r['video'])}: {r['engagedViews']} / {r['views']} "
            f"(%{round(100 * int(r['engagedViews']) / max(int(r['views']), 1), 1)})" for r in eng] or \
           [f"- {r.get('note', '(henüz veri yok)')}" for r in engaged] or ["- (henüz veri yok)"]
-    md += ["", "## İzleyiciyi elde tutma (videonun %5 / %25 / %50 / %100 noktasında hâlâ izleyen oranı)"]
-    md += [f"- {titles_by_id.get(r['video'], r['video'])}: {r['at_05']} / {r['at_25']} / {r['at_50']} / {r['at_100']}"
+    md += ["", "## İzleyiciyi elde tutma (1. sn / 2. sn / videonun %25 / %50 / %100 noktasında hâlâ izleyen oranı)",
+           "Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüsü."]
+    md += [f"- {titles_by_id.get(r['video'], r['video'])}: {r['at_1s']} / {r['at_2s']} / {r['at_25']} / {r['at_50']} / {r['at_100']}"
            for r in retention_rows if "video" in r] or [f"- {r.get('note')}" for r in retention_rows] or ["- (henüz veri yok)"]
     md += ["", "## Son yüklemeler"] + [f"- {r['published']} · {r['title']} — {r['views']} izlenme, {r['comments']} yorum" for r in recent]
 
