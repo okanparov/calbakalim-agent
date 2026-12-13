@@ -1,0 +1,56 @@
+name: Instagram yayını
+
+on:
+  schedule:
+    - cron: "5 * * * *"   # her saat başı +5 dk: zamanı gelen video varsa yayınla
+  push:
+    branches: [main]
+    paths:
+      - data/instagram/yayin_sirasi.json
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sırada video var mı?
+        id: kontrol
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime as dt, pathlib
+          p = pathlib.Path("data/instagram/yayin_sirasi.json")
+          q = json.loads(p.read_text()) if p.exists() else []
+          now = dt.datetime.now(dt.timezone.utc)
+          print("var=" + str(any(x.get("durum") == "bekliyor" and dt.datetime.fromisoformat(x["zaman"]) <= now for x in q)).lower())
+          PY
+      - uses: actions/setup-python@v5
+        if: steps.kontrol.outputs.var == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Araçlar
+        if: steps.kontrol.outputs.var == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg poppler-utils libcairo2 > /dev/null
+          pip install -r requirements.txt cairocffi pillow
+      - name: Yayınla
+        if: steps.kontrol.outputs.var == 'true'
+        run: python scripts/ig_publish.py
+      - name: Kaydet
+        if: always() && steps.kontrol.outputs.var == 'true'
+        run: |
+          git config user.name "calbakalim-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Instagram yayını: $(date +%F)"
+          git pull --rebase && git push

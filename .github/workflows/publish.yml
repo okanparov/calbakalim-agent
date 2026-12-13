@@ -6,6 +6,7 @@ on:
     paths:
       - data/comments/approved.json
       - data/uploads/queue.json
+      - data/comments/ig_approved.json
   workflow_dispatch: {}
 
 permissions:
@@ -22,6 +23,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,6 +34,9 @@ jobs:
 
       - name: Onaylı yorum cevaplarını gönder
         run: python scripts/comments_reply.py
+      - name: Onaylı Instagram cevaplarını gönder
+        if: always()
+        run: python scripts/ig_comments.py reply
       - name: Sıradaki videoları yükle
         if: always()
         run: python scripts/upload.py

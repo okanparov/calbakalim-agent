@@ -45,6 +45,14 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   https://claude.ai/artifact/GM32uLSEbb6ZJqTFf4eyZq (iletişim e-postaları iletisim@calbakalim.com'dan gider).
 - `data/studio/<tarih>.md` – kullanıcının paylaştığı YouTube Studio ekranlarından notlar (API'nin vermediği veya gecikmeli verdiği: kaydırma oranı, yaş, cihaz, ülke). Raporlarda kullan.
 - `plans/` – haftalık/aylık içerik planları
+- **Instagram (@calbakalimoyun, 13 Aralık'ta API bağlandı; token: IG_ACCESS_TOKEN, 60 gün, ayın 1'i/15'i otomatik uzatılır):**
+  - `data/instagram/rapor_latest.md|json` – günlük Instagram raporu (son gönderiler, ort. izleme süresi, takipçi ülkeleri)
+  - `data/comments/ig_pending.json` → taslaklar `ig_drafts.json` (aynı biçim) → kullanıcı onaylayınca `ig_approved.json` (push edilince gönderilir). `ig_approved.json`'a ASLA onaysız yazma.
+  - `data/instagram/yayin_sirasi.json` – Instagram Reels yayın sırası (biçim: `scripts/ig_publish.py` başı). Saatlik iş zamanı gelen videoyu
+    üretip yayınlar. YALNIZCA kendi sesi olan videolar (bulmaca, kapışma); kütüphane müziği gereken "Bu şarkı hangi yıl?" videolarını
+    kullanıcı Business Suite planlayıcısından kendisi paylaşır. Sıraya video eklemeden önce kullanıcının onayını al ve Business Suite'te
+    aynı videoyu planlamadığını sor (çift paylaşım olmasın).
+  - `data/instagram/token.json` – token bitiş tarihi; `yeni_token_gerekli: true` ya da bitişe 10 günden az kaldıysa günlük özette uyar.
 
 ## Görevler
 ### Yorum taslakları (günlük)
