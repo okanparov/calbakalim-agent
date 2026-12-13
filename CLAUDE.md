@@ -43,6 +43,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - `data/kanal_ara/latest.md|json` – kutu oyunu tanıtımı yapan Türkçe YouTube kanalları (abone, son yükleme, herkese açık e-posta).
   `scripts/kanal_ara.py` değişip push edilince ya da Actions'tan elle çalıştırılınca yenilenir. Influencer aday tablosu:
   https://claude.ai/artifact/GM32uLSEbb6ZJqTFf4eyZq (iletişim e-postaları iletisim@calbakalim.com'dan gider).
+- `data/studio/<tarih>.md` – kullanıcının paylaştığı YouTube Studio ekranlarından notlar (API'nin vermediği veya gecikmeli verdiği: kaydırma oranı, yaş, cihaz, ülke). Raporlarda kullan.
 - `plans/` – haftalık/aylık içerik planları
 
 ## Görevler
