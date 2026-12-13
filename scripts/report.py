@@ -46,6 +46,43 @@ def main():
     except Exception as e:  # küçük kanallarda veri olmayabilir
         search_terms = [{"note": f"alınamadı: {e.__class__.__name__}"}]
 
+    def safe(fn, note):
+        try:
+            return fn()
+        except Exception as e:  # küçük kanallarda / desteklenmeyen metrikte rapor bozulmasın
+            return [{"note": f"{note} alınamadı: {e.__class__.__name__}"}]
+
+    # Ülke dağılımı (Türkiye oranı)
+    countries = safe(lambda: rows(ya.reports().query(
+        **base, dimensions="country", sort="-views", maxResults=10, metrics="views,estimatedMinutesWatched",
+    ).execute()), "ülke")
+
+    # Yaş / cinsiyet (izlenme yüzdesi)
+    demographics = safe(lambda: rows(ya.reports().query(
+        **base, dimensions="ageGroup,gender", metrics="viewerPercentage",
+    ).execute()), "demografi")
+
+    # Shorts: akışta görülen vs. izlemeye devam eden (engagedViews); API desteklemezse not düşer
+    engaged = safe(lambda: rows(ya.reports().query(
+        **base, dimensions="video", sort="-views", maxResults=cfg["top_videos"], metrics="views,engagedViews",
+    ).execute()), "aktif izlenme")
+
+    # Video bazında izleyiciyi elde tutma: videonun %0–%100'ünde izleyicinin kaçta kaçı hâlâ izliyor
+    def retention(vid):
+        r = rows(ya.reports().query(
+            **base, dimensions="elapsedVideoTimeRatio", filters=f"video=={vid}",
+            metrics="audienceWatchRatio,relativeRetentionPerformance",
+        ).execute())
+        pts = {round(float(x["elapsedVideoTimeRatio"]), 2): round(float(x["audienceWatchRatio"]), 3) for x in r}
+        pick = lambda t: pts[min(pts, key=lambda k: abs(k - t))] if pts else None  # noqa: E731
+        return {"video": vid, "points": len(pts), "at_05": pick(0.05), "at_10": pick(0.10), "at_25": pick(0.25),
+                "at_50": pick(0.50), "at_75": pick(0.75), "at_100": pick(1.0)}
+
+    retention_rows = []
+    for r in top[:5]:
+        if "video" in r:
+            retention_rows += safe(lambda: [retention(r["video"])], f"elde tutma {r['video']}")
+
     # Video başlıklarını ekle
     ids = [r["video"] for r in top if "video" in r]
     titles = {}
@@ -81,6 +118,7 @@ def main():
                     "total_views": int(stats.get("viewCount", 0)), "videos": int(stats.get("videoCount", 0))},
         "summary": summary, "daily": daily, "top_videos": top, "traffic_sources": traffic,
         "search_terms": search_terms, "recent_uploads": recent,
+        "countries": countries, "demographics": demographics, "engaged_views": engaged, "retention": retention_rows,
     }
 
     md = [f"# Kanal raporu – {report['date']}", "",
@@ -98,6 +136,25 @@ def main():
     md += ["", "## Trafik kaynakları"] + [f"- {r['insightTrafficSourceType']}: {r['views']}" for r in traffic]
     md += ["", "## Kanalınızı bulduran aramalar"] + [
         f"- {r['insightTrafficSourceDetail']}: {r['views']}" for r in search_terms if "insightTrafficSourceDetail" in r] or ["- (henüz veri yok)"]
+    tv = sum(int(r.get("views", 0)) for r in countries if "country" in r)
+    md += ["", "## Ülkeler"] + ([f"- {r['country']}: {r['views']} (%{round(100 * int(r['views']) / tv, 1)})"
+                                 for r in countries if "country" in r] if tv else
+                                [f"- {r.get('note', '(henüz veri yok)')}" for r in countries] or ["- (henüz veri yok)"])
+    ages = {}
+    for r in demographics:
+        if "ageGroup" in r:
+            ages[r["ageGroup"]] = ages.get(r["ageGroup"], 0) + float(r["viewerPercentage"])
+    md += ["", "## Yaş (izlenme %)"] + ([f"- {k.replace('age', '')}: %{round(v, 1)}" for k, v in sorted(ages.items())]
+                                       or ["- (henüz veri yok)"])
+    titles_by_id = {r["video"]: r["title"] for r in recent}
+    md += ["", "## Shorts: izlemeye devam edenler (engagedViews / views)"]
+    eng = [r for r in engaged if "engagedViews" in r]
+    md += [f"- {titles_by_id.get(r['video'], r['video'])}: {r['engagedViews']} / {r['views']} "
+           f"(%{round(100 * int(r['engagedViews']) / max(int(r['views']), 1), 1)})" for r in eng] or \
+          [f"- {r.get('note', '(henüz veri yok)')}" for r in engaged] or ["- (henüz veri yok)"]
+    md += ["", "## İzleyiciyi elde tutma (videonun %5 / %25 / %50 / %100 noktasında hâlâ izleyen oranı)"]
+    md += [f"- {titles_by_id.get(r['video'], r['video'])}: {r['at_05']} / {r['at_25']} / {r['at_50']} / {r['at_100']}"
+           for r in retention_rows if "video" in r] or [f"- {r.get('note')}" for r in retention_rows] or ["- (henüz veri yok)"]
     md += ["", "## Son yüklemeler"] + [f"- {r['published']} · {r['title']} — {r['views']} izlenme, {r['comments']} yorum" for r in recent]
 
     out = DATA / "reports"

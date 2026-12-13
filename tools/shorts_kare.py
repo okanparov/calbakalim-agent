@@ -249,12 +249,25 @@ def card_image(ctx, path, cx, cy, size, angle=-5):
     ctx.restore()
 
 
-def soru_frame(artist, song, opts, n, path):
-    """Soru ekranı; n = geri sayım halkasındaki sayı, halka kalan süreye göre dolu."""
+def serit_ciz(ctx, metin, y=412):
+    """Logonun altında altın renkli şerit (seri başlığı / soru sırası)."""
+    font(ctx, "Black", 50)
+    w = min(ext(ctx, metin).width + 90, W - 80)
+    rrect(ctx, (W - w) / 2, y - 48, w, 96, 48)
+    ctx.set_source_rgb(*rgb(GOLD))
+    ctx.fill()
+    text_c(ctx, metin, W / 2, y + 18, BG, "Black", 50, maxw=W - 140)
+
+
+def soru_frame(artist, song, opts, n, path, serit=None):
+    """Soru ekranı; n = geri sayım halkasındaki sayı, halka kalan süreye göre dolu.
+    serit: logonun altındaki şerit metni (ör. "4 ŞARKI · 4 YIL · Kaçını bilirsin?")."""
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
     c = cairo.Context(s)
     background(c)
     logo(c, W / 2, 230, 92)
+    if serit:
+        serit_ciz(c, serit)
     text_c(c, "BU ŞARKI", W / 2, 560, WHITE, "Black", 96)
     text_c(c, "HANGİ YIL ÇIKTI?", W / 2, 670, WHITE, "Black", 96)
     song_panel(c, artist, song, 780)
@@ -273,13 +286,13 @@ def soru_frame(artist, song, opts, n, path):
     s.write_to_png(str(path))
 
 
-def build(artist, song, year, opts, out, no=None):
+def build(artist, song, year, opts, out, no=None, serit=None):
     out.mkdir(parents=True, exist_ok=True)
     slug = re.sub(r"[^a-z0-9]+", "_", song.lower().translate(str.maketrans("çğıöşü", "cgiosu"))).strip("_")
 
     # SORU
     p1 = out / f"{year}_{slug}_soru.png"
-    soru_frame(artist, song, opts, 5, p1)
+    soru_frame(artist, song, opts, 5, p1, serit=serit)
 
     # CEVAP
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)

@@ -3,7 +3,11 @@
 
 Kullanım:
   python3 tools/shorts_seri.py --ad video01 --sezon 1 --kartlar 299,002,073,227
-Çıktı: out/<ad>/01_giris.png, 02_soru1.png, 03_cevap1.png, ..., NN_kapanis.png
+Çıktı: out/<ad>/01_soru1.png, 02_cevap1.png, ..., NN_kapanis.png (+ <ad>.mp4)
+
+Ayrı giriş ekranı yok (13 Aralık kararı: Shorts'ta izleyicilerin %67,5'i kaydırıyordu). Video doğrudan ilk soruyla
+açılır; seri başlığı ("4 ŞARKI · 4 YIL · Kaçını bilirsin?") ilk sorunun üstünde şerit olarak, sonraki sorularda
+"SORU 2/4" gibi sıra şeridi görünür.
 """
 import argparse
 import json
@@ -22,16 +26,6 @@ def frame():
     c = cairo.Context(s)
     K.background(c)
     return s, c
-
-
-def intro(path, n):
-    s, c = frame()
-    K.logo(c, K.W / 2, 330, 120)
-    K.text_c(c, f"{n} ŞARKI", K.W / 2, 820, K.WHITE, "Black", 120)
-    K.text_c(c, f"{n} YIL", K.W / 2, 960, K.GOLD, "Black", 120)
-    K.text_c(c, "Kaçını bilirsin?", K.W / 2, 1120, K.CYAN, "Bold", 72)
-    K.text_c(c, "Şarkıyı bilmek yetmez, yılını bil!", K.W / 2, 1600, K.WHITE, "SemiBold", 42)
-    s.write_to_png(str(path))
 
 
 def outro(path):
@@ -66,7 +60,6 @@ def video(out, nq):
     sounds(d)
     seq = []  # (resim, süre, ses)
     files = sorted(p for p in out.glob("*.png"))
-    seq.append((files[0], 2.0, None))
     for q in range(1, nq + 1):
         for n in range(5, 0, -1):
             seq.append((out / "geri_sayim" / f"soru{q}_{n}.png", 1.0, "tik"))
@@ -104,8 +97,7 @@ def main():
     out.mkdir(parents=True)
     tmp = out / "_tmp"
     nos = [f"{int(x):03d}" for x in a.kartlar.split(",")]
-    i = 1
-    intro(out / f"{i:02d}_giris.png", len(nos))
+    i = 0
     used = []
     prnd = random.Random(a.ad + a.kartlar)
     positions = []
@@ -131,13 +123,14 @@ def main():
     for q, no in enumerate(nos, 1):
         r = next(x for x in db if x["no"] == no)
         opts = K.make_options(r["yil"], f"{r['sarki']}{r['yil']}", pos=positions[q - 1])
-        p_soru, p_cevap = K.build(r["sanatci"], r["sarki"], r["yil"], opts, tmp, no=no)
+        serit = f"{len(nos)} ŞARKI · {len(nos)} YIL · Kaçını bilirsin?" if q == 1 else f"SORU {q}/{len(nos)}"
+        p_soru, p_cevap = K.build(r["sanatci"], r["sarki"], r["yil"], opts, tmp, no=no, serit=serit)
         i += 1
         shutil.move(p_soru, out / f"{i:02d}_soru{q}.png")
         sayim = out / "geri_sayim"
         sayim.mkdir(exist_ok=True)
         for n in range(5, 0, -1):
-            K.soru_frame(r["sanatci"], r["sarki"], opts, n, sayim / f"soru{q}_{n}.png")
+            K.soru_frame(r["sanatci"], r["sarki"], opts, n, sayim / f"soru{q}_{n}.png", serit=serit)
         i += 1
         shutil.move(p_cevap, out / f"{i:02d}_cevap{q}.png")
         used.append(f"S{a.sezon}-{no} {r['sanatci']} – {r['sarki']} ({r['yil']}), seçenekler {opts}, doğru: {'sol orta sağ'.split()[opts.index(r['yil'])]}")
