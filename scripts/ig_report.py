@@ -77,4 +77,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except BaseException as e:  # Actions günlüğüne erişemeyen ajan için hatayı dosyaya yaz (token içermez)
+        write_json(DATA / "instagram" / "hata.json", {"tarih": today(), "adim": "rapor", "hata": str(e)[:500]})
+        raise
