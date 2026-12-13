@@ -24,6 +24,9 @@ Q = DATA / "instagram" / "yayin_sirasi.json"
 
 def render(item):
     ad = item["ad"]
+    hazir = DATA / "instagram" / "videolar" / f"{ad}.mp4"   # önceden üretilip depoya konmuş video
+    if hazir.exists():
+        return hazir
     if item["tur"] == "kapisma":
         cmd = ["python3", "tools/shorts_kapisma.py", "--ad", ad, "--sezon", str(item.get("sezon", 1)), "--turlar", item["turlar"]]
     else:
@@ -42,8 +45,7 @@ def dene():
     item = sorted(q, key=lambda x: x["zaman"])[0]
     path = render(item)
     import json
-    dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
-                         capture_output=True, text=True).stdout.strip()
+    dur = "?"
     write_json(DATA / "instagram" / "deneme.json", {"ad": item["ad"], "boyut_kb": path.stat().st_size // 1024, "sure_sn": dur,
                                                     "hesap": ig.me().get("username")})
     print(json.dumps({"ad": item["ad"], "sure": dur}))

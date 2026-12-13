@@ -19,6 +19,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     env:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
     steps:
@@ -45,8 +46,18 @@ jobs:
       - name: Araçlar
         if: steps.kontrol.outputs.var == 'true'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg poppler-utils libcairo2 > /dev/null
-          pip install -r requirements.txt cairocffi pillow
+          pip install -r requirements.txt
+          # Video depoda hazır değilse üretmek için gerekenler
+          if python3 - <<'PY'
+          import json, pathlib, sys
+          q = json.loads(pathlib.Path("data/instagram/yayin_sirasi.json").read_text())
+          eksik = [x for x in q if x.get("durum") == "bekliyor" and not pathlib.Path(f"data/instagram/videolar/{x['ad']}.mp4").exists()]
+          sys.exit(0 if eksik else 1)
+          PY
+          then
+            sudo apt-get install -y -qq ffmpeg poppler-utils > /dev/null
+            pip install cairocffi pillow
+          fi
       - name: Yayınla
         if: steps.kontrol.outputs.var == 'true'
         run: python scripts/ig_publish.py ${{ steps.kontrol.outputs.mod == 'dene' && 'dene' || '' }}
