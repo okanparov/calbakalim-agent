@@ -15,5 +15,18 @@ for name, url, fields in [("instagram", "https://graph.instagram.com/v23.0/me", 
         out[name] = j.get("error", {}).get("message") if "error" in j else j
     except Exception as e:
         out[name] = str(e)[:200]
+G = "https://graph.facebook.com/v23.0/"
+def g(path, **p):
+    try:
+        j = requests.get(G + path, params={**p, "access_token": t}, timeout=30).json()
+        return j.get("error", {}).get("message") if "error" in j else j
+    except Exception as e:
+        return str(e)[:200]
+out["izinler"] = g("me/permissions")
+b = g("me/businesses", fields="id,name")
+out["isletmeler"] = b
+for biz in (b.get("data", []) if isinstance(b, dict) else []):
+    for ep in ("instagram_business_accounts", "owned_instagram_accounts", "instagram_accounts"):
+        out[f"{biz['name']}:{ep}"] = g(f"{biz['id']}/{ep}", fields="id,username")
 write_json(DATA / "instagram" / "tani.json", out)
 print(out)
