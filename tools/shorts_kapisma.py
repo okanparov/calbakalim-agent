@@ -22,6 +22,34 @@ import shorts_kare as K  # noqa: E402
 import shorts_seri as S  # noqa: E402
 
 
+def soru_eki(ad):
+    """Türkçe soru eki (ünlü uyumu): Tarkan MI, Gülşen Mİ, Barış Manço MU, MFÖ MÜ, BLOK3 MÜ."""
+    istisna = {"UZI": "Mİ"}  # okunuşu "Uzi"
+    if ad in istisna: return istisna[ad]
+    son = ad.replace("I", "ı").replace("İ", "i").lower().replace("3", "üç")
+    for ch in reversed(son):
+        if ch in "aı": return "MI"
+        if ch in "ei": return "Mİ"
+        if ch in "ou": return "MU"
+        if ch in "öü": return "MÜ"
+    return "MI"
+
+
+def song_lines(c, text, cx, y, color, maxw):
+    """Şarkı adı sığmıyorsa ortadaki boşluktan iki satıra böl."""
+    K.font(c, "Bold", 54)
+    if K.ext(c, text).width <= maxw or " " not in text:
+        K.text_c(c, text, cx, y, color, "Bold", 54, maxw=maxw)
+        return
+    words = text.split(); best = None
+    for i in range(1, len(words)):
+        a, b = " ".join(words[:i]), " ".join(words[i:])
+        K.font(c, "Bold", 46); w = max(K.ext(c, a).width, K.ext(c, b).width)
+        if best is None or w < best[0]: best = (w, a, b)
+    K.text_c(c, best[1], cx, y - 28, color, "Bold", 46, maxw=maxw)
+    K.text_c(c, best[2], cx, y + 28, color, "Bold", 46, maxw=maxw)
+
+
 def panels(c, left, right, y, correct=None):
     """İki seçenek paneli. correct: 0/1 (cevap karesi) ya da None (soru)."""
     gap = 36
@@ -40,17 +68,17 @@ def panels(c, left, right, y, correct=None):
             c.set_source_rgb(*K.rgb(K.PANEL)); c.fill()
             ca, cs = "#4A5370", "#6A7390"
         K.text_c(c, K.tr_upper(r["sanatci"]), x + bw / 2, y + 85, ca, "Black", 40, maxw=bw - 40)
-        K.text_c(c, r["sarki"], x + bw / 2, y + 175, cs, "Bold", 54, maxw=bw - 40)
+        song_lines(c, r["sarki"], x + bw / 2, y + 170, cs, bw - 40)
         if correct is not None:
-            K.text_c(c, str(r["yil"]), x + bw / 2, y + 255, cs, "Black", 46)
+            K.text_c(c, str(r["yil"]), x + bw / 2, y + 268, cs, "Black", 44)
 
 
 def top(c, a1, a2, year, serit):
     K.background(c)
     K.logo(c, K.W / 2, 175, 70)
     K.serit_ciz(c, serit, y=330)
-    K.text_c(c, f"{K.tr_upper(a1)} MI,", K.W / 2, 520, K.WHITE, "Black", 86, maxw=K.W - 120)
-    K.text_c(c, f"{K.tr_upper(a2)} MI?", K.W / 2, 625, K.WHITE, "Black", 86, maxw=K.W - 120)
+    K.text_c(c, f"{K.tr_upper(a1)} {soru_eki(a1)},", K.W / 2, 520, K.WHITE, "Black", 86, maxw=K.W - 120)
+    K.text_c(c, f"{K.tr_upper(a2)} {soru_eki(a2)}?", K.W / 2, 625, K.WHITE, "Black", 86, maxw=K.W - 120)
     K.text_c(c, "Hangisi bu yılda çıktı?", K.W / 2, 745, K.CYAN, "Bold", 52)
     K.text_c(c, str(year), K.W / 2, 935, K.GOLD, "Black", 190)
 
