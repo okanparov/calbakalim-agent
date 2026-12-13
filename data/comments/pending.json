@@ -1,5 +1,16 @@
 {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "channel_id": "UC_s8BCXlZGStLZf1lE02ESA",
-  "items": []
+  "items": [
+    {
+      "comment_id": "UgwGLMI3DbIfS2ebpox4AaABAg",
+      "reply_to_id": "UgwGLMI3DbIfS2ebpox4AaABAg",
+      "video_id": "PAgEFfCpix8",
+      "author": "@okanilker",
+      "text": "4te 3! Ajda’ya yaşım yetmedi :)",
+      "likes": 0,
+      "published": "2026-12-13T16:44:24Z",
+      "context": []
+    }
+  ]
 }
