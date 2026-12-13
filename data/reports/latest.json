@@ -7,16 +7,16 @@
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
-    "subscribers": 15,
+    "subscribers": 16,
     "total_views": 1582,
     "videos": 3
   },
   "summary": {
-    "views": 0,
-    "watch_minutes": 0,
-    "subs_net": 0,
-    "likes": 0,
-    "comments": 0,
+    "views": 1052,
+    "watch_minutes": 143,
+    "subs_net": 1,
+    "likes": 6,
+    "comments": 1,
     "shares": 0
   },
   "daily": [
@@ -305,17 +305,112 @@
       "likes": 0,
       "comments": 0,
       "shares": 0
+    },
+    {
+      "day": "2026-12-11",
+      "views": 1052,
+      "estimatedMinutesWatched": 143,
+      "averageViewDuration": 19,
+      "subscribersGained": 1,
+      "subscribersLost": 0,
+      "likes": 6,
+      "comments": 1,
+      "shares": 0
     }
   ],
-  "top_videos": [],
-  "traffic_sources": [],
-  "search_terms": [],
+  "top_videos": [
+    {
+      "video": "JB_9Xn1pnj8",
+      "views": 1052,
+      "estimatedMinutesWatched": 143,
+      "averageViewPercentage": 51.74999999999999,
+      "likes": 6,
+      "comments": 1,
+      "subscribersGained": 0,
+      "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
+      "published": "2026-12-11",
+      "duration": "PT38S"
+    }
+  ],
+  "traffic_sources": [
+    {
+      "insightTrafficSourceType": "SHORTS",
+      "views": 1023,
+      "estimatedMinutesWatched": 139
+    },
+    {
+      "insightTrafficSourceType": "YT_SEARCH",
+      "views": 25,
+      "estimatedMinutesWatched": 2
+    },
+    {
+      "insightTrafficSourceType": "YT_CHANNEL",
+      "views": 3,
+      "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceType": "YT_OTHER_PAGE",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 0,
+      "estimatedMinutesWatched": 0
+    }
+  ],
+  "search_terms": [
+    {
+      "insightTrafficSourceDetail": "selena shorts",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "crush illüzyon",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "aker hoca",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "crush",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "güzel sözler",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "güzel şarkılar",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "havalı şarkılar",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "karın ağrısı",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "oğlum yürüsün bir dahaki cumaya",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "professional sleeper",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "videolar",
+      "views": 1
+    }
+  ],
   "recent_uploads": [
     {
       "video": "PAgEFfCpix8",
       "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
       "published": "2026-12-13",
-      "views": 30,
+      "views": 20,
       "likes": 1,
       "comments": 1
     },
@@ -323,8 +418,8 @@
       "video": "r5VN-ISzaD4",
       "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
       "published": "2026-12-12",
-      "views": 549,
-      "likes": 5,
+      "views": 596,
+      "likes": 7,
       "comments": 3
     },
     {
@@ -336,8 +431,70 @@
       "comments": 7
     }
   ],
-  "countries": [],
-  "demographics": [],
-  "engaged_views": [],
-  "retention": []
+  "countries": [
+    {
+      "country": "TR",
+      "views": 804,
+      "estimatedMinutesWatched": 103
+    },
+    {
+      "country": "AZ",
+      "views": 165,
+      "estimatedMinutesWatched": 25
+    }
+  ],
+  "demographics": [
+    {
+      "ageGroup": "age13-17",
+      "gender": "female",
+      "viewerPercentage": 24.6
+    },
+    {
+      "ageGroup": "age13-17",
+      "gender": "male",
+      "viewerPercentage": 21.2
+    },
+    {
+      "ageGroup": "age25-34",
+      "gender": "female",
+      "viewerPercentage": 12.2
+    },
+    {
+      "ageGroup": "age25-34",
+      "gender": "male",
+      "viewerPercentage": 12.7
+    },
+    {
+      "ageGroup": "age35-44",
+      "gender": "female",
+      "viewerPercentage": 13.9
+    },
+    {
+      "ageGroup": "age35-44",
+      "gender": "male",
+      "viewerPercentage": 15.4
+    }
+  ],
+  "engaged_views": [
+    {
+      "video": "JB_9Xn1pnj8",
+      "views": 1052,
+      "engagedViews": 371
+    }
+  ],
+  "retention": [
+    {
+      "video": "JB_9Xn1pnj8",
+      "points": 100,
+      "seconds": 38,
+      "at_1s": 1.038,
+      "at_2s": 1.032,
+      "at_05": 1.032,
+      "at_10": 1.016,
+      "at_25": 0.792,
+      "at_50": 0.488,
+      "at_75": 0.307,
+      "at_100": 0.04
+    }
+  ]
 }
