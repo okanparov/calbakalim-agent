@@ -234,14 +234,21 @@
   }
  },
  {
-  "video": "?",
+  "video": "kapisma_2020_2 (kopya?)",
   "youtube_id": "CzR1aF-5HVo",
   "url": "https://youtube.com/shorts/CzR1aF-5HVo",
   "yayin": "2026-12-28 (planlı, saat bilinmiyor)",
-  "baslik": "?",
+  "baslik": "Zeynep Bastık mı, Mabel Matiz mi? (ikinci yükleme)",
   "format": "kapışma",
-  "sarkilar": [],
-  "not": "13 Aralık 22:44 UK'de yüklendi. Kullanıcı 'zeynep mabel' dedi ama o video 20 Aralık'a (TT36Zu-5BkA) planlı; büyük ihtimalle Sezen Aksu–Ajda Pekkan (kapisma_80_1). Kullanıcıya soruldu.",
+  "sarkilar": [
+   "S1-248",
+   "S1-239",
+   "S1-061",
+   "S1-154",
+   "S1-278",
+   "S1-198"
+  ],
+  "not": "Kullanıcı 'zeynep mabel 28 aralık' dedi; Zeynep–Mabel zaten TT36Zu-5BkA (20 Aralık). Sezen–Ajda ayrıca g1ee1C7jB8s olarak 28 Aralık'a planlandı. Bu kayıt kopya olabilir; kullanıcıya silmesi önerildi.",
   "platformlar": {
    "youtube": "planlı (2026-12-28)",
    "tiktok": "kullanıcıya bağlı"
@@ -330,6 +337,28 @@
   "not": "13 Aralık 22:44 UK'de yüklendi.",
   "platformlar": {
    "youtube": "planlı (2027-01-05)",
+   "tiktok": "kullanıcıya bağlı"
+  }
+ },
+ {
+  "video": "kapisma_80_1",
+  "youtube_id": "g1ee1C7jB8s",
+  "url": "https://youtube.com/shorts/g1ee1C7jB8s",
+  "yayin": "2026-12-28 (planlı, saat bilinmiyor)",
+  "baslik": "Sezen Aksu mu, Ajda Pekkan mı? 👑 Divalar kapışıyor, yılları karıştırmak çok kolay!",
+  "format": "kapışma",
+  "sarkilar": [
+   "S1-040",
+   "S1-006",
+   "S1-016",
+   "S1-149",
+   "S1-041",
+   "S1-208"
+  ],
+  "not": "13 Aralık 22:48 UK'de yüklendi.",
+  "platformlar": {
+   "youtube": "planlı (2026-12-28)",
+   "instagram": "otomatik sırada (16 Aralık 13:00 TR)",
    "tiktok": "kullanıcıya bağlı"
   }
  }
