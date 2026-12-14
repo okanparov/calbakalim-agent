@@ -61,9 +61,9 @@
  },
  {
   "video": "video03",
-  "youtube_id": null,
-  "url": null,
-  "yayin": "2026-12-14T19:00+03:00",
+  "youtube_id": "SaXKgfKMfhs",
+  "url": "https://youtube.com/shorts/SaXKgfKMfhs",
+  "yayin": "2026-12-14T16:22+00:00",
   "baslik": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
   "format": "yıl bulmacası",
   "sarkilar": [
@@ -73,10 +73,11 @@
    "S1-015"
   ],
   "platformlar": {
-   "youtube": "bekliyor (kullanıcı yükleyecek)",
+   "youtube": "yayında (kullanıcı elle, 2026-12-14T16:22+00:00)",
    "tiktok": "planlandı (12 Aralık)",
    "instagram": "bekliyor: otomatik yayın kurulunca"
-  }
+  },
+  "not": "Giriş ekranı olmayan yeni düzenin ilk videosu (14 Ara paketi). Karşılaştırma: video02 izlemeye devam %28,6, video01 %35,3."
  },
  {
   "video": "kapisma_2020_1",
