@@ -8,15 +8,15 @@
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 16,
-    "total_views": 2085,
-    "videos": 3
+    "total_views": 2251,
+    "videos": 5
   },
   "summary": {
-    "views": 1052,
-    "watch_minutes": 143,
-    "subs_net": 1,
-    "likes": 6,
-    "comments": 1,
+    "views": 1595,
+    "watch_minutes": 203,
+    "subs_net": 15,
+    "likes": 14,
+    "comments": 9,
     "shares": 0
   },
   "daily": [
@@ -305,41 +305,64 @@
       "likes": 6,
       "comments": 1,
       "shares": 0
+    },
+    {
+      "day": "2026-12-12",
+      "views": 543,
+      "estimatedMinutesWatched": 60,
+      "averageViewDuration": 19,
+      "subscribersGained": 14,
+      "subscribersLost": 0,
+      "likes": 8,
+      "comments": 8,
+      "shares": 0
     }
   ],
   "top_videos": [
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1052,
-      "estimatedMinutesWatched": 143,
-      "averageViewPercentage": 51.74999999999999,
-      "likes": 6,
-      "comments": 1,
+      "views": 1253,
+      "estimatedMinutesWatched": 174,
+      "averageViewPercentage": 51.35999999999999,
+      "likes": 10,
+      "comments": 7,
       "subscribersGained": 0,
       "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
       "published": "2026-12-11",
+      "duration": "PT38S"
+    },
+    {
+      "video": "r5VN-ISzaD4",
+      "views": 342,
+      "estimatedMinutesWatched": 29,
+      "averageViewPercentage": 53.6,
+      "likes": 4,
+      "comments": 2,
+      "subscribersGained": 1,
+      "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
+      "published": "2026-12-12",
       "duration": "PT38S"
     }
   ],
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 1023,
-      "estimatedMinutesWatched": 139
+      "views": 1470,
+      "estimatedMinutesWatched": 186
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 25,
-      "estimatedMinutesWatched": 2
+      "views": 85,
+      "estimatedMinutesWatched": 5
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 3,
-      "estimatedMinutesWatched": 1
+      "views": 36,
+      "estimatedMinutesWatched": 11
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 1,
+      "views": 4,
       "estimatedMinutesWatched": 0
     },
     {
@@ -350,11 +373,43 @@
   ],
   "search_terms": [
     {
+      "insightTrafficSourceDetail": "şarkılar",
+      "views": 14
+    },
+    {
+      "insightTrafficSourceDetail": "havalı şarkılar",
+      "views": 3
+    },
+    {
       "insightTrafficSourceDetail": "selena shorts",
       "views": 3
     },
     {
       "insightTrafficSourceDetail": "crush illüzyon",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "hareketli şarkılar",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "konsolog",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "manifest",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "tüfek",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "türk şarkıları",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "şarkı bilmece",
       "views": 2
     },
     {
@@ -366,6 +421,22 @@
       "views": 1
     },
     {
+      "insightTrafficSourceDetail": "emma",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "en ünlü şarkılar",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "eski sarkilar",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "gülməli videolar",
+      "views": 1
+    },
+    {
       "insightTrafficSourceDetail": "güzel sözler",
       "views": 1
     },
@@ -374,7 +445,11 @@
       "views": 1
     },
     {
-      "insightTrafficSourceDetail": "havalı şarkılar",
+      "insightTrafficSourceDetail": "inan öyle yüz vermem",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "karisik sarkilar",
       "views": 1
     },
     {
@@ -382,19 +457,39 @@
       "views": 1
     },
     {
+      "insightTrafficSourceDetail": "klasik şarkılar",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "manifest keloğlan",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceDetail": "nostaljik şarkılar",
+      "views": 1
+    },
+    {
       "insightTrafficSourceDetail": "oğlum yürüsün bir dahaki cumaya",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "professional sleeper",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "videolar",
       "views": 1
     }
   ],
   "recent_uploads": [
+    {
+      "video": "SaXKgfKMfhs",
+      "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
+      "published": "2026-12-14",
+      "views": 757,
+      "likes": 2,
+      "comments": 1
+    },
+    {
+      "video": "p5mpTW_sPyQ",
+      "title": "BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım",
+      "published": "2026-12-14",
+      "views": 45,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "video": "g1ee1C7jB8s",
       "title": "Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım",
@@ -458,73 +553,62 @@
       "views": 0,
       "likes": 0,
       "comments": 0
-    },
-    {
-      "video": "TT36Zu-5BkA",
-      "title": "Zeynep Bastık mı, Mabel Matiz mi? #zeynepbastık #mabelmatiz  #2020ler #türkpop",
-      "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video": "wRFN4RNERa0",
-      "title": "Teoman mı, Şebnem Ferah mı? #teoman  #şebnemferah #türkçerock #2000ler  #şarkıtahmin #çalbakalım",
-      "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
     }
   ],
   "countries": [
     {
       "country": "TR",
-      "views": 804,
-      "estimatedMinutesWatched": 103
+      "views": 1205,
+      "estimatedMinutesWatched": 149
     },
     {
       "country": "AZ",
-      "views": 165,
-      "estimatedMinutesWatched": 25
+      "views": 273,
+      "estimatedMinutesWatched": 36
     }
   ],
   "demographics": [
     {
       "ageGroup": "age13-17",
       "gender": "female",
-      "viewerPercentage": 24.6
+      "viewerPercentage": 25.4
     },
     {
       "ageGroup": "age13-17",
       "gender": "male",
-      "viewerPercentage": 21.2
+      "viewerPercentage": 21.9
     },
     {
       "ageGroup": "age25-34",
       "gender": "female",
-      "viewerPercentage": 12.2
+      "viewerPercentage": 14.6
     },
     {
       "ageGroup": "age25-34",
       "gender": "male",
-      "viewerPercentage": 12.7
+      "viewerPercentage": 16
     },
     {
       "ageGroup": "age35-44",
       "gender": "female",
-      "viewerPercentage": 13.9
+      "viewerPercentage": 10.5
     },
     {
       "ageGroup": "age35-44",
       "gender": "male",
-      "viewerPercentage": 15.4
+      "viewerPercentage": 11.5
     }
   ],
   "engaged_views": [
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1052,
-      "engagedViews": 371
+      "views": 1253,
+      "engagedViews": 457
+    },
+    {
+      "video": "r5VN-ISzaD4",
+      "views": 342,
+      "engagedViews": 71
     }
   ],
   "retention": [
@@ -532,14 +616,27 @@
       "video": "JB_9Xn1pnj8",
       "points": 100,
       "seconds": 38,
-      "at_1s": 1.038,
-      "at_2s": 1.032,
-      "at_05": 1.032,
-      "at_10": 1.016,
-      "at_25": 0.792,
-      "at_50": 0.488,
-      "at_75": 0.307,
-      "at_100": 0.04
+      "at_1s": 1.046,
+      "at_2s": 1.035,
+      "at_05": 1.035,
+      "at_10": 1.022,
+      "at_25": 0.788,
+      "at_50": 0.486,
+      "at_75": 0.3,
+      "at_100": 0.042
+    },
+    {
+      "video": "r5VN-ISzaD4",
+      "points": 100,
+      "seconds": 38,
+      "at_1s": 1.07,
+      "at_2s": 1.056,
+      "at_05": 1.056,
+      "at_10": 1.056,
+      "at_25": 0.803,
+      "at_50": 0.465,
+      "at_75": 0.324,
+      "at_100": 0.084
     }
   ]
 }

@@ -2,14 +2,35 @@
   "date": "2026-12-14",
   "account": {
     "id": "17841413577936033",
-    "followers_count": 32,
-    "follows_count": 16,
-    "media_count": 8,
+    "followers_count": 35,
+    "follows_count": 17,
+    "media_count": 9,
     "name": "Cal Bakalim",
     "username": "calbakalimoyun",
     "user_id": "17841413577936033"
   },
   "media": [
+    {
+      "id": "18004393431012471",
+      "caption": "Tarkan mı, Mustafa Sandal mı? 🔥 90'ların en büyük kapışması!\n\nKaç tur bildin? Puanını yorumlara yaz 👇\n\n🎶 Çal Bakalım: Türkçe şarkılarla müzik kart oyunu, çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye %50 indirim 👉 link profilde\n\n#tarkan #mustafasandal #90lar #türkpop #şarkıtahmin #çalbakalım",
+      "comments_count": 0,
+      "like_count": 3,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg7QK94zRRY/",
+      "timestamp": "2026-12-14T10:36:12+0000",
+      "insights": {
+        "views": 78,
+        "reach": 62,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 5093,
+        "ig_reels_video_view_total_time": 320911
+      }
+    },
     {
       "id": "18653565949055287",
       "caption": "Sonbaharın şarkısı. Peki hangi yılın? #çalbakalım #buşarkıhangiyıl #türkçepop #nostalji",
@@ -21,14 +42,14 @@
       "timestamp": "2026-12-13T15:21:31+0000",
       "insights": {
         "views": 18,
-        "reach": 11,
+        "reach": 12,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 7222,
-        "ig_reels_video_view_total_time": 79452
+        "ig_reels_avg_watch_time": 6979,
+        "ig_reels_video_view_total_time": 83750
       }
     },
     {
@@ -41,15 +62,15 @@
       "permalink": "https://www.instagram.com/reel/Dg2d6TRBXoC/",
       "timestamp": "2026-12-12T14:01:02+0000",
       "insights": {
-        "views": 37,
-        "reach": 22,
+        "views": 39,
+        "reach": 24,
         "likes": 9,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 11174,
-        "ig_reels_video_view_total_time": 290531
+        "ig_reels_avg_watch_time": 10519,
+        "ig_reels_video_view_total_time": 294548
       }
     },
     {
@@ -62,15 +83,15 @@
       "permalink": "https://www.instagram.com/reel/DgzybxkBVYb/",
       "timestamp": "2026-12-11T13:09:51+0000",
       "insights": {
-        "views": 78,
+        "views": 80,
         "reach": 61,
         "likes": 9,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 9,
-        "ig_reels_avg_watch_time": 4776,
-        "ig_reels_video_view_total_time": 358245
+        "ig_reels_avg_watch_time": 4729,
+        "ig_reels_video_view_total_time": 359455
       }
     },
     {
@@ -125,15 +146,15 @@
       "permalink": "https://www.instagram.com/reel/DgtJpY8I621/",
       "timestamp": "2026-12-08T23:11:19+0000",
       "insights": {
-        "views": 179,
-        "reach": 133,
+        "views": 181,
+        "reach": 134,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 10,
-        "ig_reels_avg_watch_time": 5517,
-        "ig_reels_video_view_total_time": 838711
+        "ig_reels_avg_watch_time": 5503,
+        "ig_reels_video_view_total_time": 842016
       }
     },
     {
@@ -189,7 +210,7 @@
         "title": "Erişilen hesaplar",
         "description": "Reklamlarda görenler dahil olmak üzere içeriklerini en az bir kez gören tekil hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Erişim, gösterimlerden farklıdır. İçeriğini aynı hesapların birden fazla kez görmesi gösterimlere dahil edilirken erişime dahil edilmez. Bu ölçüm tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 801
+          "value": 835
         }
       },
       {
@@ -199,7 +220,7 @@
         "title": "Görüntülemeler",
         "description": "İçeriğinin oynatılma veya gösterilme sayısı. İçeriklere Reels videoları, gönderiler ve hikayeler dahildir.",
         "total_value": {
-          "value": 1467
+          "value": 1544
         }
       },
       {
@@ -219,13 +240,13 @@
         "title": "İçerik etkileşimleri",
         "description": "Öne çıkan içeriklerdeki tüm etkileşimler dahil olmak üzere gönderi etkileşimlerinin, Reels videosu etkileşimlerinin, video etkileşimlerinin ve canlı video etkileşimlerinin toplam sayısı.",
         "total_value": {
-          "value": 86
+          "value": 89
         }
       }
     ],
     "paging": {
-      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1792391770&until=1794810970",
-      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797230172&until=1799649372"
+      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1792443946&until=1794863146",
+      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797282348&until=1799701548"
     }
   }
 }
