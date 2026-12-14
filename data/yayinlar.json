@@ -341,5 +341,65 @@
    "instagram": "otomatik sırada (16 Aralık 13:00 TR)",
    "tiktok": "kullanıcıya bağlı"
   }
+ },
+ {
+  "video": "video04",
+  "youtube_id": "wULYZl_6XjQ",
+  "url": "https://youtube.com/shorts/wULYZl_6XjQ",
+  "yayin": "2026-12-15T16:00+00:00",
+  "baslik": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 Bazıları sandığından eski",
+  "format": "yıl bulmacası",
+  "sarkilar": [
+   "S1-034",
+   "S1-017",
+   "S1-076",
+   "S1-132"
+  ],
+  "platformlar": {
+   "youtube": "planlandı (kullanıcı, 14 Ara)",
+   "tiktok": "bilinmiyor",
+   "instagram": "bilinmiyor"
+  },
+  "not": "Kapışma arası bulmaca (W51-ek), yeni düzen."
+ },
+ {
+  "video": "video05",
+  "youtube_id": "SldhBRN_na4",
+  "url": "https://youtube.com/shorts/SldhBRN_na4",
+  "yayin": "2026-12-17T17:00+00:00",
+  "baslik": "Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 Annenle yarış",
+  "format": "yıl bulmacası",
+  "sarkilar": [
+   "S1-133",
+   "S1-282",
+   "S1-206",
+   "S1-280"
+  ],
+  "platformlar": {
+   "youtube": "planlandı (kullanıcı, 14 Ara)",
+   "tiktok": "bilinmiyor",
+   "instagram": "bilinmiyor"
+  },
+  "not": "Kapışma arası bulmaca (W51-ek), yeni düzen. 90'lar testi: düzen mi şarkı mı?"
+ },
+ {
+  "video": "video06",
+  "youtube_id": "GI2KMBdSD5U",
+  "url": "https://youtube.com/shorts/GI2KMBdSD5U",
+  "yayin": "2026-12-19T18:00+00:00",
+  "baslik": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
+  "format": "yıl bulmacası",
+  "sarkilar": [
+   "S1-058",
+   "S1-194",
+   "S1-240",
+   "S1-145"
+  ],
+  "platformlar": {
+   "youtube": "planlandı (kullanıcı, 14 Ara)",
+   "tiktok": "bilinmiyor",
+   "instagram": "bilinmiyor"
+  },
+  "not": "Kapışma arası bulmaca (W51-ek), yeni düzen."
  }
 ]
