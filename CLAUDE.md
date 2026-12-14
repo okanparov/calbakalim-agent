@@ -23,6 +23,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   İndirim kodu lansman günü WhatsApp kanalında açıklanacak (kullanıcı teyidi, 12 Aralık). "%50 ilk 100 kişi" teklifi 12 Aralık kararı.
   Başlangıç: 12 Aralık WhatsApp kanalı 0 takipçi. Kullanıcıdan haftalık takipçi sayısını iste ve raporda izle.
   (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
+- Sanatçı künyesi (14 Aralık kararı): YouTube açıklamasına "🎵 Bu videodaki şarkılar: @handle · …" satırı `haftalik_paket.py` ile otomatik eklenir.
+  Resmi kanallar `brand/sanatci_kanallari.json`'da (emin olunmayan null → düz ad). Yeni sanatçı gelince `sanatci_kanal.yml`'i
+  Actions'tan çalıştır, `data/sanatci_kanal/adaylar.md`'den resmi kanalı seç. Sabit yoruma sanatçı linki koyma (tek çağrı: WhatsApp).
 - Telif: videolarda şarkı kaydı duyulmaz; yıl bulmacalarında şarkı adı/sanatçı ekranda yazıyla verilir, oyun çekimlerinde müzik sesi kısılıp oyuncu tepkileri bırakılır.
 
 ## Dosyalar

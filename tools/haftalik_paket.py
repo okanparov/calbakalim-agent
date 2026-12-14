@@ -104,6 +104,7 @@ def main():
         src = ROOT / "out" / v["ad"]
         shutil.move(str(src), str(out / v["ad"]))
         rows = [r for r in db[str(sezon)]["sarkilar"] if r["no"] in kartlar.split(",")]
+        rows.sort(key=lambda r: kartlar.split(",").index(r["no"]))
         for r in rows:
             used.append({"anahtar": f"S{sezon}-{r['no']}", "sanatci": r["sanatci"], "sarki": r["sarki"],
                          "yil": r["yil"], "video": v["ad"], "hafta": hafta})
