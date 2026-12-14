@@ -41,6 +41,21 @@ TAGS_IG = "#şarkıtahmin #müziktesti #nostalji #türkçepop #kutuoyunu #oyunge
 TAGS_TT = "#şarkıtahmin #müzik #nostalji #türkçepop #fyp #keşfet #çalbakalım"
 
 
+def kunye(rows):
+    """YouTube açıklaması için sanatçı künyesi: resmi kanalı bilinen sanatçı @handle, bilinmeyen düz ad.
+    Kanallar brand/sanatci_kanallari.json'da (scripts/sanatci_kanal.py adaylarından Claude seçer)."""
+    import re
+    harita_p = ROOT / "brand" / "sanatci_kanallari.json"
+    harita = json.loads(harita_p.read_text(encoding="utf-8")) if harita_p.exists() else {}
+    adlar = []
+    for r in rows:
+        for a in re.split(r"\s*(?:&|,| feat\.? | ft\.? )\s*", r["sanatci"]):
+            a = a.strip()
+            if a and a not in adlar:
+                adlar.append(a)
+    return "🎵 Bu videodaki şarkılar: " + " · ".join(harita.get(a) or a for a in adlar)
+
+
 def social_text(v):
     """YouTube açıklamasındaki girişi alır, YouTube'a özel hashtag satırlarını atar."""
     intro = "\n".join(l for l in v["aciklama"].strip().splitlines() if not l.strip().startswith("#")).strip()
@@ -95,7 +110,7 @@ def main():
         lines += ["-" * 48,
                   f"{v['ad']}.mp4   →   {v['tarih']} saat {v['saat']}", "",
                   "BAŞLIK:", v["baslik"], "",
-                  "AÇIKLAMA:", v["aciklama"].strip(), "", CTA, "",
+                  "AÇIKLAMA:", v["aciklama"].strip(), "", kunye(rows), "", CTA, "",
                   "ETİKETLER:", ", ".join(v["etiketler"]), "",
                   "INSTAGRAM REELS AÇIKLAMASI:", v.get("baslik_sosyal", v["baslik"]), "", social_text(v), "",
                   CTA_SOSYAL, "", v.get("ig_etiketler", TAGS_IG), "",
