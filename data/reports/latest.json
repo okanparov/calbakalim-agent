@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "period": [
-    "2026-11-15",
-    "2026-12-12"
+    "2026-11-16",
+    "2026-12-13"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 16,
-    "total_views": 1582,
+    "total_views": 2085,
     "videos": 3
   },
   "summary": {
@@ -20,17 +20,6 @@
     "shares": 0
   },
   "daily": [
-    {
-      "day": "2026-11-15",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-16",
       "views": 0,
@@ -407,28 +396,84 @@
   ],
   "recent_uploads": [
     {
-      "video": "PAgEFfCpix8",
-      "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
+      "video": "g1ee1C7jB8s",
+      "title": "Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım",
       "published": "2026-12-13",
-      "views": 30,
-      "likes": 1,
-      "comments": 1
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
-      "video": "r5VN-ISzaD4",
-      "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
-      "published": "2026-12-12",
-      "views": 625,
-      "likes": 7,
-      "comments": 3
+      "video": "TRfI3uzEu5o",
+      "title": "Tarkan mı, Mustafa Sandal mı? #tarkan #mustafasandal #90lar  #türkpop #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
-      "video": "JB_9Xn1pnj8",
-      "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
-      "published": "2026-12-11",
-      "views": 1233,
-      "likes": 10,
-      "comments": 7
+      "video": "iO2D4Xh2xtU",
+      "title": "Sıla mı, Gülşen mi? #sıla #gülşen #2010lar #türkpop #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "xkfOtibfjOM",
+      "title": "Hande Yener mi, Serdar Ortaç mı? #handeyener #serdarortaç #2000ler #türkpop #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "bqe3gv8IOoM",
+      "title": "Kayahan mı, Levent Yüksel mi? #kayahan #leventyüksel #90lar  #nostalji #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "BEo3ZkPXoG4",
+      "title": "Barış Manço mu, Cem Karaca mı? #barışmanço #cemkaraca  #anadolurock #70ler #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "0fEa4iYesq8",
+      "title": "MFÖ mü, Yeni Türkü mü? #mfö #yenitürkü #80ler  #nostalji  #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "WTnr4uYWzIk",
+      "title": "Simge mi, Aleyna Tilki mi? #simge #aleynatilki  #2010lar #türkpop #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "TT36Zu-5BkA",
+      "title": "Zeynep Bastık mı, Mabel Matiz mi? #zeynepbastık #mabelmatiz  #2020ler #türkpop",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video": "wRFN4RNERa0",
+      "title": "Teoman mı, Şebnem Ferah mı? #teoman  #şebnemferah #türkçerock #2000ler  #şarkıtahmin #çalbakalım",
+      "published": "2026-12-13",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     }
   ],
   "countries": [
