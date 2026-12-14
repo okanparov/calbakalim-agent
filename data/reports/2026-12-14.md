@@ -65,13 +65,13 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - r5VN-ISzaD4: 1.07 / 1.056 / 0.803 / 0.465 / 0.084
 
 ## Son yüklemeler
-- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 757 izlenme, 1 yorum
+- 2026-12-14 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 0 izlenme, 0 yorum
+- 2026-12-14 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 0 izlenme, 0 yorum
+- 2026-12-14 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 0 izlenme, 0 yorum
+- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 885 izlenme, 2 yorum
 - 2026-12-14 · BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım — 45 izlenme, 0 yorum
 - 2026-12-13 · Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Tarkan mı, Mustafa Sandal mı? #tarkan #mustafasandal #90lar  #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Sıla mı, Gülşen mi? #sıla #gülşen #2010lar #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Hande Yener mi, Serdar Ortaç mı? #handeyener #serdarortaç #2000ler #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Kayahan mı, Levent Yüksel mi? #kayahan #leventyüksel #90lar  #nostalji #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
-- 2026-12-13 · Barış Manço mu, Cem Karaca mı? #barışmanço #cemkaraca  #anadolurock #70ler #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
-- 2026-12-13 · MFÖ mü, Yeni Türkü mü? #mfö #yenitürkü #80ler  #nostalji  #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
-- 2026-12-13 · Simge mi, Aleyna Tilki mi? #simge #aleynatilki  #2010lar #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
