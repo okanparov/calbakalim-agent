@@ -20,6 +20,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   `python3 tools/shorts_zaman_tuneli.py --ad tunel01 --turlar "074:103,124;018:003,091;023:129,044"` → zaman tüneli: ortada yılı açık
   başlangıç kartı, yanına yılı gizli 2 şarkı (biri önce, biri sonra), 5 sn düşünme, kartlar dönüp yerine oturur. 3 tur.
   (5 şarkılık "kör sıralama" kullanıcı tarafından reddedildi: 5 şarkıyı akılda tutmak imkânsız.)
+  `python3 tools/shorts_hangisi_degil.py --ad degil01 --turlar "1997:S1-118,S2-025,S1-261;..."` → "Hangisi bu yılda çıkmadı?"
+  (16 Aralık, kullanıcının fikri): üstte yıl kartı, 3 şarkı, biri o yıl çıkmamış (çeldirici yakın yıldan seç), sezonlar karışık. 3 tur.
   Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
   Sezon 2 (Türkçe Rock) da kullanılabilir (`"sezon": 2`). Kart ön yüzleri iki sezonda aynı (kart N'nin yılı iki sezonda da aynı),
   yani cevap kartı doğru çıkar. İki sezonda 99 ortak şarkı var: `haftalik_paket.py` tekrarı ad+sanatçı ile de engeller.

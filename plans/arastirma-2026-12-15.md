@@ -41,3 +41,7 @@
   **tunel01**: Tur 1 başlangıç Yıldız Tilbe – Aşk Yok Olmaktır (1996): A Bendeniz – Günahlar (1998), B Ahmet Kaya – Kum Gibi (1994) ·
   Tur 2 Yalın – Zalim (2004): A Duman – Her Şeyi Yak (2002), B Emre Aydın – Afili Yalnızlık (2006) ·
   Tur 3 Sena Şener – Sevmemeliyiz (2017): A Emir Can İğrek – Nalan (2019), B Adamlar – Koca Yaşlı Şişko Dünya (2014). 29 sn.
+
+- **degil01** "Hangisi bu yılda çıkmadı?" (kullanıcı fikri, 16 Ara; `tools/shorts_hangisi_degil.py`, Sezon 1+2 karışık):
+  1997: Rafet El Roman – Affetmem, Haluk Levent – Vefasız, *Gülşen – Be Adam (1996)* · 2004: *Duman – Seni Kendime Sakladım (2005)*,
+  Mustafa Sandal – İsyankar, mor ve ötesi – Uyan · 2020: Güneş & UZI – Dua, *Ezhel – Felaket (2019)*, Can Bonomo – Yine Karşılaşırsak. 29 sn.
