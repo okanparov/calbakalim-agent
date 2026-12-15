@@ -3,7 +3,7 @@
 **@calbakalimoyun** · 35 takipçi · 10 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
-- 2026-12-15 · Sıla mı, Gülşen mi? 🎤 Hepsini ezbere biliyorsun ama yılların — 0 / 0 / 0 / 0 / 0 / 0 · ort. 0.0 sn
+- 2026-12-15 · Sıla mı, Gülşen mi? 🎤 Hepsini ezbere biliyorsun ama yılların — 83 / 5 / 4 / 0 / 0 / 0 · ort. 16.7 sn
 - 2026-12-14 · Tarkan mı, Mustafa Sandal mı? 🔥 90'ların en büyük kapışması! — 150 / 130 / 4 / 0 / 0 / 0 · ort. 18.3 sn
 - 2026-12-13 · Sonbaharın şarkısı. Peki hangi yılın? #çalbakalım #buşarkıha — 18 / 12 / 4 / 0 / 0 / 0 · ort. 7.0 sn
 - 2026-12-12 · 90’lar çocukları, sınav zamanı. #çalbakalım #buşarkıhangiyıl — 39 / 24 / 9 / 0 / 0 / 0 · ort. 10.5 sn
@@ -16,9 +16,9 @@
 
 ## Son 28 gün (hesap)
 - reach: 896
-- views: 1620
+- views: 1629
 - accounts_engaged: 24
-- total_interactions: 90
+- total_interactions: 94
 
 ## Takipçi ülkeleri
 - (henüz veri yok — Instagram 100 takipçiden önce göstermeyebilir)

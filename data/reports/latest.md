@@ -1,6 +1,6 @@
 # Kanal raporu – 2026-12-15
 
-**Cal Bakalim** · 16 abone · 5 video · toplam 3570 izlenme
+**Cal Bakalim** · 16 abone · 5 video · toplam 2251 izlenme
 
 ## Son 28 gün (2026-11-17 → 2026-12-14)
 - İzlenme: **1595**
@@ -68,7 +68,7 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - 2026-12-14 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 0 izlenme, 0 yorum
 - 2026-12-14 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 0 izlenme, 0 yorum
 - 2026-12-14 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 0 izlenme, 0 yorum
-- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1037 izlenme, 3 yorum
+- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1039 izlenme, 3 yorum
 - 2026-12-14 · BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım — 45 izlenme, 1 yorum
 - 2026-12-13 · Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Tarkan mı, Mustafa Sandal mı? #tarkan #mustafasandal #90lar  #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
