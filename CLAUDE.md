@@ -49,7 +49,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - **Zamanlama (15 Aralık):** GitHub'ın kendi zamanlayıcısı saatlerce gecikiyor/atlıyor. cron-job.org (kullanıcının hesabı) iki işi
   workflow_dispatch ile tetikliyor: `ig_publish.yml` her saat :02, `daily.yml` her gün 08:00 TR. GitHub cron'ları yedek olarak duruyor.
   Tetikleyen GitHub fine-grained token'ı ("cron-job yayin 2", yalnızca bu depo, Actions: read/write) **~15 Mart 2027'de bitiyor**:
-  1 Mart 2027'den itibaren günlük özette yenilemesini hatırlat. Actions'ta workflow_dispatch çalıştırmaları kesilirse ilk şüphe bu token.
+  1 Mart 2027'den itibaren günlük özette yenilemesini hatırlat. Actions'ta workflow_dispatch çalıştırmaları kesilirse ilk şüphe bu token (bitiş: 2027-03-15 10:45 UTC).
+  cron-job başlığı X-GitHub-Api-Version: 2022-11-28; GitHub bu sürümü 10 Mart 2028'de kapatıyor, ondan önce güncellet.
 - `data/studio/<tarih>.md` – kullanıcının paylaştığı YouTube Studio ekranlarından notlar (API'nin vermediği veya gecikmeli verdiği: kaydırma oranı, yaş, cihaz, ülke). Raporlarda kullan.
 - `plans/` – haftalık/aylık içerik planları
 - **Instagram (@calbakalimoyun, 13 Aralık'ta API bağlandı; token: IG_ACCESS_TOKEN = süresiz sistem kullanıcısı token'ı (graph.facebook.com), hesap kimliği config.yaml > instagram.user_id):**
