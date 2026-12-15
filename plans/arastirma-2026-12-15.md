@@ -34,3 +34,10 @@
   C Bulutsuzluk Özlemi – Sözlerimi Geri Alamam (1989) · D Mazhar Alanson – Ah Bu Ben (2002) · E Kargo – Şairin Elinde (1997).
   Doğru sıra C-E-A-D-B. 29 sn. Öneri: Çar 23 Ara 19:00 TR.
 - Ortak parçalar: `tools/shorts_anim.py` (kart çevirme, sesli MP4).
+
+## Güncelleme (16 Aralık)
+- "2026'da mı çıktı?" formatı onaylandı ("daha eski formatı ok").
+- Kör sıralama reddedildi (5 şarkı akılda tutulamaz). Yerine kullanıcının tasarımı: **zaman tüneli** (`tools/shorts_zaman_tuneli.py`).
+  **tunel01**: Tur 1 başlangıç Yıldız Tilbe – Aşk Yok Olmaktır (1996): A Bendeniz – Günahlar (1998), B Ahmet Kaya – Kum Gibi (1994) ·
+  Tur 2 Yalın – Zalim (2004): A Duman – Her Şeyi Yak (2002), B Emre Aydın – Afili Yalnızlık (2006) ·
+  Tur 3 Sena Şener – Sevmemeliyiz (2017): A Emir Can İğrek – Nalan (2019), B Adamlar – Koca Yaşlı Şişko Dünya (2014). 29 sn.

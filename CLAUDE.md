@@ -17,7 +17,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Aynı şarkıyı iki kez kullanma; kullanılanları planda belirt.
   Trend formatları (15 Aralık kararı: "trendleri takip et, kendi formatına uyarla"):
   `python3 tools/shorts_2026.py --ad yil2026_01 --kartlar 162,193,247,234,066` → "2026'da mı çıktı?" (yıl sonu, iki şık, kart çevirme).
-  `python3 tools/shorts_kor_siralama.py --ad kor01 --kartlar 053,020,115,151,188 --baslik "TÜRKÇE ROCK"` → kör sıralama (zaman tüneli).
+  `python3 tools/shorts_zaman_tuneli.py --ad tunel01 --turlar "074:103,124;018:003,091;023:129,044"` → zaman tüneli: ortada yılı açık
+  başlangıç kartı, yanına yılı gizli 2 şarkı (biri önce, biri sonra), 5 sn düşünme, kartlar dönüp yerine oturur. 3 tur.
+  (5 şarkılık "kör sıralama" kullanıcı tarafından reddedildi: 5 şarkıyı akılda tutmak imkânsız.)
   Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun

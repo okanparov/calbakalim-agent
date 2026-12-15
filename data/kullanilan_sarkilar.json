@@ -264,43 +264,75 @@
   "hafta": "2026-W52"
  },
  {
-  "anahtar": "S1-053",
+  "anahtar": "S1-074",
+  "sanatci": "Yıldız Tilbe",
+  "sarki": "Aşk Yok Olmaktır",
+  "yil": 1996,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-103",
+  "sanatci": "Bendeniz",
+  "sarki": "Günahlar",
+  "yil": 1998,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-124",
+  "sanatci": "Ahmet Kaya",
+  "sarki": "Kum Gibi",
+  "yil": 1994,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-018",
+  "sanatci": "Yalın",
+  "sarki": "Zalim",
+  "yil": 2004,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-003",
   "sanatci": "Duman",
-  "sarki": "Köprüaltı",
-  "yil": 1999,
-  "video": "kor01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-020",
-  "sanatci": "Mor ve Ötesi",
-  "sarki": "Küçük Sevgilim",
-  "yil": 2006,
-  "video": "kor01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-115",
-  "sanatci": "Bulutsuzluk Özlemi",
-  "sarki": "Sözlerimi Geri Alamam",
-  "yil": 1989,
-  "video": "kor01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-151",
-  "sanatci": "Mazhar Alanson",
-  "sarki": "Ah Bu Ben",
+  "sarki": "Her Şeyi Yak",
   "yil": 2002,
-  "video": "kor01",
+  "video": "tunel01",
   "hafta": "2026-W52"
  },
  {
-  "anahtar": "S1-188",
-  "sanatci": "Kargo",
-  "sarki": "Şairin Elinde",
-  "yil": 1997,
-  "video": "kor01",
+  "anahtar": "S1-091",
+  "sanatci": "Emre Aydın",
+  "sarki": "Afili Yalnızlık",
+  "yil": 2006,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-023",
+  "sanatci": "Sena Şener",
+  "sarki": "Sevmemeliyiz",
+  "yil": 2017,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-129",
+  "sanatci": "Emir Can İğrek",
+  "sarki": "Nalan",
+  "yil": 2019,
+  "video": "tunel01",
+  "hafta": "2026-W52"
+ },
+ {
+  "anahtar": "S1-044",
+  "sanatci": "Adamlar",
+  "sarki": "Koca Yaşlı Şişko Dünya",
+  "yil": 2014,
+  "video": "tunel01",
   "hafta": "2026-W52"
  }
 ]
