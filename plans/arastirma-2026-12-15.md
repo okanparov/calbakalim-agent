@@ -26,3 +26,11 @@
    Oyunun zaman tüneli mekaniğinin birebir videosu. Yeni araç gerekir (tools/shorts_kor_siralama.py).
 3. **Ortak anıya bağlı dönem** – "Pandemi yılının şarkıları hangi yıl?", "Sertab Eurovision'u kazandığında (2003) hangi şarkılar çıkmıştı?"
 4. Başlık kalıbı: sayı + "Kaçını bildin?" başlıkta (ör. "4 şarkı, 4 yıl: Kaçını bildin? 🤔").
+
+## Uygulama (15 Aralık, kullanıcı: "ikisini de yap")
+- `tools/shorts_2026.py` → **yil2026_01**: manifest – Toz Pembe (2026) · BLOK3 & Ati242 – Keşke (2025) · Motive – YIN YANG (2026) ·
+  Semicenk – Sen Kaldın (2024) · manifest & Ajda Pekkan – Hileli (2026). 32 sn. Öneri: Pzt 21 Ara 19:00 TR.
+- `tools/shorts_kor_siralama.py` → **kor01** "Türkçe rock kör sıralama": A Duman – Köprüaltı (1999) · B Mor ve Ötesi – Küçük Sevgilim (2006) ·
+  C Bulutsuzluk Özlemi – Sözlerimi Geri Alamam (1989) · D Mazhar Alanson – Ah Bu Ben (2002) · E Kargo – Şairin Elinde (1997).
+  Doğru sıra C-E-A-D-B. 29 sn. Öneri: Çar 23 Ara 19:00 TR.
+- Ortak parçalar: `tools/shorts_anim.py` (kart çevirme, sesli MP4).

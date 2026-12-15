@@ -15,6 +15,10 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Ekranlar: `python3 tools/shorts_kare.py --sezon 1 --kart 016` (cairocffi gerekir) → soru + cevap karesi, cevapta o şarkının gerçek kartı.
   Tam video için: `python3 tools/shorts_seri.py --ad videoNN --sezon 1 --kartlar 299,002,073,227` → giriş, soru/cevaplar, kapanış.
   Aynı şarkıyı iki kez kullanma; kullanılanları planda belirt.
+  Trend formatları (15 Aralık kararı: "trendleri takip et, kendi formatına uyarla"):
+  `python3 tools/shorts_2026.py --ad yil2026_01 --kartlar 162,193,247,234,066` → "2026'da mı çıktı?" (yıl sonu, iki şık, kart çevirme).
+  `python3 tools/shorts_kor_siralama.py --ad kor01 --kartlar 053,020,115,151,188 --baslik "TÜRKÇE ROCK"` → kör sıralama (zaman tüneli).
+  Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
 - WhatsApp kanalı (lansman indirimi): https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
