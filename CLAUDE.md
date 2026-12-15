@@ -21,6 +21,8 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   başlangıç kartı, yanına yılı gizli 2 şarkı (biri önce, biri sonra), 5 sn düşünme, kartlar dönüp yerine oturur. 3 tur.
   (5 şarkılık "kör sıralama" kullanıcı tarafından reddedildi: 5 şarkıyı akılda tutmak imkânsız.)
   Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
+  Sezon 2 (Türkçe Rock) da kullanılabilir (`"sezon": 2`). Kart ön yüzleri iki sezonda aynı (kart N'nin yılı iki sezonda da aynı),
+  yani cevap kartı doğru çıkar. İki sezonda 99 ortak şarkı var: `haftalik_paket.py` tekrarı ad+sanatçı ile de engeller.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
 - Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
 - WhatsApp kanalı (lansman indirimi): https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z

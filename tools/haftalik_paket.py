@@ -72,6 +72,7 @@ def main():
     names = {v["ad"] for v in spec["videolar"]}
     used = [u for u in used if u.get("video") not in names]
     used_keys = {u["anahtar"] for u in used}
+    used_names = {(u["sanatci"], u["sarki"]) for u in used}  # iki sezonda ortak 99 şarkı var: adla da kontrol et
 
     # tekrar kontrolü (aynı sezon + kart)
     for v in spec["videolar"]:
@@ -79,6 +80,9 @@ def main():
             key = f"S{v.get('sezon', 1)}-{int(k):03d}"
             if key in used_keys:
                 raise SystemExit(f"{v['ad']}: {key} daha önce kullanıldı, başka kart seç.")
+            r = next(x for x in db[str(v.get("sezon", 1))]["sarkilar"] if x["no"] == f"{int(k):03d}")
+            if (r["sanatci"], r["sarki"]) in used_names:
+                raise SystemExit(f"{v['ad']}: {r['sanatci']} – {r['sarki']} öbür sezonda kullanıldı, başka kart seç.")
 
     out = ROOT / "out" / hafta
     if out.exists():
