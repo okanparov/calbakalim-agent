@@ -38,7 +38,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - `data/yayinlar.json` – yayınlanan videolar (elle yüklenenler dahil: video adı, YouTube ID, tarih, format, şarkılar).
   Kullanıcı yeni bir video linki paylaştığında buraya ekle; raporlarda videoları format bazında karşılaştırmak için kullan.
 - `data/tanitimlar.json` – ücretli tanıtım denemeleri ve sonuçları (bütçe, izlenme, ülke oranı, takipçi).
-  Not: TikTok organik dağıtımı kullanıcı İngiltere'den yüklediği için Almanya ağırlıklı gidiyor; Türkiye hedefli küçük tanıtım çok etkili.
+  Not: TikTok organik dağıtımı kullanıcı İngiltere'den yüklediği için Avrupa ağırlıklı gidiyor (15 Ara bulmaca: Avusturya %31, Bulgaristan %16, Almanya %12, Türkiye yalnızca %12; ort. izleme 2,9 sn). Türkiye hedefli küçük tanıtım çok etkili. TikTok düşük öncelik: YouTube ve Instagram'a odaklan.
 - `data/promo_comments.json` – yayındaki videolara otomatik yazılan WhatsApp linkli tanıtım yorumları (promo.yml, 19:30 ve 08:00 TR).
   Sabitleme API'de yok: yeni bir kayıt eklendiyse günlük özette kullanıcıya "şu videodaki yorumu sabitle" diye hatırlat.
 - `data/olaylar.json` – verileri etkileyen dış olaylar (ör. arkadaş grubuna link paylaşımı). Rapor/plan yorumlarken bu tarihlerdeki
