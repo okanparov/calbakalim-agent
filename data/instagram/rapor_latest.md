@@ -1,9 +1,10 @@
-# Instagram raporu – 2026-12-14
+# Instagram raporu – 2026-12-15
 
-**@calbakalimoyun** · 35 takipçi · 9 gönderi
+**@calbakalimoyun** · 35 takipçi · 10 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
-- 2026-12-14 · Tarkan mı, Mustafa Sandal mı? 🔥 90'ların en büyük kapışması! — 143 / 113 / 3 / 0 / 0 / 0 · ort. 17.0 sn
+- 2026-12-15 · Sıla mı, Gülşen mi? 🎤 Hepsini ezbere biliyorsun ama yılların — 0 / 0 / 0 / 0 / 0 / 0 · ort. 0.0 sn
+- 2026-12-14 · Tarkan mı, Mustafa Sandal mı? 🔥 90'ların en büyük kapışması! — 150 / 130 / 4 / 0 / 0 / 0 · ort. 18.3 sn
 - 2026-12-13 · Sonbaharın şarkısı. Peki hangi yılın? #çalbakalım #buşarkıha — 18 / 12 / 4 / 0 / 0 / 0 · ort. 7.0 sn
 - 2026-12-12 · 90’lar çocukları, sınav zamanı. #çalbakalım #buşarkıhangiyıl — 39 / 24 / 9 / 0 / 0 / 0 · ort. 10.5 sn
 - 2026-12-11 · Süperstar’dan bir klasik. 70’ler mi, 80’ler mi?#kutuoyunu #ç — 80 / 61 / 9 / 0 / 0 / 0 · ort. 4.7 sn
@@ -14,10 +15,10 @@
 - 2026-12-03 · Bir şarkı çalıyor… Yılını bilebilir misin? 🎶 — 467 / 337 / 11 / 0 / 2 / 0 · ort. 5.3 sn
 
 ## Son 28 gün (hesap)
-- reach: 881
-- views: 1599
+- reach: 896
+- views: 1620
 - accounts_engaged: 24
-- total_interactions: 89
+- total_interactions: 90
 
 ## Takipçi ülkeleri
 - (henüz veri yok — Instagram 100 takipçiden önce göstermeyebilir)
