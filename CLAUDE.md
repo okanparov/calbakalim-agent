@@ -21,7 +21,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Video açıklamalarına ve satın alma sorusu soran yorum cevaplarına bu linki doğrudan koy.
 - **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için WhatsApp kanalına yönlendir (teklif: lansmanda indirim kodu kanalda paylaşılacak, **kodu ilk kullanan 100 kişiye %50 indirim**; kodun ikas'ta 100 kullanım sınırıyla açılması kullanıcıda); "sipariş ver", fiyat veya tarih verme.
   İndirim kodu lansman günü WhatsApp kanalında açıklanacak (kullanıcı teyidi, 12 Aralık). "%50 ilk 100 kişi" teklifi 12 Aralık kararı.
-  Başlangıç: 12 Aralık WhatsApp kanalı 0 takipçi. Kullanıcıdan haftalık takipçi sayısını iste ve raporda izle.
+  Başlangıç: 12 Aralık WhatsApp kanalı 0 takipçi. Kullanıcıdan haftalık takipçi sayısını iste, `data/whatsapp_takipci.json`a ekle ve raporda izle.
   (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
 - Sanatçı künyesi (14 Aralık kararı): YouTube açıklamasına "🎵 Bu videodaki şarkılar: @handle · …" satırı `haftalik_paket.py` ile otomatik eklenir.
   Resmi kanallar `brand/sanatci_kanallari.json`'da (emin olunmayan null → düz ad). Yeni sanatçı gelince `sanatci_kanal.yml`'i
