@@ -262,14 +262,14 @@ Resmi olanı brand/sanatci_kanallari.json'a yaz (emin değilsen null).
 - Mabel Matiz Lyrics  · @mabelmatizlyrics · 71 abone · 38 video · -
 - Mabel Matiz Aşk Yok Olmaktır · @askyokolmaktirmabel · 11 abone · 1 video · -
 
-## Ati242
+## Ati242 → seçildi: @ati242
 - Ati242 · @ati242 · 635,000 abone · 56 video · TR
 - Ati242 - Topic · None · 8,290 abone · 0 video · -
 - Atİ242 · @atl.242 · 21 abone · 5 video · -
 - Ati242 · @ati-wu9ji · 19 abone · 11 video · -
 - Ati242 · @attii242 · 11 abone · 2 video · -
 
-## Motive
+## Motive → seçildi: @motivethedon
 - Motive · @motivethedon · 491,000 abone · 237 video · TR
 - Motive Video · @motivevideo · 219,000 abone · 1783 video · AU
 - Motive-se agora · @motive-seagora8847 · 41,600 abone · 66 video · BR
@@ -277,72 +277,115 @@ Resmi olanı brand/sanatci_kanallari.json'a yaz (emin değilsen null).
 - Motive - Topic · None · 14,000 abone · 0 video · -
 - Motive Official · @motiveaka · 2,090 abone · 5 video · -
 
-## Semicenk
+## Semicenk → seçildi: @semicenk1
 - semicenk · @semicenk1 · 442,000 abone · 3 video · TR
 - Semicenk - Topic · None · 131,000 abone · 0 video · -
 - Semicenk fc · @1semicenk · 14,600 abone · 791 video · TR
 - Semicenk♡edit  · @semicenk_superstar · 970 abone · 1158 video · -
 - Semicenk · @semicenk35 · 313 abone · 62 video · TR
 
-## Yıldız Tilbe
+## Yıldız Tilbe → seçildi: @yildiz_tilbe
 - YILDIZ TİLBE · @yildiz_tilbe · 349,000 abone · 7 video · TR
 - İbrahim Tatlıses - Topic · None · 98,500 abone · 0 video · -
 - Yıldız Tilbe - Topic · None · 34,300 abone · 0 video · -
 - Yıldız Tilbe Kadir ozdemir · @yldztilbekadirozdemir3135 · 94 abone · 133 video · -
 - Hastayım Sana (Yıldız Tilbe'nin Yıldızlı Şarkıları, Vol. 1) · None · 0 abone · 0 video · -
 
-## Bendeniz
+## Bendeniz → seçildi: None
 - Bendeniz - Topic · None · 39,900 abone · 0 video · -
 - Bendeniz Official · @bendenizofficial5518 · 70 abone · 12 video · TR
 - Bendeniz official · @bendenizofficial4905 · 8 abone · 9 video · -
 - BenDeniz · @bendeniz287 · 3 abone · 4 video · -
 - Bendeniz · @bendeniz-youtube · 0 abone · 3 video · -
 
-## Ahmet Kaya
+## Ahmet Kaya → seçildi: @ahmetkayagam
 - Ahmet Kaya · @ahmetkayagam · 2,930,000 abone · 715 video · TR
 - Ahmet Kaya - Topic · None · 727,000 abone · 0 video · -
 - Ahmet Kaya Öztürk · @ahmetontheroad · 31,700 abone · 348 video · TR
 - Ahmet KAYA · @ahmetkaya71 · 2,320 abone · 50 video · TR
 - dr ahmet kaya · @drahmetkaya3727 · 1,650 abone · 18 video · TR
 
-## Yalın
+## Yalın → seçildi: @yalintv
 - YALIN · @yalintv · 354,000 abone · 127 video · TR
 - Yalın - Topic · None · 100,000 abone · 0 video · -
 - Yalın Gülmez - Kim Geçer? · @yalingulmez-kimgecer · 78,800 abone · 1035 video · TR
 - Yalın · @mpyalin · 28 abone · 1 video · -
 - Can Yalın · @canyalin-s5e · 14 abone · 11 video · -
 
-## Duman
+## Duman → seçildi: @duman1999
 - Duman · @duman1999 · 1,360,000 abone · 197 video · TR
 - Duman - Topic · None · 174,000 abone · 0 video · -
 - Duman Marat · @duman_marat · 118,000 abone · 136 video · KZ
 - Duman the Cutest · @dumanthecutest · 1,770 abone · 121 video · TR
 - Duman Club · @dmn_clb · 964 abone · 148 video · -
 
-## Emre Aydın
+## Emre Aydın → seçildi: @emreaydn1605
 - emre aydın · @emreaydn1605 · 302,000 abone · 22 video · TR
 - Emre Aydın - Topic · None · 18,600 abone · 0 video · -
 - Emre Aydin · @emreayydin · 252 abone · 334 video · DE
 - Emre Aydın · @yunusemreaydnn · 14 abone · 5 video · -
 - Emre Aydın Music · @emreaydin-music · 8 abone · 2 video · -
 
-## Sena Şener
+## Sena Şener → seçildi: @senasenermusic
 - Sena Şener · @senasenermusic · 128,000 abone · 42 video · TR
 - Sena Sener - Topic · None · 4,550 abone · 0 video · -
 - Sena Şener · @senanurkaratasart · 81 abone · 2 video · -
 - Elif Sena Şener · @elifsenasener · 22 abone · 2 video · -
 - Sena Şener Tayoğlu · @senasenertayoglu3123 · 16 abone · 2 video · -
 
-## Emir Can İğrek
+## Emir Can İğrek → seçildi: @emircanigrek
 - Emir Can İğrek · @emircanigrek · 878,000 abone · 121 video · TR
 - irem · @kavanozdiplidunyalar · 1,020 abone · 102 video · -
 - Emir Can İğrek - Topic · None · 886 abone · 0 video · -
 - Emir Can Iğrek · @emircanigrekk · 6 abone · 5 video · -
 - EmirCan İğrek-Topic · @emircanigrek-topic3910 · 1 abone · 1 video · -
 
-## Adamlar
+## Adamlar → seçildi: @theadamlar
 - Anlatan Adamlar · @anlatanadamlar · 724,000 abone · 922 video · TR
 - Adamlar · @theadamlar · 337,000 abone · 48 video · TR
 - Adamlar - Topic · None · 22,900 abone · 0 video · -
 - Marpucu Dumanlı Adamlar · @marpucudumanliadamlar · 8,510 abone · 163 video · TR
 - Hi-Fi Adamlar · @hifiadamlar · 3,570 abone · 103 video · TR
+
+## Kurtalan Ekspres
+- Kurtalan Ekspres - Topic · None · 3,060 abone · 0 video · -
+- Kurtalan Ekspres · @kurtalanekspres2023 · 99 abone · 5 video · -
+- KurtalanEkspresVEVO · @kurtalanekspresvevo · 62 abone · 1 video · -
+- Kurtalan Ekspres Tanıtım Kanalı · @kurtalanekspres · 62 abone · 1 video · -
+- kurtalan ekspres · @kurtalanekspres7 · 0 abone · 1 video · -
+
+## Rafet El Roman
+- El Roman Müzik · @elromanmuzik · 444,000 abone · 352 video · -
+- rafetelromantube · @rafetelromantube · 22,800 abone · 98 video · -
+- Rafet El Roman - Topic · None · 11,500 abone · 0 video · -
+- Rafet El Roman · @rafetelroman8346 · 718 abone · 24 video · -
+- Rafet El Roman · @rafetelroman1655 · 239 abone · 6 video · -
+- Rafet El Roman - Рафет эль Роман · @rafetelroman-1787 · 216 abone · 20 video · -
+
+## Haluk Levent
+- Haluk Levent · @haluklevent · 699,000 abone · 172 video · TR
+- Haluk özdil · @halukozdil-e9s · 356,000 abone · 1513 video · -
+- Haluk Levent'le "Yeniden" · @halukleventleyeniden · 69,700 abone · 33 video · TR
+- Haluk Levent - Topic · None · 3,380 abone · 0 video · -
+- Haluk Levent babamız · @haluklevent-ahbap · 3 abone · 3 video · -
+
+## mor ve ötesi
+- mor ve ötesi · @morveotesi · 320,000 abone · 185 video · TR
+- mor ve ötesi - Topic · None · 3,770 abone · 0 video · -
+- Mehmet Uyan · @mehmetuyan1 · 331 abone · 70 video · -
+- Mor ve ötesi · @ceylinerkul-o2c · 63 abone · 65 video · -
+- Mor ve Ötesi · @morveotesi-ph1hm · 3 abone · 3 video · -
+
+## Güneş
+- Güneşin Kızları · @gunesinkizlarikanald · 694,000 abone · 9436 video · TR
+- Güneş · @gunesland · 83,600 abone · 47 video · TR
+- TOCA LİFE GÜNEŞ · @tocalifegunes2 · 63,700 abone · 235 video · TR
+- Gunes Taskiran - Topic · None · 20,300 abone · 0 video · -
+- Güneş Işıkalp · @gunesisikalpmx3 · 485 abone · 19 video · -
+
+## Can Bonomo
+- Can Bonomo · @canbonomo · 153,000 abone · 216 video · TR
+- O Tarz Mı? · @otarzmi · 25,800 abone · 30 video · TR
+- Can Bonomo - Topic · None · 1,770 abone · 0 video · -
+- Can Bonomo · @canbonomoeurovision · 31 abone · 1 video · -
+- Can Bonomo · @bestetvgrub · 18 abone · 2 video · -
