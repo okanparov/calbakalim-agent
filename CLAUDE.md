@@ -46,6 +46,10 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 - `data/kanal_ara/latest.md|json` – kutu oyunu tanıtımı yapan Türkçe YouTube kanalları (abone, son yükleme, herkese açık e-posta).
   `scripts/kanal_ara.py` değişip push edilince ya da Actions'tan elle çalıştırılınca yenilenir. Influencer aday tablosu:
   https://claude.ai/artifact/GM32uLSEbb6ZJqTFf4eyZq (iletişim e-postaları iletisim@calbakalim.com'dan gider).
+- **Zamanlama (15 Aralık):** GitHub'ın kendi zamanlayıcısı saatlerce gecikiyor/atlıyor. cron-job.org (kullanıcının hesabı) iki işi
+  workflow_dispatch ile tetikliyor: `ig_publish.yml` her saat :02, `daily.yml` her gün 08:00 TR. GitHub cron'ları yedek olarak duruyor.
+  Tetikleyen GitHub fine-grained token'ı ("cron-job yayin 2", yalnızca bu depo, Actions: read/write) **~15 Mart 2027'de bitiyor**:
+  1 Mart 2027'den itibaren günlük özette yenilemesini hatırlat. Actions'ta workflow_dispatch çalıştırmaları kesilirse ilk şüphe bu token.
 - `data/studio/<tarih>.md` – kullanıcının paylaştığı YouTube Studio ekranlarından notlar (API'nin vermediği veya gecikmeli verdiği: kaydırma oranı, yaş, cihaz, ülke). Raporlarda kullan.
 - `plans/` – haftalık/aylık içerik planları
 - **Instagram (@calbakalimoyun, 13 Aralık'ta API bağlandı; token: IG_ACCESS_TOKEN = süresiz sistem kullanıcısı token'ı (graph.facebook.com), hesap kimliği config.yaml > instagram.user_id):**
