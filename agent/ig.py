@@ -86,15 +86,22 @@ def recent_media(limit=15):
 
 def upload_reel(ig_id, video_path, caption, cover_offset_ms=0, share_to_feed=True):
     """Reels'i kesintisiz (resumable) yükleme ile yayınlar; yayın id'sini döndürür."""
-    c = post(f"{ig_id}/media", media_type="REELS", upload_type="resumable", caption=caption,
-             share_to_feed=str(share_to_feed).lower(), thumb_offset=cover_offset_ms)
-    cid = c["id"]
     size = os.path.getsize(video_path)
-    with open(video_path, "rb") as f:
-        r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}",
-                          headers={"Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(size)},
-                          data=f, timeout=600)
-    if r.status_code != 200:
+    # rupload bazen geçici "ProcessingFailedError" (HTTP 400) döndürüyor (15 Ara video03).
+    # Yayın yalnızca başarılı yüklemeden sonra yapıldığı için yeni kapsayıcıyla tekrar denemek güvenli.
+    for deneme in range(3):
+        c = post(f"{ig_id}/media", media_type="REELS", upload_type="resumable", caption=caption,
+                 share_to_feed=str(share_to_feed).lower(), thumb_offset=cover_offset_ms)
+        cid = c["id"]
+        with open(video_path, "rb") as f:
+            r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}",
+                              headers={"Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(size)},
+                              data=f, timeout=600)
+        if r.status_code == 200:
+            break
+        print(f"Video yükleme denemesi {deneme + 1} başarısız: HTTP {r.status_code} {r.text[:200]}")
+        time.sleep(30)
+    else:
         raise IGError(f"Video yükleme HTTP {r.status_code}: {r.text[:300]}")
     for _ in range(60):  # en fazla ~10 dk
         st = get(cid, fields="status_code,status")
