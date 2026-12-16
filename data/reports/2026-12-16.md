@@ -69,7 +69,7 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - PAgEFfCpix8: 1.25 / 1.15 / 0.85 / 0.7 / 0.25
 
 ## Son yüklemeler
-- 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 225 izlenme, 1 yorum
+- 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 233 izlenme, 1 yorum
 - 2026-12-14 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 0 izlenme, 0 yorum
 - 2026-12-14 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 0 izlenme, 0 yorum
 - 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1069 izlenme, 3 yorum
