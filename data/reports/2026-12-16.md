@@ -1,6 +1,6 @@
 # Kanal raporu – 2026-12-16
 
-**Cal Bakalim** · 16 abone · 6 video · toplam 3610 izlenme
+**Cal Bakalim** · 16 abone · 6 video · toplam 3806 izlenme
 
 ## Son 28 gün (2026-11-18 → 2026-12-15)
 - İzlenme: **2231**
@@ -14,8 +14,8 @@
 - Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin — 75 izlenme, ort. %69 izlenme oranı
 
 ## Trafik kaynakları
-- SHORTS: 2050
-- YT_SEARCH: 128
+- SHORTS: 2037
+- YT_SEARCH: 129
 - YT_CHANNEL: 41
 - YT_OTHER_PAGE: 10
 - SUBSCRIBER: 2
@@ -65,14 +65,14 @@
 ## İzleyiciyi elde tutma (1. sn / 2. sn / videonun %25 / %50 / %100 noktasında hâlâ izleyen oranı)
 Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüsü.
 - JB_9Xn1pnj8: 1.044 / 1.033 / 0.788 / 0.482 / 0.039
-- r5VN-ISzaD4: 1.033 / 1.015 / 0.689 / 0.448 / 0.041
+- r5VN-ISzaD4: 1.019 / 1.0 / 0.673 / 0.431 / 0.026
 - PAgEFfCpix8: 1.25 / 1.15 / 0.85 / 0.7 / 0.25
 
 ## Son yüklemeler
-- 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 169 izlenme, 0 yorum
+- 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 225 izlenme, 1 yorum
 - 2026-12-14 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 0 izlenme, 0 yorum
 - 2026-12-14 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 0 izlenme, 0 yorum
-- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1067 izlenme, 3 yorum
+- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1069 izlenme, 3 yorum
 - 2026-12-14 · BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım — 52 izlenme, 1 yorum
 - 2026-12-13 · Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Tarkan mı, Mustafa Sandal mı? #tarkan #mustafasandal #90lar  #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum

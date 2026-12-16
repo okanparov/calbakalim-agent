@@ -8,7 +8,7 @@
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 16,
-    "total_views": 3610,
+    "total_views": 3806,
     "videos": 6
   },
   "summary": {
@@ -348,13 +348,13 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 2050,
-      "estimatedMinutesWatched": 262
+      "views": 2037,
+      "estimatedMinutesWatched": 258
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 128,
-      "estimatedMinutesWatched": 8
+      "views": 129,
+      "estimatedMinutesWatched": 9
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -484,9 +484,9 @@
       "video": "wULYZl_6XjQ",
       "title": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts",
       "published": "2026-12-15",
-      "views": 169,
+      "views": 225,
       "likes": 6,
-      "comments": 0
+      "comments": 1
     },
     {
       "video": "GI2KMBdSD5U",
@@ -508,7 +508,7 @@
       "video": "SaXKgfKMfhs",
       "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
       "published": "2026-12-14",
-      "views": 1067,
+      "views": 1069,
       "likes": 2,
       "comments": 3
     },
@@ -640,14 +640,14 @@
       "video": "r5VN-ISzaD4",
       "points": 100,
       "seconds": 38,
-      "at_1s": 1.033,
-      "at_2s": 1.015,
-      "at_05": 1.015,
-      "at_10": 1.007,
-      "at_25": 0.689,
-      "at_50": 0.448,
-      "at_75": 0.319,
-      "at_100": 0.041
+      "at_1s": 1.019,
+      "at_2s": 1.0,
+      "at_05": 1.0,
+      "at_10": 0.993,
+      "at_25": 0.673,
+      "at_50": 0.431,
+      "at_75": 0.301,
+      "at_100": 0.026
     },
     {
       "video": "PAgEFfCpix8",

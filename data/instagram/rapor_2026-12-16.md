@@ -3,7 +3,7 @@
 **@calbakalimoyun** · 36 takipçi · 11 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
-- 2026-12-15 · Bir dönem her yerde bu çalıyordu! — 124 / 109 / 2 / 0 / 0 / 0 · ort. 4.1 sn
+- 2026-12-15 · Bir dönem her yerde bu çalıyordu! — 125 / 110 / 2 / 0 / 0 / 0 · ort. 4.1 sn
 - 2026-12-15 · Sıla mı, Gülşen mi? 🎤 Hepsini ezbere biliyorsun ama yılların — 138 / 120 / 4 / 0 / 0 / 0 · ort. 7.0 sn
 - 2026-12-14 · Tarkan mı, Mustafa Sandal mı? 🔥 90'ların en büyük kapışması! — 152 / 132 / 4 / 0 / 0 / 0 · ort. 18.0 sn
 - 2026-12-13 · Sonbaharın şarkısı. Peki hangi yılın? #çalbakalım #buşarkıha — 18 / 12 / 4 / 0 / 0 / 0 · ort. 7.1 sn
@@ -17,7 +17,7 @@
 
 ## Son 28 gün (hesap)
 - reach: 1096
-- views: 1887
+- views: 1888
 - accounts_engaged: 25
 - total_interactions: 97
 
