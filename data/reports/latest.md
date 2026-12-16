@@ -1,6 +1,6 @@
 # Kanal raporu – 2026-12-16
 
-**Cal Bakalim** · 16 abone · 6 video · toplam 3806 izlenme
+**Cal Bakalim** · 16 abone · 6 video · toplam 3976 izlenme
 
 ## Son 28 gün (2026-11-18 → 2026-12-15)
 - İzlenme: **2231**
@@ -22,7 +22,7 @@
 - NO_LINK_OTHER: 0
 
 ## Kanalınızı bulduran aramalar
-- şarkılar: 15
+- şarkılar: 14
 - sarkilar: 8
 - şarkı bilmece: 7
 - hareketli şarkılar: 3
@@ -40,13 +40,13 @@
 - en ünlü şarkılar: 1
 - eski sarkilar: 1
 - eski şarkılar: 1
+- ferid abdullayev: 1
+- google'ın özellikleri: 1
 - gülməli videolar: 1
 - güzel sözler: 1
 - güzel şarkılar: 1
-- inan öyle yüz vermem: 1
 - karisik sarkilar: 1
 - klasik şarkılar: 1
-- manifest keloğlan: 1
 
 ## Ülkeler
 - TR: 1716 (%82.6)
@@ -69,10 +69,10 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - PAgEFfCpix8: 1.25 / 1.15 / 0.85 / 0.7 / 0.25
 
 ## Son yüklemeler
-- 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 233 izlenme, 1 yorum
+- 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 316 izlenme, 1 yorum
 - 2026-12-14 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 0 izlenme, 0 yorum
 - 2026-12-14 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 0 izlenme, 0 yorum
-- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1069 izlenme, 3 yorum
+- 2026-12-14 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor — 1071 izlenme, 3 yorum
 - 2026-12-14 · BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım — 52 izlenme, 1 yorum
 - 2026-12-13 · Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
 - 2026-12-13 · Tarkan mı, Mustafa Sandal mı? #tarkan #mustafasandal #90lar  #türkpop #şarkıtahmin #çalbakalım — 0 izlenme, 0 yorum
