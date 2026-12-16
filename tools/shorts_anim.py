@@ -95,6 +95,20 @@ def sesler(d):
         str(d / "ding.wav"))
     run("-f", "lavfi", "-i", "anoisesrc=d=0.35:c=pink:a=0.25", "-af",
         "highpass=f=900,afade=t=in:d=0.05,afade=t=out:st=0.1:d=0.25", "-ar", "44100", "-ac", "2", str(d / "whoosh.wav"))
+    # masa formatı: QR bip, yanlış uyarısı ve telefondan çalıyormuş gibi telifsiz kısa ezgi (burada üretilir)
+    run("-f", "lavfi", "-i", "sine=frequency=2400:duration=0.12", "-af", "afade=t=out:st=0.06:d=0.06,volume=0.7",
+        "-ar", "44100", "-ac", "2", str(d / "bip.wav"))
+    run("-f", "lavfi", "-i", "aevalsrc='0.5*(2*mod(150*t,1)-1)*(1-t/0.45)':d=0.45", "-af",
+        "lowpass=f=1200,volume=0.8", "-ar", "44100", "-ac", "2", str(d / "buzz.wav"))
+    nota = "(261.63*(1+0.26*eq(mod(floor(t*4),8),1)+0.5*eq(mod(floor(t*4),8),2)+0.68*eq(mod(floor(t*4),8),3)" \
+           "+0.5*eq(mod(floor(t*4),8),4)+0.12*eq(mod(floor(t*4),8),5)+0.26*eq(mod(floor(t*4),8),6)))"
+    ifade = (f"0.32*sin(2*PI*{nota}*mod(t,0.25))*exp(-5*mod(t,0.25))"
+             "+0.45*sin(2*PI*55*mod(t,0.5))*exp(-14*mod(t,0.5))"
+             "+0.06*sin(2*PI*130.8*t)")
+    for ad, sure in (("muzik", 2.4), ("muzik_kisa", 1.6)):
+        run("-f", "lavfi", "-i", f"aevalsrc='{ifade}':d={sure}", "-af",
+            f"lowpass=f=2200,highpass=f=120,afade=t=in:d=0.08,afade=t=out:st={sure - 0.25}:d=0.25,volume=0.9",
+            "-ar", "44100", "-ac", "2", str(d / f"{ad}.wav"))
 
 
 def mp4(seq, olaylar, cikti):
