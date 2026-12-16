@@ -52,7 +52,8 @@
     "kartlar": "034,017,076,132",
     "zaman": "2026-12-16T19:00+03:00",
     "aciklama": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀\n\nHepsini ezbere biliyorsun ama hangi yıl çıktıklarını? Reynmen'den KÖFN'e 4 şarkı, 4 yıl. Kaçını bildin? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#reynmen #kalben #köfn #model #şarkıtahmin #müziktesti #çalbakalım",
-    "durum": "bekliyor"
+    "durum": "hata",
+    "hata": "Video yükleme HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "ad": "kapisma_2020_1",
