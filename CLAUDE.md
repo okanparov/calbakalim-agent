@@ -27,7 +27,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   başlangıç kartı + 2 Ritim Jetonu, kart çek → QR uygulamadan → 5 sn sayım, telefon ters → 30 sn → kart QR yüzü üstte tünele →
   çevir + Cevabı Gör → doğruysa kalır, yanlışsa kutuya döner. Bayraklar: x yanlış, t Tam İsabet (+1 jeton), g Geri Sar, i İpucu,
   cJ=Y1/Y2 Çal Bakalım!. `--mod nasil` (ilk turda adım adım anlatım) / `--mod jeton` (jeton anlatımı, sonda özet; örn. jeton01:
-  `--baslangic 069,207,258,045 --turlar "0:097:g;1:254:i;2:238:c3=2008/2003"`). ~46 sn. masa01 + jeton01 taslak, onay bekliyor.
+  `--baslangic 069,207,258,045 --turlar "0:097:g;1:254:i;2:238:c3=2008/2003"`). ~46 sn. masa01 (18 Ara) + jeton01 (20 Ara) onaylandı (17 Ara): YouTube 19:00 TR kullanıcı, Instagram otomatik sırada.
   Oyun anlatan her metinde kuralları `brand/KURALLAR.md`'den al (kendi kural uydurma).
   Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
   Sezon 2 (Türkçe Rock) da kullanılabilir (`"sezon": 2`). Kart ön yüzleri iki sezonda aynı (kart N'nin yılı iki sezonda da aynı),

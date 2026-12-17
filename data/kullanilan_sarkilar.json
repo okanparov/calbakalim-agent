@@ -1,442 +1,562 @@
 [
- {
-  "anahtar": "S1-299",
-  "sanatci": "Tarkan",
-  "sarki": "Kuzu Kuzu",
-  "yil": 2001,
-  "video": "video01",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-002",
-  "sanatci": "Barış Manço",
-  "sarki": "Gülpembe",
-  "yil": 1981,
-  "video": "video01",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-073",
-  "sanatci": "Sezen Aksu",
-  "sarki": "Gülümse",
-  "yil": 1991,
-  "video": "video01",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-227",
-  "sanatci": "Mustafa Sandal",
-  "sarki": "Araba",
-  "yil": 1996,
-  "video": "video01",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-033",
-  "sanatci": "Sertab Erener",
-  "sarki": "Everyway That I Can",
-  "yil": 2003,
-  "video": "video02",
-  "hafta": "2026-W50"
- },
- {
-  "anahtar": "S1-089",
-  "sanatci": "Tarkan",
-  "sarki": "Hepsi Senin mi?",
-  "yil": 1994,
-  "video": "video02",
-  "hafta": "2026-W50"
- },
- {
-  "anahtar": "S1-127",
-  "sanatci": "MFÖ",
-  "sarki": "Ele Güne Karşı Yapayalnız",
-  "yil": 1984,
-  "video": "video02",
-  "hafta": "2026-W50"
- },
- {
-  "anahtar": "S1-149",
-  "sanatci": "Ajda Pekkan",
-  "sarki": "Bambaşka Biri",
-  "yil": 1979,
-  "video": "video02",
-  "hafta": "2026-W50"
- },
- {
-  "anahtar": "S1-029",
-  "sanatci": "Sıla",
-  "sarki": "Yan Benimle",
-  "yil": 2016,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-048",
-  "sanatci": "Tarkan",
-  "sarki": "Yolla",
-  "yil": 2017,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-054",
-  "sanatci": "Gülşen",
-  "sarki": "Yatcaz Kalkcaz Oradayım",
-  "yil": 2013,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-138",
-  "sanatci": "Murat Boz",
-  "sarki": "Janti",
-  "yil": 2016,
-  "video": "video07",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-015",
-  "sanatci": "Ezhel",
-  "sarki": "Geceler",
-  "yil": 2017,
-  "video": "video03",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-036",
-  "sanatci": "BLOK3",
-  "sarki": "Git",
-  "yil": 2025,
-  "video": "video03",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-140",
-  "sanatci": "UZI",
-  "sarki": "Caney",
-  "yil": 2023,
-  "video": "video03",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-210",
-  "sanatci": "manifest",
-  "sarki": "Snap",
-  "yil": 2025,
-  "video": "video03",
-  "hafta": "2026-W51"
- },
- {
-  "anahtar": "S1-017",
-  "sanatci": "Model",
-  "sarki": "Pembe Mezarlık",
-  "yil": 2011,
-  "video": "video04",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-034",
-  "sanatci": "Reynmen",
-  "sarki": "Ela",
-  "yil": 2019,
-  "video": "video04",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-076",
-  "sanatci": "Kalben",
-  "sarki": "Sadece",
-  "yil": 2016,
-  "video": "video04",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-132",
-  "sanatci": "KÖFN",
-  "sarki": "Bi' Tek Ben Anlarım",
-  "yil": 2022,
-  "video": "video04",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-133",
-  "sanatci": "Yonca Evcimik",
-  "sarki": "Abone",
-  "yil": 1991,
-  "video": "video05",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-206",
-  "sanatci": "Barış Manço",
-  "sarki": "Ahmet Bey'in Ceketi",
-  "yil": 1983,
-  "video": "video05",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-280",
-  "sanatci": "MFÖ",
-  "sarki": "Ali Desidero",
-  "yil": 1990,
-  "video": "video05",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-282",
-  "sanatci": "Mirkelam",
-  "sarki": "Her Gece",
-  "yil": 1995,
-  "video": "video05",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-058",
-  "sanatci": "Murat Boz",
-  "sarki": "Maximum",
-  "yil": 2007,
-  "video": "video06",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-145",
-  "sanatci": "Gülben Ergen",
-  "sarki": "Uçacaksın",
-  "yil": 2004,
-  "video": "video06",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-194",
-  "sanatci": "Hadise",
-  "sarki": "Düm Tek Tek",
-  "yil": 2009,
-  "video": "video06",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-240",
-  "sanatci": "Nil Karaibrahimgil",
-  "sarki": "Bu mudur?",
-  "yil": 2006,
-  "video": "video06",
-  "hafta": "2026-W51-ek"
- },
- {
-  "anahtar": "S1-162",
-  "sanatci": "manifest",
-  "sarki": "Toz Pembe",
-  "yil": 2026,
-  "video": "yil2026_01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-193",
-  "sanatci": "BLOK3 & Ati242",
-  "sarki": "Keşke",
-  "yil": 2025,
-  "video": "yil2026_01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-247",
-  "sanatci": "Motive",
-  "sarki": "YIN YANG",
-  "yil": 2026,
-  "video": "yil2026_01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-234",
-  "sanatci": "Semicenk",
-  "sarki": "Sen Kaldın",
-  "yil": 2024,
-  "video": "yil2026_01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-066",
-  "sanatci": "manifest & Ajda Pekkan",
-  "sarki": "Hileli",
-  "yil": 2026,
-  "video": "yil2026_01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-074",
-  "sanatci": "Yıldız Tilbe",
-  "sarki": "Aşk Yok Olmaktır",
-  "yil": 1996,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-103",
-  "sanatci": "Bendeniz",
-  "sarki": "Günahlar",
-  "yil": 1998,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-124",
-  "sanatci": "Ahmet Kaya",
-  "sarki": "Kum Gibi",
-  "yil": 1994,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-018",
-  "sanatci": "Yalın",
-  "sarki": "Zalim",
-  "yil": 2004,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-003",
-  "sanatci": "Duman",
-  "sarki": "Her Şeyi Yak",
-  "yil": 2002,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-091",
-  "sanatci": "Emre Aydın",
-  "sarki": "Afili Yalnızlık",
-  "yil": 2006,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-023",
-  "sanatci": "Sena Şener",
-  "sarki": "Sevmemeliyiz",
-  "yil": 2017,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-129",
-  "sanatci": "Emir Can İğrek",
-  "sarki": "Nalan",
-  "yil": 2019,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-044",
-  "sanatci": "Adamlar",
-  "sarki": "Koca Yaşlı Şişko Dünya",
-  "yil": 2014,
-  "video": "tunel01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S2-149",
-  "sanatci": "Barış Manço",
-  "sarki": "Yeni Bir Gün",
-  "yil": 1979,
-  "video": "video08",
-  "hafta": "2026-W53-yilbasi"
- },
- {
-  "anahtar": "S2-299",
-  "sanatci": "Şebnem Ferah",
-  "sarki": "Sil Baştan",
-  "yil": 2001,
-  "video": "video08",
-  "hafta": "2026-W53-yilbasi"
- },
- {
-  "anahtar": "S2-274",
-  "sanatci": "Teoman",
-  "sarki": "Gecenin Sonuna Yolculuk",
-  "yil": 2021,
-  "video": "video08",
-  "hafta": "2026-W53-yilbasi"
- },
- {
-  "anahtar": "S2-251",
-  "sanatci": "Barış Manço & Kurtalan Ekspres",
-  "sarki": "2023",
-  "yil": 1975,
-  "video": "video08",
-  "hafta": "2026-W53-yilbasi"
- },
- {
-  "anahtar": "S1-118",
-  "sanatci": "Rafet El Roman",
-  "sarki": "Affetmem",
-  "yil": 1997,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S2-025",
-  "sanatci": "Haluk Levent",
-  "sarki": "Vefasız",
-  "yil": 1997,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-261",
-  "sanatci": "Gülşen",
-  "sarki": "Be Adam",
-  "yil": 1996,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S2-079",
-  "sanatci": "Duman",
-  "sarki": "Seni Kendime Sakladım",
-  "yil": 2005,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-021",
-  "sanatci": "Mustafa Sandal",
-  "sarki": "İsyankar",
-  "yil": 2004,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S2-100",
-  "sanatci": "mor ve ötesi",
-  "sarki": "Uyan",
-  "yil": 2004,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-039",
-  "sanatci": "Güneş & UZI",
-  "sarki": "Dua",
-  "yil": 2020,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S1-279",
-  "sanatci": "Ezhel",
-  "sarki": "Felaket",
-  "yil": 2019,
-  "video": "degil01",
-  "hafta": "2026-W52"
- },
- {
-  "anahtar": "S2-136",
-  "sanatci": "Can Bonomo",
-  "sarki": "Yine Karşılaşırsak",
-  "yil": 2020,
-  "video": "degil01",
-  "hafta": "2026-W52"
- }
+  {
+    "anahtar": "S1-299",
+    "sanatci": "Tarkan",
+    "sarki": "Kuzu Kuzu",
+    "yil": 2001,
+    "video": "video01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-002",
+    "sanatci": "Barış Manço",
+    "sarki": "Gülpembe",
+    "yil": 1981,
+    "video": "video01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-073",
+    "sanatci": "Sezen Aksu",
+    "sarki": "Gülümse",
+    "yil": 1991,
+    "video": "video01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-227",
+    "sanatci": "Mustafa Sandal",
+    "sarki": "Araba",
+    "yil": 1996,
+    "video": "video01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-033",
+    "sanatci": "Sertab Erener",
+    "sarki": "Everyway That I Can",
+    "yil": 2003,
+    "video": "video02",
+    "hafta": "2026-W50"
+  },
+  {
+    "anahtar": "S1-089",
+    "sanatci": "Tarkan",
+    "sarki": "Hepsi Senin mi?",
+    "yil": 1994,
+    "video": "video02",
+    "hafta": "2026-W50"
+  },
+  {
+    "anahtar": "S1-127",
+    "sanatci": "MFÖ",
+    "sarki": "Ele Güne Karşı Yapayalnız",
+    "yil": 1984,
+    "video": "video02",
+    "hafta": "2026-W50"
+  },
+  {
+    "anahtar": "S1-149",
+    "sanatci": "Ajda Pekkan",
+    "sarki": "Bambaşka Biri",
+    "yil": 1979,
+    "video": "video02",
+    "hafta": "2026-W50"
+  },
+  {
+    "anahtar": "S1-029",
+    "sanatci": "Sıla",
+    "sarki": "Yan Benimle",
+    "yil": 2016,
+    "video": "video07",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-048",
+    "sanatci": "Tarkan",
+    "sarki": "Yolla",
+    "yil": 2017,
+    "video": "video07",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-054",
+    "sanatci": "Gülşen",
+    "sarki": "Yatcaz Kalkcaz Oradayım",
+    "yil": 2013,
+    "video": "video07",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-138",
+    "sanatci": "Murat Boz",
+    "sarki": "Janti",
+    "yil": 2016,
+    "video": "video07",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-015",
+    "sanatci": "Ezhel",
+    "sarki": "Geceler",
+    "yil": 2017,
+    "video": "video03",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-036",
+    "sanatci": "BLOK3",
+    "sarki": "Git",
+    "yil": 2025,
+    "video": "video03",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-140",
+    "sanatci": "UZI",
+    "sarki": "Caney",
+    "yil": 2023,
+    "video": "video03",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-210",
+    "sanatci": "manifest",
+    "sarki": "Snap",
+    "yil": 2025,
+    "video": "video03",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-017",
+    "sanatci": "Model",
+    "sarki": "Pembe Mezarlık",
+    "yil": 2011,
+    "video": "video04",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-034",
+    "sanatci": "Reynmen",
+    "sarki": "Ela",
+    "yil": 2019,
+    "video": "video04",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-076",
+    "sanatci": "Kalben",
+    "sarki": "Sadece",
+    "yil": 2016,
+    "video": "video04",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-132",
+    "sanatci": "KÖFN",
+    "sarki": "Bi' Tek Ben Anlarım",
+    "yil": 2022,
+    "video": "video04",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-133",
+    "sanatci": "Yonca Evcimik",
+    "sarki": "Abone",
+    "yil": 1991,
+    "video": "video05",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-206",
+    "sanatci": "Barış Manço",
+    "sarki": "Ahmet Bey'in Ceketi",
+    "yil": 1983,
+    "video": "video05",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-280",
+    "sanatci": "MFÖ",
+    "sarki": "Ali Desidero",
+    "yil": 1990,
+    "video": "video05",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-282",
+    "sanatci": "Mirkelam",
+    "sarki": "Her Gece",
+    "yil": 1995,
+    "video": "video05",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-058",
+    "sanatci": "Murat Boz",
+    "sarki": "Maximum",
+    "yil": 2007,
+    "video": "video06",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-145",
+    "sanatci": "Gülben Ergen",
+    "sarki": "Uçacaksın",
+    "yil": 2004,
+    "video": "video06",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-194",
+    "sanatci": "Hadise",
+    "sarki": "Düm Tek Tek",
+    "yil": 2009,
+    "video": "video06",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-240",
+    "sanatci": "Nil Karaibrahimgil",
+    "sarki": "Bu mudur?",
+    "yil": 2006,
+    "video": "video06",
+    "hafta": "2026-W51-ek"
+  },
+  {
+    "anahtar": "S1-162",
+    "sanatci": "manifest",
+    "sarki": "Toz Pembe",
+    "yil": 2026,
+    "video": "yil2026_01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-193",
+    "sanatci": "BLOK3 & Ati242",
+    "sarki": "Keşke",
+    "yil": 2025,
+    "video": "yil2026_01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-247",
+    "sanatci": "Motive",
+    "sarki": "YIN YANG",
+    "yil": 2026,
+    "video": "yil2026_01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-234",
+    "sanatci": "Semicenk",
+    "sarki": "Sen Kaldın",
+    "yil": 2024,
+    "video": "yil2026_01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-066",
+    "sanatci": "manifest & Ajda Pekkan",
+    "sarki": "Hileli",
+    "yil": 2026,
+    "video": "yil2026_01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-074",
+    "sanatci": "Yıldız Tilbe",
+    "sarki": "Aşk Yok Olmaktır",
+    "yil": 1996,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-103",
+    "sanatci": "Bendeniz",
+    "sarki": "Günahlar",
+    "yil": 1998,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-124",
+    "sanatci": "Ahmet Kaya",
+    "sarki": "Kum Gibi",
+    "yil": 1994,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-018",
+    "sanatci": "Yalın",
+    "sarki": "Zalim",
+    "yil": 2004,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-003",
+    "sanatci": "Duman",
+    "sarki": "Her Şeyi Yak",
+    "yil": 2002,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-091",
+    "sanatci": "Emre Aydın",
+    "sarki": "Afili Yalnızlık",
+    "yil": 2006,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-023",
+    "sanatci": "Sena Şener",
+    "sarki": "Sevmemeliyiz",
+    "yil": 2017,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-129",
+    "sanatci": "Emir Can İğrek",
+    "sarki": "Nalan",
+    "yil": 2019,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-044",
+    "sanatci": "Adamlar",
+    "sarki": "Koca Yaşlı Şişko Dünya",
+    "yil": 2014,
+    "video": "tunel01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S2-149",
+    "sanatci": "Barış Manço",
+    "sarki": "Yeni Bir Gün",
+    "yil": 1979,
+    "video": "video08",
+    "hafta": "2026-W53-yilbasi"
+  },
+  {
+    "anahtar": "S2-299",
+    "sanatci": "Şebnem Ferah",
+    "sarki": "Sil Baştan",
+    "yil": 2001,
+    "video": "video08",
+    "hafta": "2026-W53-yilbasi"
+  },
+  {
+    "anahtar": "S2-274",
+    "sanatci": "Teoman",
+    "sarki": "Gecenin Sonuna Yolculuk",
+    "yil": 2021,
+    "video": "video08",
+    "hafta": "2026-W53-yilbasi"
+  },
+  {
+    "anahtar": "S2-251",
+    "sanatci": "Barış Manço & Kurtalan Ekspres",
+    "sarki": "2023",
+    "yil": 1975,
+    "video": "video08",
+    "hafta": "2026-W53-yilbasi"
+  },
+  {
+    "anahtar": "S1-118",
+    "sanatci": "Rafet El Roman",
+    "sarki": "Affetmem",
+    "yil": 1997,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S2-025",
+    "sanatci": "Haluk Levent",
+    "sarki": "Vefasız",
+    "yil": 1997,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-261",
+    "sanatci": "Gülşen",
+    "sarki": "Be Adam",
+    "yil": 1996,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S2-079",
+    "sanatci": "Duman",
+    "sarki": "Seni Kendime Sakladım",
+    "yil": 2005,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-021",
+    "sanatci": "Mustafa Sandal",
+    "sarki": "İsyankar",
+    "yil": 2004,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S2-100",
+    "sanatci": "mor ve ötesi",
+    "sarki": "Uyan",
+    "yil": 2004,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-039",
+    "sanatci": "Güneş & UZI",
+    "sarki": "Dua",
+    "yil": 2020,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-279",
+    "sanatci": "Ezhel",
+    "sarki": "Felaket",
+    "yil": 2019,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S2-136",
+    "sanatci": "Can Bonomo",
+    "sarki": "Yine Karşılaşırsak",
+    "yil": 2020,
+    "video": "degil01",
+    "hafta": "2026-W52"
+  },
+  {
+    "anahtar": "S1-078",
+    "sanatci": "Mustafa Ceceli",
+    "sarki": "Es",
+    "yil": 2012,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-053",
+    "sanatci": "Duman",
+    "sarki": "Köprüaltı",
+    "yil": 1999,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-250",
+    "sanatci": "Serdar Ortaç",
+    "sarki": "Karabiberim",
+    "yil": 1994,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-106",
+    "sanatci": "Edis",
+    "sarki": "Çok Çok",
+    "yil": 2017,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-179",
+    "sanatci": "Oğuzhan Koç",
+    "sarki": "Küsme Aşka",
+    "yil": 2017,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-151",
+    "sanatci": "Mazhar Alanson",
+    "sarki": "Ah Bu Ben",
+    "yil": 2002,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-285",
+    "sanatci": "Zerrin Özer",
+    "sarki": "Basit Numaralar",
+    "yil": 2023,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-135",
+    "sanatci": "Şanışer",
+    "sarki": "Susamam",
+    "yil": 2019,
+    "video": "masa01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-069",
+    "sanatci": "Erol Evgin",
+    "sarki": "İşte Öyle Bir Şey",
+    "yil": 1977,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-207",
+    "sanatci": "Kenan Doğulu",
+    "sarki": "Yaparım Bilirsin",
+    "yil": 1993,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-258",
+    "sanatci": "Nil Karaibrahimgil",
+    "sarki": "Peri",
+    "yil": 2006,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-045",
+    "sanatci": "Gripin",
+    "sarki": "Durma Yağmur Durma",
+    "yil": 2010,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-097",
+    "sanatci": "Erkin Koray",
+    "sarki": "Öyle Bir Geçer Zaman Ki",
+    "yil": 1982,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-254",
+    "sanatci": "Sertab Erener",
+    "sarki": "Zor Kadın",
+    "yil": 1999,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  },
+  {
+    "anahtar": "S1-238",
+    "sanatci": "Hande Yener",
+    "sarki": "Acele Etme",
+    "yil": 2004,
+    "video": "jeton01",
+    "hafta": "2026-W51"
+  }
 ]

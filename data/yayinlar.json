@@ -401,5 +401,50 @@
       "instagram": "bilinmiyor"
     },
     "not": "Kapışma arası bulmaca (W51-ek), yeni düzen."
+  },
+  {
+    "video": "masa01",
+    "youtube_id": null,
+    "yayin": "2026-12-18T19:00+03:00",
+    "baslik": "4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı",
+    "format": "masa (nasıl oynanır)",
+    "sarkilar": [
+      "S1-078",
+      "S1-053",
+      "S1-250",
+      "S1-106",
+      "S1-179",
+      "S1-151",
+      "S1-285",
+      "S1-135"
+    ],
+    "platformlar": {
+      "youtube": "kullanıcı yükleyecek (Studio'da planla)",
+      "instagram": "otomatik sırada (18 Aralık 19:00 TR)",
+      "tiktok": "kullanıcıya bağlı"
+    },
+    "not": "Masa formatı, kurallara göre (brand/KURALLAR.md). Telifsiz efekt sesi; şarkı kaydı yok."
+  },
+  {
+    "video": "jeton01",
+    "youtube_id": null,
+    "yayin": "2026-12-20T19:00+03:00",
+    "baslik": "Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?",
+    "format": "masa (jetonlar)",
+    "sarkilar": [
+      "S1-069",
+      "S1-207",
+      "S1-258",
+      "S1-045",
+      "S1-097",
+      "S1-254",
+      "S1-238"
+    ],
+    "platformlar": {
+      "youtube": "kullanıcı yükleyecek (Studio'da planla)",
+      "instagram": "otomatik sırada (20 Aralık 19:00 TR)",
+      "tiktok": "kullanıcıya bağlı"
+    },
+    "not": "Masa formatı, kurallara göre (brand/KURALLAR.md). Telifsiz efekt sesi; şarkı kaydı yok."
   }
 ]

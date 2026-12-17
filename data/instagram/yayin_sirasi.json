@@ -24,16 +24,6 @@
     "yayin": "2026-12-15T10:19:13+0000"
   },
   {
-    "ad": "video03",
-    "tur": "bulmaca",
-    "sezon": 1,
-    "kartlar": "210,140,036,015",
-    "zaman": "2026-12-17T07:00+03:00",
-    "aciklama": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥\n\nHer gün dinliyorsun ama yılını biliyor musun? manifest'ten Ezhel'e 4 şarkı, 4 yıl. Kaçını bildin? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#manifest #ezhel #uzi #blok3 #türkçerap #şarkıtahmin #müziktesti #çalbakalım",
-    "durum": "bekliyor",
-    "ilk_hata": "Video yükleme HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  },
-  {
     "ad": "kapisma_80_1",
     "tur": "kapisma",
     "sezon": 1,
@@ -54,6 +44,16 @@
     "aciklama": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀\n\nHepsini ezbere biliyorsun ama hangi yıl çıktıklarını? Reynmen'den KÖFN'e 4 şarkı, 4 yıl. Kaçını bildin? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#reynmen #kalben #köfn #model #şarkıtahmin #müziktesti #çalbakalım",
     "durum": "hata",
     "hata": "Video yükleme HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+    "ad": "video03",
+    "tur": "bulmaca",
+    "sezon": 1,
+    "kartlar": "210,140,036,015",
+    "zaman": "2026-12-17T07:00+03:00",
+    "aciklama": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥\n\nHer gün dinliyorsun ama yılını biliyor musun? manifest'ten Ezhel'e 4 şarkı, 4 yıl. Kaçını bildin? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#manifest #ezhel #uzi #blok3 #türkçerap #şarkıtahmin #müziktesti #çalbakalım",
+    "durum": "bekliyor",
+    "ilk_hata": "Video yükleme HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "ad": "kapisma_2020_1",
@@ -83,6 +83,15 @@
     "durum": "bekliyor"
   },
   {
+    "ad": "masa01",
+    "tur": "masa",
+    "sezon": 1,
+    "zaman": "2026-12-18T19:00+03:00",
+    "aciklama": "Çal Bakalım nasıl oynanır? 4 kişi, 1 masa 🎶\n\nKartı çek, QR'ı okut, telefonu ters çevir, şarkı çalarken kartı zaman tünelinde doğru yere koy. Zerrin Özer'in şarkısında herkes yanıldı… Sen olsan nereye koyardın? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#nasıloynanır #kutuoyunu #müzikoyunu #oyungecesi #şarkıtahmin #çalbakalım",
+    "durum": "bekliyor",
+    "not": "hazır MP4: data/instagram/videolar (tools/shorts_masa.py)"
+  },
+  {
     "ad": "kapisma_2000_1",
     "tur": "kapisma",
     "sezon": 1,
@@ -108,6 +117,15 @@
     "zaman": "2026-12-20T13:00+03:00",
     "aciklama": "Kayahan mı, Levent Yüksel mi? 💔 90'ların aşk şarkıları, ama hangisi hangi yıl?\n\nKaç tur bildin? Puanını yorumlara yaz 👇\n\n🎶 Çal Bakalım: Türkçe şarkılarla müzik kart oyunu, çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye %50 indirim 👉 link profilde\n\n#kayahan #leventyüksel #90lar #nostalji #şarkıtahmin #çalbakalım",
     "durum": "bekliyor"
+  },
+  {
+    "ad": "jeton01",
+    "tur": "masa",
+    "sezon": 1,
+    "zaman": "2026-12-20T19:00+03:00",
+    "aciklama": "Geri Sar, İpucu ve… ÇAL BAKALIM! 😤 Ritim jetonları ne işe yarar?\n\nArkadaşın yanlış yıl söylerse kartını kapabilirsin. Sen hangi jetonu kullanırdın? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#kutuoyunu #partioyunu #oyungecesi #müzikoyunu #şarkıtahmin #çalbakalım",
+    "durum": "bekliyor",
+    "not": "hazır MP4: data/instagram/videolar (tools/shorts_masa.py)"
   },
   {
     "ad": "kapisma_2010_2",
