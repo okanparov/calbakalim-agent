@@ -36,5 +36,25 @@
   },
   "not": "Tanıtım devam ediyor; bitince kullanıcı sonuçları paylaşacak (izlenme, Türkiye oranı, ort. izlenme süresi, takipçi, profil ziyareti). 12 Aralık 18:27: izleyicilerin %73,5'i Güney Afrika'dan — hedef kitle muhtemelen 'otomatik' kaldı, Türkiye seçilmemiş olabilir. 12 Aralık 18:57: kullanıcı tanıtımı sonlandırdı.",
   "durum": "durduruldu"
+ },
+ {
+  "platform": "youtube",
+  "video": "video05 – Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı?",
+  "youtube_id": "SldhBRN_na4",
+  "url": "https://youtube.com/shorts/SldhBRN_na4",
+  "tarih": "2026-12-17",
+  "bitis": "2026-12-22",
+  "butce_tl": 500,
+  "hedef_ulke": null,
+  "hedef": null,
+  "baslangic": {
+   "tarih": "2026-12-17 ~20:00 TR",
+   "video_izlenme": 0,
+   "kanal_abone": 16,
+   "kanal_toplam_izlenme": 4439
+  },
+  "sonuc": {},
+  "durum": "aktif",
+  "not": "Kullanıcı 17 Ara akşamı YouTube 'Tanıt' ile başlattı, 500 TL, ~22 Ara'ya kadar (bitiş tarihi kullanıcının tahmini). Hedef ülke/kitle ve hedef (görüntüleme/abone) belirtilmedi → kullanıcıya sor. Günlük özette video izlenmesi, aktif izlenme oranı, ülke dağılımı (Türkiye oranı), abone artışı izlensin; bitince TL/1000 izlenme ve TL/abone hesapla, Instagram'la karşılaştır."
  }
 ]
