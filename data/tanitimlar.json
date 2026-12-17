@@ -65,7 +65,7 @@
   "tarih": "2026-12-18",
   "bitis": "2026-12-22",
   "butce_tl": 500,
-  "hedef_ulke": null,
+  "hedef_ulke": "Türkiye",
   "hedef": null,
   "baslangic": {
    "kaynak": "17 Ara raporu (28 gün, organik)",
@@ -78,6 +78,7 @@
   },
   "sonuc": {},
   "durum": "aktif (18 Ara kuruldu, onay bekleniyor olabilir)",
-  "not": "video05 yerine seçildi: organik en iyi bulmacalardan (1.037 izlenme, %51). Hedef ülke/hedef türü kullanıcıya sorulacak. Organik taban 1.037: artışın bu üstü tanıtım sayılır."
+  "not": "video05 yerine seçildi: organik en iyi bulmacalardan (1.037 izlenme, %51). Hedefleme (kullanıcı, 18 Ara): ülke Türkiye, dil Türkçe. Hedef türü (görüntüleme/abone) belirtilmedi. Organik taban 1.037: artışın bu üstü tanıtım sayılır.",
+  "hedef_dil": "Türkçe"
  }
 ]
