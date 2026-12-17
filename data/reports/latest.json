@@ -1,36 +1,25 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "period": [
-    "2026-11-18",
-    "2026-12-15"
+    "2026-11-19",
+    "2026-12-16"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 16,
-    "total_views": 3976,
-    "videos": 6
+    "total_views": 4429,
+    "videos": 7
   },
   "summary": {
-    "views": 2231,
-    "watch_minutes": 283,
+    "views": 3590,
+    "watch_minutes": 515,
     "subs_net": 16,
-    "likes": 19,
-    "comments": 11,
+    "likes": 25,
+    "comments": 14,
     "shares": 0
   },
   "daily": [
-    {
-      "day": "2026-11-18",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-19",
       "views": 0,
@@ -286,9 +275,9 @@
     },
     {
       "day": "2026-12-12",
-      "views": 543,
-      "estimatedMinutesWatched": 60,
-      "averageViewDuration": 19,
+      "views": 531,
+      "estimatedMinutesWatched": 57,
+      "averageViewDuration": 18,
       "subscribersGained": 14,
       "subscribersLost": 0,
       "likes": 8,
@@ -305,6 +294,17 @@
       "likes": 5,
       "comments": 2,
       "shares": 0
+    },
+    {
+      "day": "2026-12-14",
+      "views": 1371,
+      "estimatedMinutesWatched": 235,
+      "averageViewDuration": 18,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 6,
+      "comments": 3,
+      "shares": 0
     }
   ],
   "top_videos": [
@@ -312,7 +312,7 @@
       "video": "JB_9Xn1pnj8",
       "views": 1234,
       "estimatedMinutesWatched": 173,
-      "averageViewPercentage": 51.300000000000004,
+      "averageViewPercentage": 51.18000000000001,
       "likes": 10,
       "comments": 7,
       "subscribersGained": 0,
@@ -322,10 +322,10 @@
     },
     {
       "video": "r5VN-ISzaD4",
-      "views": 922,
-      "estimatedMinutesWatched": 101,
-      "averageViewPercentage": 48.9,
-      "likes": 8,
+      "views": 1128,
+      "estimatedMinutesWatched": 136,
+      "averageViewPercentage": 49.57,
+      "likes": 10,
       "comments": 2,
       "subscribersGained": 2,
       "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
@@ -333,42 +333,66 @@
       "duration": "PT38S"
     },
     {
+      "video": "SaXKgfKMfhs",
+      "views": 1037,
+      "estimatedMinutesWatched": 188,
+      "averageViewPercentage": 51.13999999999999,
+      "likes": 2,
+      "comments": 2,
+      "subscribersGained": 0,
+      "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
+      "published": "2026-12-14",
+      "duration": "PT36S"
+    },
+    {
       "video": "PAgEFfCpix8",
-      "views": 75,
-      "estimatedMinutesWatched": 10,
-      "averageViewPercentage": 68.94,
-      "likes": 1,
+      "views": 146,
+      "estimatedMinutesWatched": 17,
+      "averageViewPercentage": 57.64,
+      "likes": 3,
       "comments": 2,
       "subscribersGained": 0,
       "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
       "published": "2026-12-13",
       "duration": "PT38S"
+    },
+    {
+      "video": "p5mpTW_sPyQ",
+      "views": 45,
+      "estimatedMinutesWatched": 1,
+      "averageViewPercentage": 37.5,
+      "likes": 0,
+      "comments": 1,
+      "subscribersGained": 0,
+      "title": "BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım",
+      "published": "2026-12-14",
+      "duration": "PT29S"
     }
   ],
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 2037,
-      "estimatedMinutesWatched": 258
+      "views": 3355,
+      "estimatedMinutesWatched": 487
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 129,
-      "estimatedMinutesWatched": 9
+      "views": 178,
+      "estimatedMinutesWatched": 14
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 41,
+      "views": 42,
       "estimatedMinutesWatched": 12
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 10,
+      "views": 12,
       "estimatedMinutesWatched": 1
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 2,
+      "views": 3,
       "estimatedMinutesWatched": 1
     },
     {
@@ -380,7 +404,7 @@
   "search_terms": [
     {
       "insightTrafficSourceDetail": "şarkılar",
-      "views": 14
+      "views": 15
     },
     {
       "insightTrafficSourceDetail": "sarkilar",
@@ -391,11 +415,23 @@
       "views": 7
     },
     {
+      "insightTrafficSourceDetail": "havalı şarkılar",
+      "views": 4
+    },
+    {
+      "insightTrafficSourceDetail": "altı üstü istanbul",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "güzel şarkılar",
+      "views": 3
+    },
+    {
       "insightTrafficSourceDetail": "hareketli şarkılar",
       "views": 3
     },
     {
-      "insightTrafficSourceDetail": "havalı şarkılar",
+      "insightTrafficSourceDetail": "şarkı tahmin etmece",
       "views": 3
     },
     {
@@ -404,6 +440,10 @@
     },
     {
       "insightTrafficSourceDetail": "crush illüzyon",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "eski sarkilar",
       "views": 2
     },
     {
@@ -419,11 +459,27 @@
       "views": 2
     },
     {
+      "insightTrafficSourceDetail": "mete kayagil",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "pop şarkılar",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "sarkılar",
+      "views": 2
+    },
+    {
       "insightTrafficSourceDetail": "tüfek",
       "views": 2
     },
     {
       "insightTrafficSourceDetail": "türk şarkıları",
+      "views": 2
+    },
+    {
+      "insightTrafficSourceDetail": "uzi dinliyor",
       "views": 2
     },
     {
@@ -435,56 +491,32 @@
       "views": 1
     },
     {
-      "insightTrafficSourceDetail": "emma",
+      "insightTrafficSourceDetail": "arkadaşaklar",
       "views": 1
     },
     {
-      "insightTrafficSourceDetail": "en ünlü şarkılar",
+      "insightTrafficSourceDetail": "blok3 yeni",
       "views": 1
     },
     {
-      "insightTrafficSourceDetail": "eski sarkilar",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "eski şarkılar",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "ferid abdullayev",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "google'ın özellikleri",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "gülməli videolar",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "güzel sözler",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "güzel şarkılar",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "karisik sarkilar",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "klasik şarkılar",
+      "insightTrafficSourceDetail": "düştüysek aşkın ertesi",
       "views": 1
     }
   ],
   "recent_uploads": [
     {
+      "video": "5Q89_43nopc",
+      "title": "Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk",
+      "published": "2026-12-16",
+      "views": 446,
+      "likes": 1,
+      "comments": 1
+    },
+    {
       "video": "wULYZl_6XjQ",
       "title": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts",
       "published": "2026-12-15",
-      "views": 316,
+      "views": 317,
       "likes": 7,
       "comments": 1
     },
@@ -508,7 +540,7 @@
       "video": "SaXKgfKMfhs",
       "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
       "published": "2026-12-14",
-      "views": 1071,
+      "views": 1074,
       "likes": 2,
       "comments": 3
     },
@@ -521,88 +553,87 @@
       "comments": 1
     },
     {
-      "video": "g1ee1C7jB8s",
-      "title": "Sezen Aksu mu, Ajda Pekkan mı? #sezenaksu #ajdapekkan #80ler #türkpop #şarkıtahmin #çalbakalım",
+      "video": "PAgEFfCpix8",
+      "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
       "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
+      "views": 178,
+      "likes": 3,
+      "comments": 3
     },
     {
-      "video": "TRfI3uzEu5o",
-      "title": "Tarkan mı, Mustafa Sandal mı? #tarkan #mustafasandal #90lar  #türkpop #şarkıtahmin #çalbakalım",
-      "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
+      "video": "r5VN-ISzaD4",
+      "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
+      "published": "2026-12-12",
+      "views": 1129,
+      "likes": 11,
+      "comments": 3
     },
     {
-      "video": "iO2D4Xh2xtU",
-      "title": "Sıla mı, Gülşen mi? #sıla #gülşen #2010lar #türkpop #şarkıtahmin #çalbakalım",
-      "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video": "xkfOtibfjOM",
-      "title": "Hande Yener mi, Serdar Ortaç mı? #handeyener #serdarortaç #2000ler #türkpop #şarkıtahmin #çalbakalım",
-      "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video": "bqe3gv8IOoM",
-      "title": "Kayahan mı, Levent Yüksel mi? #kayahan #leventyüksel #90lar  #nostalji #şarkıtahmin #çalbakalım",
-      "published": "2026-12-13",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
+      "video": "JB_9Xn1pnj8",
+      "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
+      "published": "2026-12-11",
+      "views": 1235,
+      "likes": 10,
+      "comments": 7
     }
   ],
   "countries": [
     {
       "country": "TR",
-      "views": 1716,
-      "estimatedMinutesWatched": 215
+      "views": 2799,
+      "estimatedMinutesWatched": 406
     },
     {
       "country": "AZ",
-      "views": 361,
-      "estimatedMinutesWatched": 44
+      "views": 483,
+      "estimatedMinutesWatched": 70
+    },
+    {
+      "country": "UZ",
+      "views": 0,
+      "estimatedMinutesWatched": 0
     }
   ],
   "demographics": [
     {
       "ageGroup": "age13-17",
       "gender": "female",
-      "viewerPercentage": 28
+      "viewerPercentage": 24.6
     },
     {
       "ageGroup": "age13-17",
       "gender": "male",
-      "viewerPercentage": 19.1
+      "viewerPercentage": 20
     },
     {
       "ageGroup": "age25-34",
       "gender": "female",
-      "viewerPercentage": 14.1
+      "viewerPercentage": 13
     },
     {
       "ageGroup": "age25-34",
       "gender": "male",
-      "viewerPercentage": 14.4
+      "viewerPercentage": 13.8
     },
     {
       "ageGroup": "age35-44",
       "gender": "female",
-      "viewerPercentage": 12.1
+      "viewerPercentage": 12.3
     },
     {
       "ageGroup": "age35-44",
       "gender": "male",
-      "viewerPercentage": 12.2
+      "viewerPercentage": 12.8
+    },
+    {
+      "ageGroup": "age45-54",
+      "gender": "female",
+      "viewerPercentage": 1.6
+    },
+    {
+      "ageGroup": "age45-54",
+      "gender": "male",
+      "viewerPercentage": 1.9
     }
   ],
   "engaged_views": [
@@ -613,13 +644,23 @@
     },
     {
       "video": "r5VN-ISzaD4",
-      "views": 922,
-      "engagedViews": 270
+      "views": 1128,
+      "engagedViews": 362
+    },
+    {
+      "video": "SaXKgfKMfhs",
+      "views": 1037,
+      "engagedViews": 541
     },
     {
       "video": "PAgEFfCpix8",
-      "views": 75,
-      "engagedViews": 20
+      "views": 146,
+      "engagedViews": 40
+    },
+    {
+      "video": "p5mpTW_sPyQ",
+      "views": 45,
+      "engagedViews": 7
     }
   ],
   "retention": [
@@ -640,27 +681,53 @@
       "video": "r5VN-ISzaD4",
       "points": 100,
       "seconds": 38,
-      "at_1s": 1.019,
-      "at_2s": 1.0,
-      "at_05": 1.0,
-      "at_10": 0.993,
-      "at_25": 0.673,
-      "at_50": 0.431,
-      "at_75": 0.301,
-      "at_100": 0.026
+      "at_1s": 1.03,
+      "at_2s": 1.014,
+      "at_05": 1.014,
+      "at_10": 0.997,
+      "at_25": 0.713,
+      "at_50": 0.459,
+      "at_75": 0.331,
+      "at_100": 0.036
+    },
+    {
+      "video": "SaXKgfKMfhs",
+      "points": 100,
+      "seconds": 36,
+      "at_1s": 1.009,
+      "at_2s": 1.006,
+      "at_05": 0.998,
+      "at_10": 1.002,
+      "at_25": 0.762,
+      "at_50": 0.466,
+      "at_75": 0.353,
+      "at_100": 0.017
     },
     {
       "video": "PAgEFfCpix8",
       "points": 100,
       "seconds": 38,
-      "at_1s": 1.25,
-      "at_2s": 1.15,
-      "at_05": 1.15,
-      "at_10": 1.15,
-      "at_25": 0.85,
-      "at_50": 0.7,
-      "at_75": 0.55,
-      "at_100": 0.25
+      "at_1s": 1.15,
+      "at_2s": 1.1,
+      "at_05": 1.1,
+      "at_10": 1.1,
+      "at_25": 0.775,
+      "at_50": 0.55,
+      "at_75": 0.4,
+      "at_100": 0.15
+    },
+    {
+      "video": "p5mpTW_sPyQ",
+      "points": 0,
+      "seconds": 29,
+      "at_1s": null,
+      "at_2s": null,
+      "at_05": null,
+      "at_10": null,
+      "at_25": null,
+      "at_50": null,
+      "at_75": null,
+      "at_100": null
     }
   ]
 }
