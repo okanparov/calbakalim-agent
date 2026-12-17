@@ -58,9 +58,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Kullanıcı yeni bir video linki paylaştığında buraya ekle; raporlarda videoları format bazında karşılaştırmak için kullan.
 - `data/tanitimlar.json` – ücretli tanıtım denemeleri ve sonuçları (bütçe, izlenme, ülke oranı, takipçi).
   Not: TikTok organik dağıtımı kullanıcı İngiltere'den yüklediği için Avrupa ağırlıklı gidiyor (15 Ara bulmaca: Avusturya %31, Bulgaristan %16, Almanya %12, Türkiye yalnızca %12; ort. izleme 2,9 sn). Türkiye hedefli küçük tanıtım çok etkili. TikTok düşük öncelik: YouTube ve Instagram'a odaklan.
-- **Aktif tanıtım (17–22 Ara 2026):** YouTube video05 (SldhBRN_na4) 500 TL. Her günlük özette bir satırla izle (video izlenmesi, aktif izlenme %, Türkiye oranı,
-  abone değişimi; başlangıç: 0 izlenme, 16 abone). Bitince (23 Ara) `data/tanitimlar.json` > sonuc'u doldur: TL/1000 izlenme, TL/abone, ülke oranı;
-  kullanıcıdan Studio'daki tanıtım sonuç ekranını iste. Sonra bu satırı sil.
+- **Aktif tanıtım (18–22 Ara 2026):** YouTube manifest/UZI bulmacası (SaXKgfKMfhs) 500 TL (video05 tanıtımı başlamadan iptal). Her günlük özette bir satırla izle
+  (video izlenmesi, aktif izlenme %, Türkiye oranı, abone değişimi; başlangıç: video 1.037 izlenme / %51, kanal 16 abone). Bitince (23 Ara)
+  `data/tanitimlar.json` > sonuc'u doldur: TL/1000 izlenme, TL/abone, ülke oranı; kullanıcıdan Studio'daki tanıtım sonuç ekranını iste. Sonra bu satırı sil.
 - `data/promo_comments.json` – yayındaki videolara otomatik yazılan WhatsApp linkli tanıtım yorumları (promo.yml, 19:30 ve 08:00 TR).
   Sabitleme API'de yok: yeni bir kayıt eklendiyse günlük özette kullanıcıya "şu videodaki yorumu sabitle" diye hatırlat.
 - `data/olaylar.json` – verileri etkileyen dış olaylar (ör. arkadaş grubuna link paylaşımı). Rapor/plan yorumlarken bu tarihlerdeki

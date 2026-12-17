@@ -54,7 +54,30 @@
    "kanal_toplam_izlenme": 4439
   },
   "sonuc": {},
-  "durum": "aktif",
-  "not": "Kullanıcı 17 Ara akşamı YouTube 'Tanıt' ile başlattı, 500 TL, ~22 Ara'ya kadar (bitiş tarihi kullanıcının tahmini). Hedef ülke/kitle ve hedef (görüntüleme/abone) belirtilmedi → kullanıcıya sor. Günlük özette video izlenmesi, aktif izlenme oranı, ülke dağılımı (Türkiye oranı), abone artışı izlensin; bitince TL/1000 izlenme ve TL/abone hesapla, Instagram'la karşılaştır. 18 Ara: tanıtım hâlâ 'beklemede' (inceleme), harcama başlamadı. video05 organik ilk 4 saat 11 görüntüleme, kaydırma %83 → kullanıcıya videoyu değiştirme önerildi (SaXKgfKMfhs)."
+  "durum": "iptal (başlamadan)",
+  "not": "Kullanıcı 17 Ara akşamı YouTube 'Tanıt' ile başlattı, 500 TL, ~22 Ara'ya kadar (bitiş tarihi kullanıcının tahmini). Hedef ülke/kitle ve hedef (görüntüleme/abone) belirtilmedi → kullanıcıya sor. Günlük özette video izlenmesi, aktif izlenme oranı, ülke dağılımı (Türkiye oranı), abone artışı izlensin; bitince TL/1000 izlenme ve TL/abone hesapla, Instagram'la karşılaştır. 18 Ara: tanıtım hâlâ 'beklemede' (inceleme), harcama başlamadı. video05 organik ilk 4 saat 11 görüntüleme, kaydırma %83 → kullanıcıya videoyu değiştirme önerildi (SaXKgfKMfhs). 18 Ara: kullanıcı bütçeyi manifest/UZI videosuna (SaXKgfKMfhs) kaydırdı; video05 tanıtımı harcama olmadan bırakıldı."
+ },
+ {
+  "platform": "youtube",
+  "video": "video03 – manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı?",
+  "youtube_id": "SaXKgfKMfhs",
+  "url": "https://youtube.com/shorts/SaXKgfKMfhs",
+  "tarih": "2026-12-18",
+  "bitis": "2026-12-22",
+  "butce_tl": 500,
+  "hedef_ulke": null,
+  "hedef": null,
+  "baslangic": {
+   "kaynak": "17 Ara raporu (28 gün, organik)",
+   "video_izlenme": 1037,
+   "ort_izlenme_orani": 51.1,
+   "izlenme_suresi_dk": 188,
+   "abone_kazanimi": 0,
+   "kanal_abone": 16,
+   "kanal_toplam_izlenme": 4439
+  },
+  "sonuc": {},
+  "durum": "aktif (18 Ara kuruldu, onay bekleniyor olabilir)",
+  "not": "video05 yerine seçildi: organik en iyi bulmacalardan (1.037 izlenme, %51). Hedef ülke/hedef türü kullanıcıya sorulacak. Organik taban 1.037: artışın bu üstü tanıtım sayılır."
  }
 ]
