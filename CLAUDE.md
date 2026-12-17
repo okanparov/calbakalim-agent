@@ -22,10 +22,13 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   (5 şarkılık "kör sıralama" kullanıcı tarafından reddedildi: 5 şarkıyı akılda tutmak imkânsız.)
   `python3 tools/shorts_hangisi_degil.py --ad degil01 --turlar "1997:S1-118,S2-025,S1-261;..."` → "Hangisi bu yılda çıkmadı?"
   (16 Aralık, kullanıcının fikri): üstte yıl kartı, 3 şarkı, biri o yıl çıkmamış (çeldirici yakın yıldan seç), sezonlar karışık. 3 tur.
-  `python3 tools/shorts_masa.py --ad masa01 --turlar "078:179,053:151,250:285x,106:135"` → "Masa" (17 Aralık, kullanıcının fikri):
-  üstten masa görünümü, 4 oyuncu, her birinin önünde yılı açık başlangıç kartı; sırayla kart çek → QR okut → şarkı "çalar"
-  (ekolayzer + telifsiz efekt, şarkı adı yazıyla) → "daha eski/yeni" → kart yerine → çevrilir. `x` = o oyuncu yanlış koyar.
-  Aynı zamanda "nasıl oynanır" anlatımı (ilk turda 4 adım başlıkları). ~39 sn. masa01 taslak, onay bekliyor.
+  `python3 tools/shorts_masa.py --ad masa01 --mod nasil --baslangic 078,053,250,106 --turlar "0:179;1:151:t;2:285:x;3:135"` → "Masa"
+  (17 Aralık, kullanıcının fikri): üstten masa görünümü, 4 oyuncu, **kurallara birebir uygun** (`brand/KURALLAR.md`, kural kağıdı):
+  başlangıç kartı + 2 Ritim Jetonu, kart çek → QR uygulamadan → 5 sn sayım, telefon ters → 30 sn → kart QR yüzü üstte tünele →
+  çevir + Cevabı Gör → doğruysa kalır, yanlışsa kutuya döner. Bayraklar: x yanlış, t Tam İsabet (+1 jeton), g Geri Sar, i İpucu,
+  cJ=Y1/Y2 Çal Bakalım!. `--mod nasil` (ilk turda adım adım anlatım) / `--mod jeton` (jeton anlatımı, sonda özet; örn. jeton01:
+  `--baslangic 069,207,258,045 --turlar "0:097:g;1:254:i;2:238:c3=2008/2003"`). ~46 sn. masa01 + jeton01 taslak, onay bekliyor.
+  Oyun anlatan her metinde kuralları `brand/KURALLAR.md`'den al (kendi kural uydurma).
   Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
   Sezon 2 (Türkçe Rock) da kullanılabilir (`"sezon": 2`). Kart ön yüzleri iki sezonda aynı (kart N'nin yılı iki sezonda da aynı),
   yani cevap kartı doğru çıkar. İki sezonda 99 ortak şarkı var: `haftalik_paket.py` tekrarı ad+sanatçı ile de engeller.
