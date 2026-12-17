@@ -372,23 +372,23 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 3355,
+      "views": 3350,
       "estimatedMinutesWatched": 487
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 178,
+      "views": 180,
       "estimatedMinutesWatched": 14
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 42,
+      "views": 44,
       "estimatedMinutesWatched": 12
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 12,
-      "estimatedMinutesWatched": 1
+      "views": 10,
+      "estimatedMinutesWatched": 0
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
@@ -433,6 +433,10 @@
     {
       "insightTrafficSourceDetail": "şarkı tahmin etmece",
       "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "altı üstü istanbul'un şarkıları",
+      "views": 2
     },
     {
       "insightTrafficSourceDetail": "crush",
@@ -487,10 +491,6 @@
       "views": 1
     },
     {
-      "insightTrafficSourceDetail": "altı üstü istanbul'un şarkıları",
-      "views": 1
-    },
-    {
       "insightTrafficSourceDetail": "arkadaşaklar",
       "views": 1
     },
@@ -508,7 +508,7 @@
       "video": "5Q89_43nopc",
       "title": "Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk",
       "published": "2026-12-16",
-      "views": 446,
+      "views": 452,
       "likes": 1,
       "comments": 1
     },
@@ -540,7 +540,7 @@
       "video": "SaXKgfKMfhs",
       "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
       "published": "2026-12-14",
-      "views": 1074,
+      "views": 1076,
       "likes": 2,
       "comments": 3
     },
