@@ -472,5 +472,47 @@
   },
   "not": "Yeni format denemesi.",
   "url": "https://youtube.com/shorts/veIXD45HetE"
+ },
+ {
+  "video": "yil2026_01",
+  "youtube_id": null,
+  "yayin": "2026-12-21T19:00+03:00",
+  "baslik": "5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…",
+  "format": "2026'da mı çıktı",
+  "sarkilar": [
+   "S1-162",
+   "S1-193",
+   "S1-247",
+   "S1-234",
+   "S1-066"
+  ],
+  "platformlar": {
+   "youtube": "dosya 18 Ara'da yeniden gönderildi; kullanıcı Studio'da planlayacak",
+   "instagram": "otomatik sırada (21 Aralık 19:00 TR)",
+   "tiktok": "kullanıcıya bağlı"
+  }
+ },
+ {
+  "video": "tunel01",
+  "youtube_id": null,
+  "yayin": "2026-12-23T19:00+03:00",
+  "baslik": "Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin?",
+  "format": "zaman tüneli",
+  "sarkilar": [
+   "S1-074",
+   "S1-103",
+   "S1-124",
+   "S1-018",
+   "S1-003",
+   "S1-091",
+   "S1-023",
+   "S1-129",
+   "S1-044"
+  ],
+  "platformlar": {
+   "youtube": "dosya 18 Ara'da yeniden gönderildi; kullanıcı Studio'da planlayacak",
+   "instagram": "otomatik sırada (23 Aralık 19:00 TR)",
+   "tiktok": "kullanıcıya bağlı"
+  }
  }
 ]
