@@ -450,7 +450,7 @@
  },
  {
   "video": "degil01",
-  "youtube_id": null,
+  "youtube_id": "veIXD45HetE",
   "yayin": "2026-12-25T19:00+03:00",
   "baslik": "Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin?",
   "format": "hangisi değil",
@@ -466,10 +466,11 @@
    "S2-136"
   ],
   "platformlar": {
-   "youtube": "kullanıcı yükleyecek (Studio'da planla; 18 Ara onayı)",
+   "youtube": "planlandı (kullanıcı, 25 Ara 16:00 UK = 19:00 TR)",
    "instagram": "otomatik sırada (25 Aralık 19:00 TR)",
    "tiktok": "kullanıcıya bağlı"
   },
-  "not": "Yeni format denemesi."
+  "not": "Yeni format denemesi.",
+  "url": "https://youtube.com/shorts/veIXD45HetE"
  }
 ]
