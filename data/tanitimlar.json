@@ -66,7 +66,7 @@
   "bitis": "2026-12-22",
   "butce_tl": 500,
   "hedef_ulke": "Türkiye",
-  "hedef": null,
+  "hedef": "kitle büyütme (abone)",
   "baslangic": {
    "kaynak": "17 Ara raporu (28 gün, organik)",
    "video_izlenme": 1037,
@@ -77,8 +77,22 @@
    "kanal_toplam_izlenme": 4439
   },
   "sonuc": {},
-  "durum": "aktif (18 Ara kuruldu, onay bekleniyor olabilir)",
+  "durum": "aktif (Studio: Etkin)",
   "not": "video05 yerine seçildi: organik en iyi bulmacalardan (1.037 izlenme, %51). Hedefleme (kullanıcı, 18 Ara): ülke Türkiye, dil Türkçe. Hedef türü (görüntüleme/abone) belirtilmedi. Organik taban 1.037: artışın bu üstü tanıtım sayılır.",
-  "hedef_dil": "Türkçe"
+  "hedef_dil": "Türkçe",
+  "ara_sonuclar": [
+   {
+    "zaman": "2026-12-18 18:27 TR",
+    "kaynak": "kullanıcı, Studio tanıtım ekranı (promotion 24641606624, 0:36, başlangıç 17 Ara 2026)",
+    "maliyet_tl": 100.48,
+    "gosterim": 3124,
+    "goruntuleme": 197,
+    "abone": 0,
+    "follow_on_goruntuleme": 0,
+    "goruntuleme_orani": 6.3,
+    "tl_1000_goruntuleme": 510,
+    "not": "Ekranda video adı yok; video03 ve video05 ikisi de ~0:36. Hangi videoya ait olduğu kullanıcıyla teyit edilecek."
+   }
+  ]
  }
 ]
