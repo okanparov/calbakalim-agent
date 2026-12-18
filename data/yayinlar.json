@@ -428,7 +428,7 @@
  },
  {
   "video": "jeton01",
-  "youtube_id": null,
+  "youtube_id": "Bscad2qL-8I",
   "yayin": "2026-12-20T19:00+03:00",
   "baslik": "Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?",
   "format": "masa (jetonlar)",
@@ -442,11 +442,12 @@
    "S1-238"
   ],
   "platformlar": {
-   "youtube": "kullanıcı yükleyecek (Studio'da planla)",
+   "youtube": "planlandı (kullanıcı, 20 Ara 16:00 UK = 19:00 TR; ID eşleşmesi link sırasına göre, raporda başlıkla doğrula)",
    "instagram": "otomatik sırada (20 Aralık 19:00 TR)",
    "tiktok": "kullanıcıya bağlı"
   },
-  "not": "Masa formatı, kurallara göre (brand/KURALLAR.md). Telifsiz efekt sesi; şarkı kaydı yok."
+  "not": "Masa formatı, kurallara göre (brand/KURALLAR.md). Telifsiz efekt sesi; şarkı kaydı yok.",
+  "url": "https://youtube.com/shorts/Bscad2qL-8I"
  },
  {
   "video": "degil01",
@@ -475,7 +476,7 @@
  },
  {
   "video": "yil2026_01",
-  "youtube_id": null,
+  "youtube_id": "114xbbM03kE",
   "yayin": "2026-12-21T19:00+03:00",
   "baslik": "5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…",
   "format": "2026'da mı çıktı",
@@ -487,14 +488,15 @@
    "S1-066"
   ],
   "platformlar": {
-   "youtube": "dosya 18 Ara'da yeniden gönderildi; kullanıcı Studio'da planlayacak",
+   "youtube": "planlandı (kullanıcı, 21 Ara 16:00 UK = 19:00 TR; ID eşleşmesi link sırasına göre, raporda başlıkla doğrula)",
    "instagram": "otomatik sırada (21 Aralık 19:00 TR)",
    "tiktok": "kullanıcıya bağlı"
-  }
+  },
+  "url": "https://youtube.com/shorts/114xbbM03kE"
  },
  {
   "video": "tunel01",
-  "youtube_id": null,
+  "youtube_id": "X6U2UG4ZOs8",
   "yayin": "2026-12-23T19:00+03:00",
   "baslik": "Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin?",
   "format": "zaman tüneli",
@@ -510,9 +512,10 @@
    "S1-044"
   ],
   "platformlar": {
-   "youtube": "dosya 18 Ara'da yeniden gönderildi; kullanıcı Studio'da planlayacak",
+   "youtube": "planlandı (kullanıcı, 23 Ara 16:00 UK = 19:00 TR; ID eşleşmesi link sırasına göre, raporda başlıkla doğrula)",
    "instagram": "otomatik sırada (23 Aralık 19:00 TR)",
    "tiktok": "kullanıcıya bağlı"
-  }
+  },
+  "url": "https://youtube.com/shorts/X6U2UG4ZOs8"
  }
 ]
