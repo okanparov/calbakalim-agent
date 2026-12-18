@@ -3,8 +3,8 @@
 **@calbakalimoyun** · 38 takipçi · 17 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
-- 2026-12-18 · Barış Manço mu, Cem Karaca mı? 🎸 Anadolu rock'ın iki efsanes — 91 / 43 / 0 / 0 / 0 / 0 · ort. 4.5 sn
-- 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 — 134 / 113 / 3 / 0 / 0 / 0 · ort. 8.3 sn
+- 2026-12-18 · Barış Manço mu, Cem Karaca mı? 🎸 Anadolu rock'ın iki efsanes — 210 / 179 / 5 / 1 / 1 / 0 · ort. 6.0 sn
+- 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 — 134 / 114 / 3 / 0 / 0 / 0 · ort. 8.3 sn
 - 2026-12-17 · Hepimizin bir afili yalnızlık dönemi oldu. — 136 / 109 / 5 / 5 / 0 / 0 · ort. 4.2 sn
 - 2026-12-17 · BLOK3 mü, UZI mi? 🎧 Yeni nesil kapışma, rap kulağın ne kadar — 159 / 133 / 4 / 0 / 0 / 0 · ort. 9.0 sn
 - 2026-12-17 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 — 143 / 128 / 4 / 0 / 0 / 0 · ort. 12.8 sn
@@ -20,10 +20,10 @@
 - 2026-12-08 · Bunu bilmeyen yok… ama yılını bilen?👇#müzikoyunu #kutuoyunu  — 184 / 137 / 11 / 0 / 0 / 0 · ort. 5.4 sn
 
 ## Son 28 gün (hesap)
-- reach: 1730
-- views: 2861
+- reach: 1787
+- views: 3016
 - accounts_engaged: 31
-- total_interactions: 128
+- total_interactions: 133
 
 ## Takipçi ülkeleri
 - (henüz veri yok — Instagram 100 takipçiden önce göstermeyebilir)
