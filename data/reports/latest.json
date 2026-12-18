@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "period": [
-    "2026-11-19",
-    "2026-12-16"
+    "2026-11-20",
+    "2026-12-17"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
@@ -12,25 +12,14 @@
     "videos": 8
   },
   "summary": {
-    "views": 3590,
-    "watch_minutes": 515,
+    "views": 3977,
+    "watch_minutes": 568,
     "subs_net": 16,
-    "likes": 25,
-    "comments": 14,
+    "likes": 32,
+    "comments": 15,
     "shares": 0
   },
   "daily": [
-    {
-      "day": "2026-11-19",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-20",
       "views": 0,
@@ -286,7 +275,7 @@
     },
     {
       "day": "2026-12-13",
-      "views": 662,
+      "views": 659,
       "estimatedMinutesWatched": 82,
       "averageViewDuration": 18,
       "subscribersGained": 1,
@@ -304,6 +293,17 @@
       "subscribersLost": 0,
       "likes": 6,
       "comments": 3,
+      "shares": 0
+    },
+    {
+      "day": "2026-12-15",
+      "views": 390,
+      "estimatedMinutesWatched": 53,
+      "averageViewDuration": 17,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 7,
+      "comments": 1,
       "shares": 0
     }
   ],
@@ -324,7 +324,7 @@
       "video": "r5VN-ISzaD4",
       "views": 1128,
       "estimatedMinutesWatched": 136,
-      "averageViewPercentage": 49.57,
+      "averageViewPercentage": 49.47,
       "likes": 10,
       "comments": 2,
       "subscribersGained": 2,
@@ -334,9 +334,9 @@
     },
     {
       "video": "SaXKgfKMfhs",
-      "views": 1037,
-      "estimatedMinutesWatched": 188,
-      "averageViewPercentage": 51.13999999999999,
+      "views": 1073,
+      "estimatedMinutesWatched": 193,
+      "averageViewPercentage": 51.01,
       "likes": 2,
       "comments": 2,
       "subscribersGained": 0,
@@ -345,10 +345,22 @@
       "duration": "PT36S"
     },
     {
+      "video": "wULYZl_6XjQ",
+      "views": 310,
+      "estimatedMinutesWatched": 43,
+      "averageViewPercentage": 48.96,
+      "likes": 7,
+      "comments": 1,
+      "subscribersGained": 0,
+      "title": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts",
+      "published": "2026-12-15",
+      "duration": "PT36S"
+    },
+    {
       "video": "PAgEFfCpix8",
-      "views": 146,
-      "estimatedMinutesWatched": 17,
-      "averageViewPercentage": 57.64,
+      "views": 179,
+      "estimatedMinutesWatched": 21,
+      "averageViewPercentage": 51.300000000000004,
       "likes": 3,
       "comments": 2,
       "subscribersGained": 0,
@@ -358,9 +370,9 @@
     },
     {
       "video": "p5mpTW_sPyQ",
-      "views": 45,
-      "estimatedMinutesWatched": 1,
-      "averageViewPercentage": 37.5,
+      "views": 52,
+      "estimatedMinutesWatched": 2,
+      "averageViewPercentage": 47.61,
       "likes": 0,
       "comments": 1,
       "subscribersGained": 0,
@@ -372,28 +384,28 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 3350,
-      "estimatedMinutesWatched": 487
+      "views": 3660,
+      "estimatedMinutesWatched": 530
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 180,
-      "estimatedMinutesWatched": 14
+      "views": 245,
+      "estimatedMinutesWatched": 22
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 44,
-      "estimatedMinutesWatched": 12
+      "views": 51,
+      "estimatedMinutesWatched": 15
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 10,
-      "estimatedMinutesWatched": 0
+      "views": 12,
+      "estimatedMinutesWatched": 1
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 3,
-      "estimatedMinutesWatched": 1
+      "views": 5,
+      "estimatedMinutesWatched": 2
     },
     {
       "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -404,11 +416,11 @@
   "search_terms": [
     {
       "insightTrafficSourceDetail": "şarkılar",
-      "views": 15
+      "views": 25
     },
     {
       "insightTrafficSourceDetail": "sarkilar",
-      "views": 8
+      "views": 12
     },
     {
       "insightTrafficSourceDetail": "şarkı bilmece",
@@ -419,7 +431,15 @@
       "views": 4
     },
     {
+      "insightTrafficSourceDetail": "sarkılar",
+      "views": 4
+    },
+    {
       "insightTrafficSourceDetail": "altı üstü istanbul",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "ayetel kürsi dinle",
       "views": 3
     },
     {
@@ -467,11 +487,11 @@
       "views": 2
     },
     {
-      "insightTrafficSourceDetail": "pop şarkılar",
+      "insightTrafficSourceDetail": "müzik",
       "views": 2
     },
     {
-      "insightTrafficSourceDetail": "sarkılar",
+      "insightTrafficSourceDetail": "pop şarkılar",
       "views": 2
     },
     {
@@ -487,19 +507,11 @@
       "views": 2
     },
     {
+      "insightTrafficSourceDetail": "7 ağustos 2024",
+      "views": 1
+    },
+    {
       "insightTrafficSourceDetail": "aker hoca",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "arkadaşaklar",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "blok3 yeni",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "düştüysek aşkın ertesi",
       "views": 1
     }
   ],
@@ -508,15 +520,15 @@
       "video": "SldhBRN_na4",
       "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
       "published": "2026-12-17",
-      "views": 1,
+      "views": 13,
       "likes": 1,
-      "comments": 0
+      "comments": 1
     },
     {
       "video": "5Q89_43nopc",
       "title": "Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk",
       "published": "2026-12-16",
-      "views": 445,
+      "views": 449,
       "likes": 1,
       "comments": 1
     },
@@ -580,13 +592,13 @@
   "countries": [
     {
       "country": "TR",
-      "views": 2799,
-      "estimatedMinutesWatched": 406
+      "views": 3093,
+      "estimatedMinutesWatched": 446
     },
     {
       "country": "AZ",
-      "views": 483,
-      "estimatedMinutesWatched": 70
+      "views": 543,
+      "estimatedMinutesWatched": 77
     },
     {
       "country": "UZ",
@@ -603,37 +615,37 @@
     {
       "ageGroup": "age13-17",
       "gender": "male",
-      "viewerPercentage": 20
+      "viewerPercentage": 19.6
     },
     {
       "ageGroup": "age25-34",
       "gender": "female",
-      "viewerPercentage": 13
+      "viewerPercentage": 11.9
     },
     {
       "ageGroup": "age25-34",
       "gender": "male",
-      "viewerPercentage": 13.8
+      "viewerPercentage": 14.4
     },
     {
       "ageGroup": "age35-44",
       "gender": "female",
-      "viewerPercentage": 12.3
+      "viewerPercentage": 13.2
     },
     {
       "ageGroup": "age35-44",
       "gender": "male",
-      "viewerPercentage": 12.8
+      "viewerPercentage": 13.1
     },
     {
       "ageGroup": "age45-54",
       "gender": "female",
-      "viewerPercentage": 1.6
+      "viewerPercentage": 1.4
     },
     {
       "ageGroup": "age45-54",
       "gender": "male",
-      "viewerPercentage": 1.9
+      "viewerPercentage": 1.7
     }
   ],
   "engaged_views": [
@@ -645,22 +657,27 @@
     {
       "video": "r5VN-ISzaD4",
       "views": 1128,
-      "engagedViews": 362
+      "engagedViews": 363
     },
     {
       "video": "SaXKgfKMfhs",
-      "views": 1037,
-      "engagedViews": 541
+      "views": 1073,
+      "engagedViews": 556
+    },
+    {
+      "video": "wULYZl_6XjQ",
+      "views": 310,
+      "engagedViews": 131
     },
     {
       "video": "PAgEFfCpix8",
-      "views": 146,
-      "engagedViews": 40
+      "views": 179,
+      "engagedViews": 54
     },
     {
       "video": "p5mpTW_sPyQ",
-      "views": 45,
-      "engagedViews": 7
+      "views": 52,
+      "engagedViews": 9
     }
   ],
   "retention": [
@@ -685,8 +702,8 @@
       "at_2s": 1.014,
       "at_05": 1.014,
       "at_10": 0.997,
-      "at_25": 0.713,
-      "at_50": 0.459,
+      "at_25": 0.711,
+      "at_50": 0.457,
       "at_75": 0.331,
       "at_100": 0.036
     },
@@ -695,39 +712,39 @@
       "points": 100,
       "seconds": 36,
       "at_1s": 1.009,
-      "at_2s": 1.006,
+      "at_2s": 1.005,
       "at_05": 0.998,
-      "at_10": 1.002,
-      "at_25": 0.762,
-      "at_50": 0.466,
-      "at_75": 0.353,
-      "at_100": 0.017
+      "at_10": 1.0,
+      "at_25": 0.76,
+      "at_50": 0.465,
+      "at_75": 0.351,
+      "at_100": 0.018
+    },
+    {
+      "video": "wULYZl_6XjQ",
+      "points": 100,
+      "seconds": 36,
+      "at_1s": 1.023,
+      "at_2s": 1.015,
+      "at_05": 1.015,
+      "at_10": 1.0,
+      "at_25": 0.74,
+      "at_50": 0.458,
+      "at_75": 0.298,
+      "at_100": 0.023
     },
     {
       "video": "PAgEFfCpix8",
       "points": 100,
       "seconds": 38,
-      "at_1s": 1.15,
-      "at_2s": 1.1,
-      "at_05": 1.1,
-      "at_10": 1.1,
-      "at_25": 0.775,
-      "at_50": 0.55,
-      "at_75": 0.4,
-      "at_100": 0.15
-    },
-    {
-      "video": "p5mpTW_sPyQ",
-      "points": 0,
-      "seconds": 29,
-      "at_1s": null,
-      "at_2s": null,
-      "at_05": null,
-      "at_10": null,
-      "at_25": null,
-      "at_50": null,
-      "at_75": null,
-      "at_100": null
+      "at_1s": 1.111,
+      "at_2s": 1.074,
+      "at_05": 1.074,
+      "at_10": 1.074,
+      "at_25": 0.704,
+      "at_50": 0.463,
+      "at_75": 0.333,
+      "at_100": 0.111
     }
   ]
 }
