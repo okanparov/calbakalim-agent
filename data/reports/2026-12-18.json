@@ -7,8 +7,8 @@
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
-    "subscribers": 16,
-    "total_views": 4439,
+    "subscribers": 28,
+    "total_views": 4448,
     "videos": 8
   },
   "summary": {
@@ -451,6 +451,10 @@
       "views": 3
     },
     {
+      "insightTrafficSourceDetail": "uzi",
+      "views": 3
+    },
+    {
       "insightTrafficSourceDetail": "şarkı tahmin etmece",
       "views": 3
     },
@@ -483,6 +487,10 @@
       "views": 2
     },
     {
+      "insightTrafficSourceDetail": "maşa ile koca ayı hikayesi",
+      "views": 2
+    },
+    {
       "insightTrafficSourceDetail": "mete kayagil",
       "views": 2
     },
@@ -505,14 +513,6 @@
     {
       "insightTrafficSourceDetail": "uzi dinliyor",
       "views": 2
-    },
-    {
-      "insightTrafficSourceDetail": "7 ağustos 2024",
-      "views": 1
-    },
-    {
-      "insightTrafficSourceDetail": "aker hoca",
-      "views": 1
     }
   ],
   "recent_uploads": [
@@ -520,7 +520,7 @@
       "video": "SldhBRN_na4",
       "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
       "published": "2026-12-17",
-      "views": 13,
+      "views": 21,
       "likes": 1,
       "comments": 1
     },
@@ -536,7 +536,7 @@
       "video": "wULYZl_6XjQ",
       "title": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts",
       "published": "2026-12-15",
-      "views": 317,
+      "views": 323,
       "likes": 7,
       "comments": 1
     },
@@ -552,15 +552,15 @@
       "video": "SaXKgfKMfhs",
       "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
       "published": "2026-12-14",
-      "views": 1076,
-      "likes": 2,
+      "views": 4118,
+      "likes": 18,
       "comments": 3
     },
     {
       "video": "p5mpTW_sPyQ",
       "title": "BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım",
       "published": "2026-12-14",
-      "views": 54,
+      "views": 58,
       "likes": 0,
       "comments": 1
     },
@@ -568,7 +568,7 @@
       "video": "PAgEFfCpix8",
       "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
       "published": "2026-12-13",
-      "views": 178,
+      "views": 181,
       "likes": 3,
       "comments": 3
     },
@@ -576,7 +576,7 @@
       "video": "r5VN-ISzaD4",
       "title": "Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin",
       "published": "2026-12-12",
-      "views": 1129,
+      "views": 1133,
       "likes": 11,
       "comments": 3
     },
@@ -584,7 +584,7 @@
       "video": "JB_9Xn1pnj8",
       "title": "Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor",
       "published": "2026-12-11",
-      "views": 1235,
+      "views": 1237,
       "likes": 10,
       "comments": 7
     }
@@ -716,7 +716,7 @@
       "at_05": 0.998,
       "at_10": 1.0,
       "at_25": 0.76,
-      "at_50": 0.465,
+      "at_50": 0.467,
       "at_75": 0.351,
       "at_100": 0.018
     },

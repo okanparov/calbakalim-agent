@@ -1,10 +1,11 @@
 # Instagram raporu – 2026-12-18
 
-**@calbakalimoyun** · 38 takipçi · 16 gönderi
+**@calbakalimoyun** · 38 takipçi · 17 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
-- 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 — 132 / 112 / 2 / 0 / 0 / 0 · ort. 8.2 sn
-- 2026-12-17 · Hepimizin bir afili yalnızlık dönemi oldu. — 133 / 108 / 4 / 5 / 0 / 0 · ort. 4.2 sn
+- 2026-12-18 · Barış Manço mu, Cem Karaca mı? 🎸 Anadolu rock'ın iki efsanes — 91 / 43 / 0 / 0 / 0 / 0 · ort. 4.5 sn
+- 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 — 134 / 113 / 3 / 0 / 0 / 0 · ort. 8.3 sn
+- 2026-12-17 · Hepimizin bir afili yalnızlık dönemi oldu. — 136 / 109 / 5 / 5 / 0 / 0 · ort. 4.2 sn
 - 2026-12-17 · BLOK3 mü, UZI mi? 🎧 Yeni nesil kapışma, rap kulağın ne kadar — 159 / 133 / 4 / 0 / 0 / 0 · ort. 9.0 sn
 - 2026-12-17 · manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 — 143 / 128 / 4 / 0 / 0 / 0 · ort. 12.8 sn
 - 2026-12-16 · Sezen Aksu mu, Ajda Pekkan mı? 👑 Divalar kapışıyor, yılları  — 320 / 275 / 5 / 0 / 1 / 1 · ort. 5.5 sn
@@ -17,13 +18,12 @@
 - 2026-12-10 · Rockçılar buraya. Yılını yaz, bakalım. #çalbakalım #türkrock — 157 / 126 / 9 / 5 / 0 / 0 · ort. 5.1 sn
 - 2026-12-09 · Annenle babanın şarkısı. Hangi yıl?👇#türkçemüzik #kutuoyunu  — 316 / 244 / 10 / 0 / 1 / 0 · ort. 3.8 sn
 - 2026-12-08 · Bunu bilmeyen yok… ama yılını bilen?👇#müzikoyunu #kutuoyunu  — 184 / 137 / 11 / 0 / 0 / 0 · ort. 5.4 sn
-- 2026-12-03 · 5 şarkı, 5 farklı yıl. Eskiden yeniye sıralayabilir misin? 🎶 — 217 / 111 / 11 / 0 / 1 / 1
 
 ## Son 28 gün (hesap)
-- reach: 1693
-- views: 2812
+- reach: 1730
+- views: 2861
 - accounts_engaged: 31
-- total_interactions: 126
+- total_interactions: 128
 
 ## Takipçi ülkeleri
 - (henüz veri yok — Instagram 100 takipçiden önce göstermeyebilir)
