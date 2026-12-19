@@ -11,5 +11,11 @@
   "saat": "~20:00 TR",
   "olay": "YouTube ücretli tanıtım: önce video05 (SldhBRN_na4) için kuruldu ama onaylanmadan iptal edildi; 18 Ara'da 500 TL ile manifest/UZI videosuna (SaXKgfKMfhs) geçildi, ~22 Aralık'a kadar.",
   "etki": "18–22 Aralık arasında SaXKgfKMfhs ve kanal genelindeki izlenme/abone artışı büyük ölçüde ücretli; organik saymadan ayrı belirt. video05'in performansı organik."
+ },
+ {
+  "tarih": "2026-12-18",
+  "saat": "18:22–23:42 TR arası başladı",
+  "olay": "YouTube API bağlantısı koptu: refresh token geçersiz (invalid_grant: expired or revoked). Token ~11 Aralık'ta alındı; 7 günde düşmesi Google Cloud uygulamasının 'Testing' modunda olduğunu düşündürüyor (doğrulanmadı).",
+  "etki": "YouTube raporu, trendler, YouTube yorumları ve otomatik tanıtım yorumu, YT_REFRESH_TOKEN yenilenene kadar güncellenmez; data/reports/latest 18 Aralık 18:22 TR'de kaldı. Bu dönemde aynı kalan sayıları 'değişim yok' diye yorumlama. Instagram etkilenmedi."
  }
 ]
