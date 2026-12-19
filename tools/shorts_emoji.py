@@ -51,22 +51,36 @@ def emojiler(c, imgs, y, boy, t=None):
         c.restore()
 
 
+def satirlar(sarki):
+    """Şarkı adını en fazla 2 dengeli satıra böler."""
+    k = sarki.split()
+    if len(k) < 2:
+        return [sarki]
+    i = min(range(1, len(k)), key=lambda i: abs(len(" ".join(k[:i])) - len(" ".join(k[i:]))))
+    return [" ".join(k[:i]), " ".join(k[i:])]
+
+
 def ipucu(c, sarki, y, acik):
-    """Her kelime bir satır; ilk harf görünür, gerisi boş çizgi."""
-    for k, kelime in enumerate(sarki.split()):
-        harf = K.tr_upper(kelime)
+    """Harf sayısı kadar çizgi; acik ise her kelimenin ilk harfi görünür."""
+    for k, satir in enumerate(satirlar(sarki)):
+        harf = K.tr_upper(satir)
         adim = min(92, (K.W - 160) / len(harf))
         x = K.W / 2 - adim * (len(harf) - 1) / 2
         yy = y + k * 135
         for i, h in enumerate(harf):
+            if h == " ":
+                continue
+            if not h.isalnum():
+                K.text_c(c, h, x + i * adim, yy, K.CYAN, "Black", adim * 0.85)
+                continue
             c.new_path()
             c.set_line_width(8)
             c.set_source_rgb(*K.rgb(K.CYAN))
             c.move_to(x + i * adim - adim * 0.36, yy + 18)
             c.line_to(x + i * adim + adim * 0.36, yy + 18)
             c.stroke()
-            if acik and i == 0:
-                K.text_c(c, h, x, yy, K.GOLD, "Black", 78)
+            if acik and (i == 0 or harf[i - 1] == " "):
+                K.text_c(c, h, x + i * adim, yy, K.GOLD, "Black", adim * 0.85)
 
 
 def sure_cubugu(c, oran, y):
