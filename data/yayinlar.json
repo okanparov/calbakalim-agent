@@ -517,5 +517,22 @@
    "tiktok": "kullanıcıya bağlı"
   },
   "url": "https://youtube.com/shorts/X6U2UG4ZOs8"
+ },
+ {
+  "video": "emoji02",
+  "youtube_id": "KArLof5eqtw",
+  "yayin": "2026-12-22T19:00+03:00",
+  "baslik": "❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔",
+  "format": "emoji bulmacası (tek şarkı)",
+  "sarkilar": [
+   "S1-241"
+  ],
+  "platformlar": {
+   "youtube": "kullanıcı yükledi (20 Ara); 22 Ara 19:00 TR önerildi, saat teyidi yok",
+   "instagram": "sırada değil (kullanıcı onayı bekleniyor)",
+   "tiktok": "kullanıcıya bağlı"
+  },
+  "not": "Yeni formatın ilk denemesi, 13 sn. Ölçüt: izlemeye devam ≥%50 seri devam, %35–50 bir deneme daha, <%35 bırak (izlenme çok düşükse karar verme).",
+  "url": "https://youtube.com/shorts/KArLof5eqtw"
  }
 ]

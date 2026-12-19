@@ -28,6 +28,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   çevir + Cevabı Gör → doğruysa kalır, yanlışsa kutuya döner. Bayraklar: x yanlış, t Tam İsabet (+1 jeton), g Geri Sar, i İpucu,
   cJ=Y1/Y2 Çal Bakalım!. `--mod nasil` (ilk turda adım adım anlatım) / `--mod jeton` (jeton anlatımı, sonda özet; örn. jeton01:
   `--baslangic 069,207,258,045 --turlar "0:097:g;1:254:i;2:238:c3=2008/2003"`). ~46 sn. masa01 (18 Ara) + jeton01 (20 Ara) onaylandı (17 Ara): YouTube 19:00 TR kullanıcı, Instagram otomatik sırada.
+  `python3 tools/shorts_emoji.py --ad emoji02 --sezon 1 --kart 241 --emoji red-heart,straight-ruler,dress --secenekler 2007,2011,2015 --son "15 yıl olmuş bile!"`
+  → "Emoji bulmacası" (20 Aralık, kullanıcı kararı): videoda TEK şarkı, ~13 sn, soru ilk karede. Emojiler şarkı adını kelime kelime anlatmalı
+  (📞❌🔔 "telefonum hiç çalmadı" diye okunduğu için elendi). Yeni emoji SVG'leri: npm @iconify-json/noto → brand/emoji/. Önce taslağı kullanıcıya göster.
   Oyun anlatan her metinde kuralları `brand/KURALLAR.md`'den al (kendi kural uydurma).
   Bu araçların kullandığı şarkıları `data/kullanilan_sarkilar.json`'a elle ekle (haftalik_paket.py yalnızca 4'lü bulmacayı işler).
   Sezon 2 (Türkçe Rock) da kullanılabilir (`"sezon": 2`). Kart ön yüzleri iki sezonda aynı (kart N'nin yılı iki sezonda da aynı),
