@@ -69,7 +69,17 @@ def services():
     creds = credentials()
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     ya = build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
+    kanal_kontrol(my_channel(yt))
     return yt, ya
+
+
+def kanal_kontrol(ch):
+    """Token yanlış kanala aitse durur: başka kanala yorum/video gitmesin, rapora başka kanalın verisi karışmasın."""
+    beklenen = config()["channel"]["id"]
+    if ch["id"] != beklenen:
+        raise SystemExit(
+            f"YANLIŞ KANAL: token '{ch['snippet']['title']}' ({ch['id']}) kanalına ait, beklenen {beklenen}. "
+            "OAuth Playground'da izin verirken @CalBakalimOyun kanalını seçip YT_REFRESH_TOKEN'ı yenileyin.")
 
 
 def my_channel(yt):

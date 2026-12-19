@@ -1,6 +1,7 @@
 # Çal Bakalım YouTube ajanı ayarları
 channel:
   handle: "@CalBakalimOyun"
+  id: "UC_s8BCXlZGStLZf1lE02ESA"   # token başka kanala aitse tüm YouTube işleri durur (agent/common.py)
   region: "TR"
   language: "tr"
 
