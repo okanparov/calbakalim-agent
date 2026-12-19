@@ -1,10 +1,11 @@
 # Instagram raporu – 2026-12-19
 
-**@calbakalimoyun** · 39 takipçi · 18 gönderi
+**@calbakalimoyun** · 39 takipçi · 19 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
-- 2026-12-18 · Çal Bakalım nasıl oynanır? 4 kişi, 1 masa 🎶 — 125 / 107 / 4 / 0 / 0 / 0 · ort. 5.3 sn
-- 2026-12-18 · Barış Manço mu, Cem Karaca mı? 🎸 Anadolu rock'ın iki efsanes — 275 / 237 / 5 / 2 / 1 / 0 · ort. 5.6 sn
+- 2026-12-19 · Teoman mı, Şebnem Ferah mı? 🎸 Türkçe rock'ın iki sesi, 4 tur — 0 / 0 / 0 / 0 / 0 / 0 · ort. 0.0 sn
+- 2026-12-18 · Çal Bakalım nasıl oynanır? 4 kişi, 1 masa 🎶 — 125 / 107 / 4 / 0 / 0 / 0 · ort. 5.6 sn
+- 2026-12-18 · Barış Manço mu, Cem Karaca mı? 🎸 Anadolu rock'ın iki efsanes — 284 / 245 / 5 / 2 / 1 / 0 · ort. 5.6 sn
 - 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 — 134 / 114 / 3 / 0 / 0 / 0 · ort. 8.3 sn
 - 2026-12-17 · Hepimizin bir afili yalnızlık dönemi oldu. — 138 / 110 / 5 / 5 / 0 / 0 · ort. 4.1 sn
 - 2026-12-17 · BLOK3 mü, UZI mi? 🎧 Yeni nesil kapışma, rap kulağın ne kadar — 159 / 133 / 4 / 0 / 0 / 0 · ort. 9.0 sn
@@ -17,11 +18,10 @@
 - 2026-12-12 · 90’lar çocukları, sınav zamanı. #çalbakalım #buşarkıhangiyıl — 42 / 27 / 9 / 0 / 0 / 0 · ort. 9.4 sn
 - 2026-12-11 · Süperstar’dan bir klasik. 70’ler mi, 80’ler mi?#kutuoyunu #ç — 83 / 64 / 9 / 0 / 0 / 0 · ort. 4.6 sn
 - 2026-12-10 · Rockçılar buraya. Yılını yaz, bakalım. #çalbakalım #türkrock — 157 / 126 / 9 / 5 / 0 / 0 · ort. 5.1 sn
-- 2026-12-09 · Annenle babanın şarkısı. Hangi yıl?👇#türkçemüzik #kutuoyunu  — 316 / 244 / 10 / 0 / 1 / 0 · ort. 3.8 sn
 
 ## Son 28 gün (hesap)
 - reach: 1885
-- views: 3216
+- views: 3225
 - accounts_engaged: 31
 - total_interactions: 141
 
