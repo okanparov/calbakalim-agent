@@ -1,5 +1,16 @@
 {
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-19",
   "channel_id": "UC_s8BCXlZGStLZf1lE02ESA",
-  "items": []
+  "items": [
+    {
+      "comment_id": "UgzmsYaCz50E49LalaN4AaABAg",
+      "reply_to_id": "UgzmsYaCz50E49LalaN4AaABAg",
+      "video_id": "ijuZuh1ms-Y",
+      "author": "@okanilker",
+      "text": "Oyunu anlamamız için gayet iyi bir video olmuş. Maksimum kaç kişi ile oynayabiliriz? Oyun içerisinde takımlara ayrılma ihtimalimiz varmı?",
+      "likes": 0,
+      "published": "2026-12-18T17:43:21Z",
+      "context": []
+    }
+  ]
 }
