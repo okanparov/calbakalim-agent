@@ -63,7 +63,7 @@
   "youtube_id": "SaXKgfKMfhs",
   "url": "https://youtube.com/shorts/SaXKgfKMfhs",
   "tarih": "2026-12-18",
-  "bitis": "2026-12-22",
+  "bitis": "2026-12-20",
   "butce_tl": 500,
   "hedef_ulke": "Türkiye",
   "hedef": "kitle büyütme (abone)",
@@ -77,8 +77,17 @@
    "kanal_toplam_izlenme": 4439,
    "kanal_abone_not": "Kullanıcı (18 Ara): 17 Ara'da 23. API raporu o gün 16 gösteriyordu (gecikmeli)."
   },
-  "sonuc": {},
-  "durum": "aktif (Studio: Etkin)",
+  "sonuc": {
+   "maliyet_tl": 224.22,
+   "gosterim": 3463,
+   "goruntuleme": 279,
+   "abone": 2,
+   "tl_1000_goruntuleme": 804,
+   "tl_abone": 112,
+   "turkiye_orani": null,
+   "not": "Son Studio ekranı (durdurmadan hemen önce). 500 TL bütçenin ~276 TL'si harcanmadı. Kullanıcı 18–19 Ara'da link paylaşmadı; kanalın 28 → 46 artışının çoğunun kaynağı belirsiz (Studio reklama 2 abone yazıyor)."
+  },
+  "durum": "durduruldu (20 Ara 2026, kullanıcı)",
   "not": "video05 yerine seçildi: organik en iyi bulmacalardan (1.037 izlenme, %51). Hedefleme (kullanıcı, 18 Ara): ülke Türkiye, dil Türkçe. Hedef türü (görüntüleme/abone) belirtilmedi. Organik taban 1.037: artışın bu üstü tanıtım sayılır.",
   "hedef_dil": "Türkçe",
   "ara_sonuclar": [
