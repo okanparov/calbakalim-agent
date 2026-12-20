@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "account": {
     "id": "17841413577936033",
     "followers_count": 39,
@@ -373,8 +373,8 @@
       }
     ],
     "paging": {
-      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1792882499&until=1795301699",
-      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797720901&until=1800140101"
+      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1792904495&until=1795323695",
+      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797742897&until=1800162097"
     }
   }
 }

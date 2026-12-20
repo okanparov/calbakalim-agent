@@ -1,4 +1,4 @@
-# Instagram raporu – 2026-12-19
+# Instagram raporu – 2026-12-20
 
 **@calbakalimoyun** · 39 takipçi · 20 gönderi
 

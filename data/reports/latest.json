@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "period": [
-    "2026-11-21",
-    "2026-12-18"
+    "2026-11-22",
+    "2026-12-19"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
-    "subscribers": 46,
+    "subscribers": 43,
     "total_views": 7958,
     "videos": 10
   },
@@ -20,17 +20,6 @@
     "shares": 1
   },
   "daily": [
-    {
-      "day": "2026-11-21",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-22",
       "views": 0,
@@ -419,7 +408,7 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 4103,
+      "views": 4102,
       "estimatedMinutesWatched": 550
     },
     {
@@ -567,10 +556,18 @@
   ],
   "recent_uploads": [
     {
+      "video": "KArLof5eqtw",
+      "title": "❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts",
+      "published": "2026-12-19",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "video": "GI2KMBdSD5U",
       "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
       "published": "2026-12-19",
-      "views": 4,
+      "views": 10,
       "likes": 0,
       "comments": 0
     },
@@ -580,7 +577,7 @@
       "published": "2026-12-18",
       "views": 81,
       "likes": 1,
-      "comments": 1
+      "comments": 2
     },
     {
       "video": "X6U2UG4ZOs8",
@@ -618,7 +615,7 @@
       "video": "SldhBRN_na4",
       "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
       "published": "2026-12-17",
-      "views": 76,
+      "views": 77,
       "likes": 2,
       "comments": 1
     },
@@ -634,17 +631,9 @@
       "video": "wULYZl_6XjQ",
       "title": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts",
       "published": "2026-12-15",
-      "views": 323,
+      "views": 324,
       "likes": 7,
       "comments": 1
-    },
-    {
-      "video": "SaXKgfKMfhs",
-      "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
-      "published": "2026-12-14",
-      "views": 4444,
-      "likes": 45,
-      "comments": 3
     }
   ],
   "countries": [
