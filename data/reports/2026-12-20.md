@@ -1,6 +1,6 @@
 # Kanal raporu – 2026-12-20
 
-**Cal Bakalim** · 43 abone · 10 video · toplam 7958 izlenme
+**Cal Bakalim** · 43 abone · 10 video · toplam 7996 izlenme
 
 ## Son 28 gün (2026-11-22 → 2026-12-19)
 - İzlenme: **6456**
@@ -13,8 +13,8 @@
 - Bu şarkılar hangi yıl çıktı? 🤔 Çoğu kişi 1 tanesini bile bilemiyor — 1237 izlenme, ort. %51 izlenme oranı
 - Bu şarkılar kaç yaşında? 🤔 Hepsi düşündüğünden eski #müziktesti #şarkıtahmin — 1134 izlenme, ort. %50 izlenme oranı
 - Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk — 450 izlenme, ort. %41 izlenme oranı
-- Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 324 izlenme, ort. %49 izlenme oranı
-- Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin — 182 izlenme, ort. %51 izlenme oranı
+- Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 322 izlenme, ort. %49 izlenme oranı
+- Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin — 181 izlenme, ort. %51 izlenme oranı
 - BLOK3 mü, UZI mi? #2020ler #şarkıtahmin #çalbakalım — 58 izlenme, ort. %48 izlenme oranı
 - Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 21 izlenme, ort. %35 izlenme oranı
 
@@ -88,7 +88,7 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 ## Son yüklemeler
 - 2026-12-19 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 0 izlenme, 0 yorum
 - 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 10 izlenme, 0 yorum
-- 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 81 izlenme, 2 yorum
+- 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 82 izlenme, 2 yorum
 - 2026-12-18 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 0 izlenme, 0 yorum
 - 2026-12-18 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 0 izlenme, 0 yorum
 - 2026-12-18 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 0 izlenme, 0 yorum
