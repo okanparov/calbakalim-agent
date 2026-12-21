@@ -3,13 +3,34 @@
   "account": {
     "id": "17841413577936033",
     "followers_count": 41,
-    "follows_count": 23,
-    "media_count": 22,
+    "follows_count": 26,
+    "media_count": 23,
     "name": "Cal Bakalim",
     "username": "calbakalimoyun",
     "user_id": "17841413577936033"
   },
   "media": [
+    {
+      "id": "18462187867120885",
+      "caption": "Simge mi, Aleyna Tilki mi? ✨ Yakın zaman ama yılları tahmin etmek o kadar kolay değil!\n\nKaç tur bildin? Puanını yorumlara yaz 👇\n\n🎶 Çal Bakalım: Türkçe şarkılarla müzik kart oyunu, çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye %50 indirim 👉 link profilde\n\n#simge #aleynatilki #2010lar #türkpop #şarkıtahmin #çalbakalım",
+      "comments_count": 0,
+      "like_count": 2,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhNN7sfMbNz/",
+      "timestamp": "2026-12-21T10:02:59+0000",
+      "insights": {
+        "views": 117,
+        "reach": 114,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7301,
+        "ig_reels_video_view_total_time": 817755
+      }
+    },
     {
       "id": "18660070783009513",
       "caption": "Geri Sar, İpucu ve… ÇAL BAKALIM! 😤 Ritim jetonları ne işe yarar?\n\nArkadaşın yanlış yıl söylerse kartını kapabilirsin. Sen hangi jetonu kullanırdın? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#kutuoyunu #partioyunu #oyungecesi #müzikoyunu #şarkıtahmin #çalbakalım",
@@ -20,15 +41,15 @@
       "permalink": "https://www.instagram.com/reel/DhLSnNdRQaT/",
       "timestamp": "2026-12-20T16:05:30+0000",
       "insights": {
-        "views": 126,
+        "views": 128,
         "reach": 105,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 4959,
-        "ig_reels_video_view_total_time": 555483
+        "ig_reels_avg_watch_time": 4932,
+        "ig_reels_video_view_total_time": 557362
       }
     },
     {
@@ -41,15 +62,15 @@
       "permalink": "https://www.instagram.com/reel/DhKpJW4zxAQ/",
       "timestamp": "2026-12-20T10:03:05+0000",
       "insights": {
-        "views": 159,
-        "reach": 127,
+        "views": 161,
+        "reach": 129,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 5176,
-        "ig_reels_video_view_total_time": 672989
+        "ig_reels_avg_watch_time": 5104,
+        "ig_reels_video_view_total_time": 673816
       }
     },
     {
@@ -209,15 +230,15 @@
       "permalink": "https://www.instagram.com/reel/DhCRiuMTYO3/",
       "timestamp": "2026-12-17T04:02:53+0000",
       "insights": {
-        "views": 143,
-        "reach": 128,
+        "views": 145,
+        "reach": 129,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 12804,
-        "ig_reels_video_view_total_time": 1626227
+        "ig_reels_avg_watch_time": 12715,
+        "ig_reels_video_view_total_time": 1627559
       }
     },
     {
@@ -303,27 +324,6 @@
         "ig_reels_avg_watch_time": 17593,
         "ig_reels_video_view_total_time": 2498235
       }
-    },
-    {
-      "id": "18653565949055287",
-      "caption": "Sonbaharın şarkısı. Peki hangi yılın? #çalbakalım #buşarkıhangiyıl #türkçepop #nostalji",
-      "comments_count": 0,
-      "like_count": 4,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dg5MATotglp/",
-      "timestamp": "2026-12-13T15:21:31+0000",
-      "insights": {
-        "views": 23,
-        "reach": 17,
-        "likes": 4,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 4,
-        "ig_reels_avg_watch_time": 5222,
-        "ig_reels_video_view_total_time": 99223
-      }
     }
   ],
   "follower_country": {
@@ -338,7 +338,7 @@
         "title": "Erişilen hesaplar",
         "description": "Reklamlarda görenler dahil olmak üzere içeriklerini en az bir kez gören tekil hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Erişim, gösterimlerden farklıdır. İçeriğini aynı hesapların birden fazla kez görmesi gösterimlere dahil edilirken erişime dahil edilmez. Bu ölçüm tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 2282
+          "value": 2398
         }
       },
       {
@@ -348,7 +348,7 @@
         "title": "Görüntülemeler",
         "description": "İçeriğinin oynatılma veya gösterilme sayısı. İçeriklere Reels videoları, gönderiler ve hikayeler dahildir.",
         "total_value": {
-          "value": 3838
+          "value": 3962
         }
       },
       {
@@ -358,7 +358,7 @@
         "title": "Etkileşimde bulunan hesaplar",
         "description": "Reklamlarda etkileşimde bulunanlar dahil olmak üzere içeriklerinle etkileşimde bulunan hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Etkileşimlere beğenmeler, kaydetmeler, yorumlar, paylaşımlar veya yanıtlar gibi eylemler dahil olabilir. Bu ölçümler tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 31
+          "value": 33
         }
       },
       {
@@ -368,13 +368,13 @@
         "title": "İçerik etkileşimleri",
         "description": "Öne çıkan içeriklerdeki tüm etkileşimler dahil olmak üzere gönderi etkileşimlerinin, Reels videosu etkileşimlerinin, video etkileşimlerinin ve canlı video etkileşimlerinin toplam sayısı.",
         "total_value": {
-          "value": 158
+          "value": 160
         }
       }
     ],
     "paging": {
-      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1792990882&until=1795410082",
-      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797829284&until=1800248484"
+      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1793017743&until=1795436943",
+      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797856145&until=1800275345"
     }
   }
 }

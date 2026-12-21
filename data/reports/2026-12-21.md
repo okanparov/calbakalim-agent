@@ -88,9 +88,9 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts: 1.022 / 1.015 / 0.745 / 0.46 / 0.022
 
 ## Son yüklemeler
-- 2026-12-20 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 395 izlenme, 1 yorum
+- 2026-12-20 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 398 izlenme, 1 yorum
 - 2026-12-19 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 0 izlenme, 0 yorum
-- 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 26 izlenme, 1 yorum
+- 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 28 izlenme, 1 yorum
 - 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 83 izlenme, 3 yorum
 - 2026-12-18 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 0 izlenme, 0 yorum
 - 2026-12-18 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 0 izlenme, 0 yorum
