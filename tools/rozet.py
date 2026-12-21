@@ -21,7 +21,7 @@ import cairocffi as cairo  # noqa: E402
 import shorts_kare as K  # noqa: E402
 
 METIN = {"youtube": "ABONE OL", "sosyal": "TAKİP ET"}
-X, Y = 34, 150          # rozetin sol üst köşesi (1080×1920 karede)
+X, Y = 34, 128          # rozetin sol üst köşesi (1080×1920 karede); kapışma şeridine değmesin diye 128
 RW, RH = 262, 150       # rozet alanı (gölge payı dahil)
 
 

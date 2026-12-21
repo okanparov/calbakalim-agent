@@ -94,7 +94,7 @@ def main():
              "  1) MP4'ü seç  2) Başlık/açıklama/etiketleri yapıştır",
              "  3) Kitle: 'Hayır, çocuklar için yapılmadı'  4) Kategori: Eğlence",
              "  5) Görünürlük → PLANLA → aşağıdaki tarih ve saati gir (Türkiye saati)", "",
-             "Aynı MP4 Instagram Reels ve TikTok'ta da kullanılır (açıklamaları aşağıda):",
+             "YouTube'a <ad>.mp4 (köşede ABONE OL rozeti), Instagram Reels ve TikTok'a <ad>_sosyal.mp4 (TAKİP ET rozeti) yüklenir:",
              "  - Instagram: Reels olarak paylaş; uygulamada 'Planla' ile aynı saate ayarlayabilirsin.",
              f"  - TikTok: tiktok.com/tiktokstudio → Yükle → 'Planla' ile TikTok saatine ayarla (varsayılan {TT_SAAT} TR).",
              "    TikTok zamanlayıcısı bilgisayarın saat dilimini kullanır: İngiltere saati = Türkiye saati − 3.",
@@ -113,7 +113,7 @@ def main():
             used.append({"anahtar": f"S{sezon}-{r['no']}", "sanatci": r["sanatci"], "sarki": r["sarki"],
                          "yil": r["yil"], "video": v["ad"], "hafta": hafta})
         lines += ["-" * 48,
-                  f"{v['ad']}.mp4   →   {v['tarih']} saat {v['saat']}", "",
+                  f"{v['ad']}.mp4 (YouTube) · {v['ad']}_sosyal.mp4 (Instagram/TikTok)   →   {v['tarih']} saat {v['saat']}", "",
                   "BAŞLIK:", v["baslik"], "",
                   "AÇIKLAMA:", v["aciklama"].strip(), "", kunye(rows), "", CTA, "",
                   "ETİKETLER:", ", ".join(v["etiketler"]), "",
@@ -122,8 +122,12 @@ def main():
                   f"TIKTOK AÇIKLAMASI (TikTok'ta {v['tarih']} saat {v.get('tt_saat', TT_SAAT)} TR = {int(v.get('tt_saat', TT_SAAT)[:2]) - 3:02d}{v.get('tt_saat', TT_SAAT)[2:]} UK):", f"{v.get('baslik_sosyal', v['baslik'])} {social_text(v)}", "",
                   "Çok yakında! İlk 100 kişiye %50 indirim, link profilde 🔗 " + v.get("tt_etiketler", TAGS_TT), "",
                   "Sorulan şarkılar: " + "; ".join(f"{r['sanatci']} – {r['sarki']} ({r['yil']})" for r in rows), ""]
-        # MP4'ü klasörün en üstüne kolay bulunsun diye kopyala
-        shutil.copy(out / v["ad"] / f"{v['ad']}.mp4", out / f"{v['ad']}.mp4")
+        # Köşe rozeti (22 Ara kullanıcı kararı): YouTube'a ABONE OL, Instagram/TikTok'a TAKİP ET; klasörün en üstüne
+        ham = out / v["ad"] / f"{v['ad']}.mp4"
+        subprocess.run([sys.executable, str(ROOT / "tools" / "rozet.py"), str(ham), "--cikti",
+                        str(out / f"{v['ad']}_sosyal.mp4"), "--platform", "sosyal"], check=True, capture_output=True)
+        subprocess.run([sys.executable, str(ROOT / "tools" / "rozet.py"), str(ham)], check=True, capture_output=True)
+        shutil.copy(ham, out / f"{v['ad']}.mp4")
     (out / "YUKLEME_REHBERI.txt").write_text("\n".join(lines), encoding="utf-8")
     USED.write_text(json.dumps(used, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     z = shutil.make_archive(str(ROOT / "out" / hafta), "zip", ROOT / "out", hafta)

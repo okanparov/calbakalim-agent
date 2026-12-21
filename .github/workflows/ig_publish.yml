@@ -47,17 +47,9 @@ jobs:
         if: steps.kontrol.outputs.var == 'true'
         run: |
           pip install -r requirements.txt
-          # Video depoda hazır değilse üretmek için gerekenler
-          if python3 - <<'PY'
-          import json, pathlib, sys
-          q = json.loads(pathlib.Path("data/instagram/yayin_sirasi.json").read_text())
-          eksik = [x for x in q if x.get("durum") == "bekliyor" and not pathlib.Path(f"data/instagram/videolar/{x['ad']}.mp4").exists()]
-          sys.exit(0 if eksik else 1)
-          PY
-          then
-            sudo apt-get install -y -qq ffmpeg poppler-utils > /dev/null
-            pip install cairocffi pillow
-          fi
+          # Video üretmek ve "TAKİP ET ve destekle!" rozetini eklemek için (22 Ara: rozet her Reels'e eklenir)
+          sudo apt-get install -y -qq ffmpeg poppler-utils > /dev/null
+          pip install cairocffi pillow
       - name: Yayınla
         if: steps.kontrol.outputs.var == 'true'
         run: python scripts/ig_publish.py ${{ steps.kontrol.outputs.mod == 'dene' && 'dene' || '' }}

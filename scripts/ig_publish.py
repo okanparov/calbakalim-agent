@@ -22,7 +22,32 @@ from agent.common import DATA, ROOT, read_json, write_json  # noqa: E402
 Q = DATA / "instagram" / "yayin_sirasi.json"
 
 
+def rozetle(path, ad):
+    """Reels'e baştan sona "TAKİP ET ve destekle!" rozeti (22 Ara kullanıcı kararı; tools/rozet.py).
+    Depodaki hazır MP4 değişmez, rozetli kopya out/ig_rozet/ altına yazılır. Rozet eklenemezse rozetsiz yayınlanır."""
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import rozet
+        hedef = ROOT / "out" / "ig_rozet" / f"{ad}.mp4"
+        hedef.parent.mkdir(parents=True, exist_ok=True)
+        return rozet.ekle(path, hedef, "sosyal")
+    except Exception as e:  # noqa: BLE001
+        print(f"UYARI {ad}: rozet eklenemedi, rozetsiz yayınlanıyor: {e}")
+        return path
+
+
+ROZETSIZ_TUR = {"emoji", "masa"}  # sol üst köşeleri dolu (başlık/masa üst bilgisi); rozet bu araçların kendi düzenine eklenecek
+
+
 def render(item):
+    """Videoyu bulur/üretir; rozetli kopyasını döndürür (emoji/masa türleri ya da "rozet": false hariç)."""
+    path = _render(item)
+    if item.get("rozet") is False or item.get("tur") in ROZETSIZ_TUR:
+        return path
+    return rozetle(path, item["ad"])
+
+
+def _render(item):
     ad = item["ad"]
     hazir = DATA / "instagram" / "videolar" / f"{ad}.mp4"   # önceden üretilip depoya konmuş video
     if hazir.exists():
