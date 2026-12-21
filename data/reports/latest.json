@@ -1,36 +1,25 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "period": [
-    "2026-11-22",
-    "2026-12-19"
+    "2026-11-23",
+    "2026-12-20"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 43,
-    "total_views": 7996,
-    "videos": 10
+    "total_views": 8397,
+    "videos": 11
   },
   "summary": {
-    "views": 6456,
-    "watch_minutes": 694,
-    "subs_net": 23,
-    "likes": 45,
-    "comments": 17,
+    "views": 7844,
+    "watch_minutes": 764,
+    "subs_net": 37,
+    "likes": 64,
+    "comments": 18,
     "shares": 1
   },
   "daily": [
-    {
-      "day": "2026-11-22",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-23",
       "views": 0,
@@ -286,7 +275,7 @@
     },
     {
       "day": "2026-12-16",
-      "views": 457,
+      "views": 456,
       "estimatedMinutesWatched": 26,
       "averageViewDuration": 16,
       "subscribersGained": 0,
@@ -305,15 +294,26 @@
       "likes": 11,
       "comments": 1,
       "shares": 1
+    },
+    {
+      "day": "2026-12-18",
+      "views": 1389,
+      "estimatedMinutesWatched": 70,
+      "averageViewDuration": 21,
+      "subscribersGained": 26,
+      "subscribersLost": 12,
+      "likes": 19,
+      "comments": 1,
+      "shares": 0
     }
   ],
   "top_videos": [
     {
       "video": "SaXKgfKMfhs",
-      "views": 3052,
-      "estimatedMinutesWatched": 292,
-      "averageViewPercentage": 55.95,
-      "likes": 12,
+      "views": 4317,
+      "estimatedMinutesWatched": 357,
+      "averageViewPercentage": 56.38999999999999,
+      "likes": 29,
       "comments": 2,
       "subscribersGained": 0,
       "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
@@ -322,7 +322,7 @@
     },
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1237,
+      "views": 1238,
       "estimatedMinutesWatched": 173,
       "averageViewPercentage": 51.019999999999996,
       "likes": 10,
@@ -334,7 +334,7 @@
     },
     {
       "video": "r5VN-ISzaD4",
-      "views": 1134,
+      "views": 1135,
       "estimatedMinutesWatched": 137,
       "averageViewPercentage": 49.6,
       "likes": 11,
@@ -346,9 +346,9 @@
     },
     {
       "video": "5Q89_43nopc",
-      "views": 450,
-      "estimatedMinutesWatched": 22,
-      "averageViewPercentage": 40.57,
+      "views": 451,
+      "estimatedMinutesWatched": 23,
+      "averageViewPercentage": 40.33,
       "likes": 1,
       "comments": 1,
       "subscribersGained": 0,
@@ -381,10 +381,22 @@
       "duration": "PT38S"
     },
     {
-      "video": "p5mpTW_sPyQ",
-      "views": 58,
+      "video": "ijuZuh1ms-Y",
+      "views": 78,
       "estimatedMinutesWatched": 3,
-      "averageViewPercentage": 47.63,
+      "averageViewPercentage": 62.22,
+      "likes": 1,
+      "comments": 1,
+      "subscribersGained": 0,
+      "title": "4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır",
+      "published": "2026-12-18",
+      "duration": "PT47S"
+    },
+    {
+      "video": "p5mpTW_sPyQ",
+      "views": 61,
+      "estimatedMinutesWatched": 3,
+      "averageViewPercentage": 44.14,
       "likes": 0,
       "comments": 1,
       "subscribersGained": 0,
@@ -394,10 +406,10 @@
     },
     {
       "video": "SldhBRN_na4",
-      "views": 21,
-      "estimatedMinutesWatched": 0,
-      "averageViewPercentage": 34.76,
-      "likes": 1,
+      "views": 60,
+      "estimatedMinutesWatched": 3,
+      "averageViewPercentage": 51.84000000000001,
+      "likes": 2,
       "comments": 1,
       "subscribersGained": 0,
       "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
@@ -408,22 +420,22 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 4102,
-      "estimatedMinutesWatched": 550
+      "views": 4200,
+      "estimatedMinutesWatched": 554
     },
     {
       "insightTrafficSourceType": "ADVERTISING",
-      "views": 1971,
-      "estimatedMinutesWatched": 97
+      "views": 3211,
+      "estimatedMinutesWatched": 161
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 292,
-      "estimatedMinutesWatched": 28
+      "views": 306,
+      "estimatedMinutesWatched": 29
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 67,
+      "views": 77,
       "estimatedMinutesWatched": 16
     },
     {
@@ -438,8 +450,8 @@
     },
     {
       "insightTrafficSourceType": "NOTIFICATION",
-      "views": 1,
-      "estimatedMinutesWatched": 0
+      "views": 3,
+      "estimatedMinutesWatched": 1
     },
     {
       "insightTrafficSourceType": "SOUND_PAGE",
@@ -490,6 +502,10 @@
       "views": 3
     },
     {
+      "insightTrafficSourceDetail": "blok3 uzi",
+      "views": 3
+    },
+    {
       "insightTrafficSourceDetail": "emre chef ile asmr",
       "views": 3
     },
@@ -506,15 +522,15 @@
       "views": 3
     },
     {
+      "insightTrafficSourceDetail": "yonca evcimik",
+      "views": 3
+    },
+    {
       "insightTrafficSourceDetail": "şarkı tahmin etmece",
       "views": 3
     },
     {
       "insightTrafficSourceDetail": "altı üstü istanbul'un şarkıları",
-      "views": 2
-    },
-    {
-      "insightTrafficSourceDetail": "blok3 uzi",
       "views": 2
     },
     {
@@ -548,13 +564,17 @@
     {
       "insightTrafficSourceDetail": "maşa ile koca ayı hikayesi",
       "views": 2
-    },
-    {
-      "insightTrafficSourceDetail": "mete kayagil",
-      "views": 2
     }
   ],
   "recent_uploads": [
+    {
+      "video": "Bscad2qL-8I",
+      "title": "Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?",
+      "published": "2026-12-20",
+      "views": 395,
+      "likes": 1,
+      "comments": 1
+    },
     {
       "video": "KArLof5eqtw",
       "title": "❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts",
@@ -567,17 +587,17 @@
       "video": "GI2KMBdSD5U",
       "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
       "published": "2026-12-19",
-      "views": 10,
-      "likes": 0,
-      "comments": 0
+      "views": 26,
+      "likes": 1,
+      "comments": 1
     },
     {
       "video": "ijuZuh1ms-Y",
       "title": "4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır",
       "published": "2026-12-18",
-      "views": 82,
+      "views": 83,
       "likes": 1,
-      "comments": 2
+      "comments": 3
     },
     {
       "video": "X6U2UG4ZOs8",
@@ -596,14 +616,6 @@
       "comments": 0
     },
     {
-      "video": "Bscad2qL-8I",
-      "title": "Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?",
-      "published": "2026-12-18",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "video": "veIXD45HetE",
       "title": "Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin?",
       "published": "2026-12-18",
@@ -615,7 +627,7 @@
       "video": "SldhBRN_na4",
       "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
       "published": "2026-12-17",
-      "views": 77,
+      "views": 80,
       "likes": 2,
       "comments": 1
     },
@@ -623,7 +635,7 @@
       "video": "5Q89_43nopc",
       "title": "Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk",
       "published": "2026-12-16",
-      "views": 451,
+      "views": 452,
       "likes": 1,
       "comments": 1
     },
@@ -631,7 +643,7 @@
       "video": "wULYZl_6XjQ",
       "title": "Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts",
       "published": "2026-12-15",
-      "views": 324,
+      "views": 330,
       "likes": 7,
       "comments": 1
     }
@@ -639,8 +651,8 @@
   "countries": [
     {
       "country": "TR",
-      "views": 5450,
-      "estimatedMinutesWatched": 566
+      "views": 6713,
+      "estimatedMinutesWatched": 631
     },
     {
       "country": "AZ",
@@ -657,84 +669,89 @@
     {
       "ageGroup": "age13-17",
       "gender": "female",
-      "viewerPercentage": 28.9
+      "viewerPercentage": 30.5
     },
     {
       "ageGroup": "age13-17",
       "gender": "male",
-      "viewerPercentage": 26.5
+      "viewerPercentage": 29
     },
     {
       "ageGroup": "age25-34",
       "gender": "female",
+      "viewerPercentage": 8.7
+    },
+    {
+      "ageGroup": "age25-34",
+      "gender": "male",
+      "viewerPercentage": 10.5
+    },
+    {
+      "ageGroup": "age35-44",
+      "gender": "female",
+      "viewerPercentage": 9.6
+    },
+    {
+      "ageGroup": "age35-44",
+      "gender": "male",
       "viewerPercentage": 9.5
     },
     {
-      "ageGroup": "age25-34",
-      "gender": "male",
-      "viewerPercentage": 11.5
-    },
-    {
-      "ageGroup": "age35-44",
+      "ageGroup": "age45-54",
       "gender": "female",
-      "viewerPercentage": 10.6
-    },
-    {
-      "ageGroup": "age35-44",
-      "gender": "male",
-      "viewerPercentage": 10.4
+      "viewerPercentage": 1.1
     },
     {
       "ageGroup": "age45-54",
-      "gender": "female",
+      "gender": "male",
       "viewerPercentage": 1.2
-    },
-    {
-      "ageGroup": "age45-54",
-      "gender": "male",
-      "viewerPercentage": 1.4
     }
   ],
   "engaged_views": [
     {
       "video": "SaXKgfKMfhs",
-      "views": 3052,
-      "engagedViews": 677
+      "views": 4317,
+      "engagedViews": 779
     },
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1237,
+      "views": 1238,
       "engagedViews": 460
     },
     {
       "video": "r5VN-ISzaD4",
-      "views": 1134,
+      "views": 1135,
       "engagedViews": 364
     },
     {
       "video": "5Q89_43nopc",
-      "views": 450,
-      "engagedViews": 68
+      "views": 451,
+      "engagedViews": 69
     },
     {
       "video": "wULYZl_6XjQ",
-      "views": 324,
-      "engagedViews": 138
+      "views": 322,
+      "engagedViews": 137
     },
     {
       "video": "PAgEFfCpix8",
-      "views": 182,
+      "views": 181,
       "engagedViews": 54
     },
     {
+      "video": "ijuZuh1ms-Y",
+      "views": 78,
+      "engagedViews": 5
+    },
+    {
       "video": "p5mpTW_sPyQ",
-      "views": 58,
-      "engagedViews": 11
+      "views": 61,
+      "engagedViews": 12
     },
     {
       "video": "SldhBRN_na4",
-      "views": 21,
-      "engagedViews": 4
+      "views": 60,
+      "engagedViews": 8
     }
   ],
   "retention": [
@@ -742,14 +759,14 @@
       "video": "SaXKgfKMfhs",
       "points": 100,
       "seconds": 36,
-      "at_1s": 1.058,
-      "at_2s": 1.05,
+      "at_1s": 1.059,
+      "at_2s": 1.045,
       "at_05": 1.046,
-      "at_10": 1.043,
-      "at_25": 0.836,
-      "at_50": 0.513,
-      "at_75": 0.385,
-      "at_100": 0.067
+      "at_10": 1.032,
+      "at_25": 0.846,
+      "at_50": 0.523,
+      "at_75": 0.382,
+      "at_100": 0.072
     },
     {
       "video": "JB_9Xn1pnj8",
@@ -783,12 +800,12 @@
       "seconds": 36,
       "at_1s": 1.073,
       "at_2s": 1.029,
-      "at_05": 1.044,
-      "at_10": 1.015,
-      "at_25": 0.529,
-      "at_50": 0.279,
-      "at_75": 0.206,
-      "at_100": 0.088
+      "at_05": 1.043,
+      "at_10": 1.014,
+      "at_25": 0.536,
+      "at_50": 0.275,
+      "at_75": 0.203,
+      "at_100": 0.087
     },
     {
       "video": "wULYZl_6XjQ",
