@@ -118,5 +118,33 @@
     "not": "18 Ara 18:27'den beri: +123.74 TL, +339 gösterim, +82 görüntüleme, +2 abone (~1509 TL/1000 görüntüleme). Kanal abonesi aynı sürede 28 → 46; 82 görüntülemeden 18 abone olası değil, artışın çoğunun kaynağı belirsiz. Kullanıcıya durdurma önerildi (kalan ~276 TL); karar kullanıcıda."
    }
   ]
+ },
+ {
+  "platform": "instagram",
+  "video": "yil2026_01 – 5 şarkı: Hangisi 2026'da çıktı?",
+  "tarih": "2026-12-22",
+  "sure_gun": 4,
+  "butce": "günlük 2 GBP × 4 gün = 8 GBP",
+  "hedef_ulke": "Türkiye",
+  "hedef_sehirler": [
+   "İstanbul",
+   "Ankara",
+   "İzmir",
+   "Antalya"
+  ],
+  "ilgi_alanlari": [
+   "müzik",
+   "kutu oyunu",
+   "aile kutu oyunu"
+  ],
+  "baslangic": {
+   "kaynak": "kullanıcı, 22 Ara (organik, yayından ~1 gün sonra)",
+   "izlenme": 154,
+   "atlama_orani": 52.4,
+   "ort_izleme_sn": 10,
+   "hesap_takipci": 41
+  },
+  "durum": "incelemede (22 Ara, kullanıcı)",
+  "not": "Gerekçe: Instagram'da tutma YouTube ile aynı (~%48–53), darboğaz erişim. Organik taban 154 izlenme / 41 takipçi: üstü tanıtım sayılır. Ölçüt: TL(£)/takipçi, Türkiye oranı, ort. izleme; YouTube tanıtımı (video03) ~112 TL/abone idi."
  }
 ]
