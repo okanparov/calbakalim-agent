@@ -41,7 +41,7 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Sezon 2 (Türkçe Rock) da kullanılabilir (`"sezon": 2`). Kart ön yüzleri iki sezonda aynı (kart N'nin yılı iki sezonda da aynı),
   yani cevap kartı doğru çıkar. İki sezonda 99 ortak şarkı var: `haftalik_paket.py` tekrarı ad+sanatçı ile de engeller.
 - Ses tonu: samimi, esprili, sıcak; "sen" diliyle. Emoji az ve yerinde. Asla küçümseyici değil.
-- Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun
+- Web: calbakalim.com · Instagram/TikTok: @calbakalimoyun · YouTube: @CalBakalimOyun (https://youtube.com/@calbakalimoyun)
 - WhatsApp kanalı (lansman indirimi): https://whatsapp.com/channel/0029VbEUkmh5K3zLjm4cE22Z
   Video açıklamalarına ve satın alma sorusu soran yorum cevaplarına bu linki doğrudan koy.
 - **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için WhatsApp kanalına yönlendir (teklif: lansmanda indirim kodu kanalda paylaşılacak, **kodu ilk kullanan 100 kişiye %50 indirim**; kodun ikas'ta 100 kullanım sınırıyla açılması kullanıcıda); "sipariş ver", fiyat veya tarih verme.
@@ -113,6 +113,8 @@ Kanalı kullanıcı elle yönetir (API yok); takipçilerin kimliği görünmez, 
 Günlük görevde: plandaki gönderilerden o gün atılacak olan varsa, 5 satırlık özetten AYRI bir SendUserMessage ile kopyala-yapıştır
 hazır metin olarak gönder (kullanıcı 23 Ara: "senin mesajlarını bekleyeceğim"). Resmi kanal API'si yok; resmi olmayan ağ geçitleri
 (bağlı cihaz) numarayı riske attığı için kullanılmaz.
+Ayda bir (yalnızca) tek satırlık YouTube abone hatırlatması ekle, ayrı bir günde: "Her akşam 19:00'da YouTube'da yeni bulmaca… abone ol:
+https://youtube.com/@calbakalimoyun 🔔". Kanal lansman/indirim kanalıdır; tanıtım gönderisiyle doldurma (23 Ara kararı).
 
 ### Haftalık video paketi (pazartesi, haftalık plandan hemen sonra)
 1. Haftanın planındaki **yıl bulmacası** videoları için `plans/<yıl>-W<hafta>-videolar.json` yaz
