@@ -110,6 +110,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 videolarına göre 2–3 hazır WhatsApp kanal gönderisi yaz (gün + metin + varsa link): haftanın sorusu (o günkü YouTube videosu linkiyle),
 önceki sorunun cevabı, kamera arkası/kutu/uygulama, özel gün. Kısa, samimi; teklif her zaman "ilk 100 kişiye %50, kod lansman günü kanalda".
 Kanalı kullanıcı elle yönetir (API yok); takipçilerin kimliği görünmez, yalnızca sayı ve gönderi başı görüntülenme.
+Günlük görevde: plandaki gönderilerden o gün atılacak olan varsa, 5 satırlık özetten AYRI bir SendUserMessage ile kopyala-yapıştır
+hazır metin olarak gönder (kullanıcı 23 Ara: "senin mesajlarını bekleyeceğim"). Resmi kanal API'si yok; resmi olmayan ağ geçitleri
+(bağlı cihaz) numarayı riske attığı için kullanılmaz.
 
 ### Haftalık video paketi (pazartesi, haftalık plandan hemen sonra)
 1. Haftanın planındaki **yıl bulmacası** videoları için `plans/<yıl>-W<hafta>-videolar.json` yaz
