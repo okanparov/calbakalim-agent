@@ -1,36 +1,25 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "period": [
-    "2026-11-23",
-    "2026-12-20"
+    "2026-11-24",
+    "2026-12-21"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 43,
-    "total_views": 8397,
-    "videos": 11
+    "total_views": 9123,
+    "videos": 12
   },
   "summary": {
-    "views": 7844,
-    "watch_minutes": 764,
-    "subs_net": 37,
-    "likes": 64,
+    "views": 7996,
+    "watch_minutes": 776,
+    "subs_net": 43,
+    "likes": 77,
     "comments": 18,
     "shares": 1
   },
   "daily": [
-    {
-      "day": "2026-11-23",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-24",
       "views": 0,
@@ -286,7 +275,7 @@
     },
     {
       "day": "2026-12-17",
-      "views": 2029,
+      "views": 2004,
       "estimatedMinutesWatched": 101,
       "averageViewDuration": 26,
       "subscribersGained": 9,
@@ -305,15 +294,26 @@
       "likes": 19,
       "comments": 1,
       "shares": 0
+    },
+    {
+      "day": "2026-12-19",
+      "views": 177,
+      "estimatedMinutesWatched": 12,
+      "averageViewDuration": 12,
+      "subscribersGained": 28,
+      "subscribersLost": 22,
+      "likes": 13,
+      "comments": 0,
+      "shares": 0
     }
   ],
   "top_videos": [
     {
       "video": "SaXKgfKMfhs",
-      "views": 4317,
-      "estimatedMinutesWatched": 357,
-      "averageViewPercentage": 56.38999999999999,
-      "likes": 29,
+      "views": 4435,
+      "estimatedMinutesWatched": 367,
+      "averageViewPercentage": 55.50999999999999,
+      "likes": 42,
       "comments": 2,
       "subscribersGained": 0,
       "title": "manifest, UZI, BLOK3, Ezhel… Bu şarkılar hangi yıl çıktı? 🔥 Sonuncusu herkesi yanıltıyor",
@@ -322,7 +322,7 @@
     },
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1238,
+      "views": 1239,
       "estimatedMinutesWatched": 173,
       "averageViewPercentage": 51.019999999999996,
       "likes": 10,
@@ -358,9 +358,9 @@
     },
     {
       "video": "wULYZl_6XjQ",
-      "views": 322,
-      "estimatedMinutesWatched": 45,
-      "averageViewPercentage": 49.1,
+      "views": 324,
+      "estimatedMinutesWatched": 46,
+      "averageViewPercentage": 49.07,
       "likes": 7,
       "comments": 1,
       "subscribersGained": 0,
@@ -382,15 +382,27 @@
     },
     {
       "video": "ijuZuh1ms-Y",
-      "views": 78,
+      "views": 82,
       "estimatedMinutesWatched": 3,
-      "averageViewPercentage": 62.22,
+      "averageViewPercentage": 52.73,
       "likes": 1,
       "comments": 1,
       "subscribersGained": 0,
       "title": "4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır",
       "published": "2026-12-18",
       "duration": "PT47S"
+    },
+    {
+      "video": "SldhBRN_na4",
+      "views": 77,
+      "estimatedMinutesWatched": 3,
+      "averageViewPercentage": 52.73,
+      "likes": 2,
+      "comments": 1,
+      "subscribersGained": 0,
+      "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
+      "published": "2026-12-17",
+      "duration": "PT36S"
     },
     {
       "video": "p5mpTW_sPyQ",
@@ -405,33 +417,33 @@
       "duration": "PT29S"
     },
     {
-      "video": "SldhBRN_na4",
-      "views": 60,
-      "estimatedMinutesWatched": 3,
-      "averageViewPercentage": 51.84000000000001,
-      "likes": 2,
-      "comments": 1,
+      "video": "GI2KMBdSD5U",
+      "views": 10,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 36.34,
+      "likes": 0,
+      "comments": 0,
       "subscribersGained": 0,
-      "title": "Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts",
-      "published": "2026-12-17",
+      "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
+      "published": "2026-12-19",
       "duration": "PT36S"
     }
   ],
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 4200,
+      "views": 4215,
       "estimatedMinutesWatched": 554
     },
     {
       "insightTrafficSourceType": "ADVERTISING",
-      "views": 3211,
-      "estimatedMinutesWatched": 161
+      "views": 3353,
+      "estimatedMinutesWatched": 172
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 306,
-      "estimatedMinutesWatched": 29
+      "views": 326,
+      "estimatedMinutesWatched": 31
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -494,6 +506,10 @@
       "views": 4
     },
     {
+      "insightTrafficSourceDetail": "yonca evcimik",
+      "views": 4
+    },
+    {
       "insightTrafficSourceDetail": "altı üstü istanbul",
       "views": 3
     },
@@ -518,16 +534,24 @@
       "views": 3
     },
     {
-      "insightTrafficSourceDetail": "uzi",
+      "insightTrafficSourceDetail": "murat boz",
       "views": 3
     },
     {
-      "insightTrafficSourceDetail": "yonca evcimik",
+      "insightTrafficSourceDetail": "reynmen",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "uzi",
       "views": 3
     },
     {
       "insightTrafficSourceDetail": "şarkı tahmin etmece",
       "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "2000ler türkçe pop",
+      "views": 2
     },
     {
       "insightTrafficSourceDetail": "altı üstü istanbul'un şarkıları",
@@ -552,26 +576,22 @@
     {
       "insightTrafficSourceDetail": "gunesin dogdugu yer",
       "views": 2
-    },
-    {
-      "insightTrafficSourceDetail": "konsolog",
-      "views": 2
-    },
-    {
-      "insightTrafficSourceDetail": "manifest",
-      "views": 2
-    },
-    {
-      "insightTrafficSourceDetail": "maşa ile koca ayı hikayesi",
-      "views": 2
     }
   ],
   "recent_uploads": [
     {
+      "video": "114xbbM03kE",
+      "title": "5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…",
+      "published": "2026-12-21",
+      "views": 755,
+      "likes": 5,
+      "comments": 2
+    },
+    {
       "video": "Bscad2qL-8I",
       "title": "Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?",
       "published": "2026-12-20",
-      "views": 398,
+      "views": 397,
       "likes": 1,
       "comments": 1
     },
@@ -587,7 +607,7 @@
       "video": "GI2KMBdSD5U",
       "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
       "published": "2026-12-19",
-      "views": 28,
+      "views": 33,
       "likes": 1,
       "comments": 1
     },
@@ -602,14 +622,6 @@
     {
       "video": "X6U2UG4ZOs8",
       "title": "Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin?",
-      "published": "2026-12-18",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video": "114xbbM03kE",
-      "title": "5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…",
       "published": "2026-12-18",
       "views": 0,
       "likes": 0,
@@ -651,8 +663,8 @@
   "countries": [
     {
       "country": "TR",
-      "views": 6713,
-      "estimatedMinutesWatched": 631
+      "views": 6855,
+      "estimatedMinutesWatched": 641
     },
     {
       "country": "AZ",
@@ -710,12 +722,12 @@
   "engaged_views": [
     {
       "video": "SaXKgfKMfhs",
-      "views": 4317,
-      "engagedViews": 779
+      "views": 4435,
+      "engagedViews": 813
     },
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1238,
+      "views": 1239,
       "engagedViews": 460
     },
     {
@@ -730,8 +742,8 @@
     },
     {
       "video": "wULYZl_6XjQ",
-      "views": 322,
-      "engagedViews": 137
+      "views": 324,
+      "engagedViews": 138
     },
     {
       "video": "PAgEFfCpix8",
@@ -740,8 +752,13 @@
     },
     {
       "video": "ijuZuh1ms-Y",
-      "views": 78,
-      "engagedViews": 5
+      "views": 82,
+      "engagedViews": 6
+    },
+    {
+      "video": "SldhBRN_na4",
+      "views": 77,
+      "engagedViews": 9
     },
     {
       "video": "p5mpTW_sPyQ",
@@ -749,9 +766,9 @@
       "engagedViews": 12
     },
     {
-      "video": "SldhBRN_na4",
-      "views": 60,
-      "engagedViews": 8
+      "video": "GI2KMBdSD5U",
+      "views": 10,
+      "engagedViews": 4
     }
   ],
   "retention": [
@@ -759,14 +776,14 @@
       "video": "SaXKgfKMfhs",
       "points": 100,
       "seconds": 36,
-      "at_1s": 1.059,
-      "at_2s": 1.045,
-      "at_05": 1.046,
-      "at_10": 1.032,
-      "at_25": 0.846,
-      "at_50": 0.523,
-      "at_75": 0.382,
-      "at_100": 0.072
+      "at_1s": 1.058,
+      "at_2s": 1.034,
+      "at_05": 1.041,
+      "at_10": 1.012,
+      "at_25": 0.829,
+      "at_50": 0.515,
+      "at_75": 0.375,
+      "at_100": 0.073
     },
     {
       "video": "JB_9Xn1pnj8",
@@ -812,12 +829,12 @@
       "points": 100,
       "seconds": 36,
       "at_1s": 1.022,
-      "at_2s": 1.015,
-      "at_05": 1.015,
+      "at_2s": 1.014,
+      "at_05": 1.014,
       "at_10": 1.0,
-      "at_25": 0.745,
-      "at_50": 0.46,
-      "at_75": 0.299,
+      "at_25": 0.746,
+      "at_50": 0.464,
+      "at_75": 0.297,
       "at_100": 0.022
     }
   ]
