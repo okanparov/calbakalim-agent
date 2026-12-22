@@ -145,7 +145,26 @@
    "hesap_takipci": 43,
    "hesap_takipci_not": "Kullanıcı, 22 Ara (reklam incelemedeyken). 21 Ara API raporu 41 gösteriyordu."
   },
-  "durum": "incelemede (22 Ara, kullanıcı)",
-  "not": "Gerekçe: Instagram'da tutma YouTube ile aynı (~%48–53), darboğaz erişim. Organik taban 154 izlenme / 41 takipçi: üstü tanıtım sayılır. Ölçüt: TL(£)/takipçi, Türkiye oranı, ort. izleme; YouTube tanıtımı (video03) ~112 TL/abone idi."
+  "durum": "yayında (22 Ara'da onaylandı, kullanıcı ekranı)",
+  "not": "Gerekçe: Instagram'da tutma YouTube ile aynı (~%48–53), darboğaz erişim. Organik taban 154 izlenme / 41 takipçi: üstü tanıtım sayılır. Ölçüt: TL(£)/takipçi, Türkiye oranı, ort. izleme; YouTube tanıtımı (video03) ~112 TL/abone idi.",
+  "ara_sonuclar": [
+   {
+    "zaman": "2026-12-23 ~00:52 TR (ekran 22 Ara 21:52 UK)",
+    "kaynak": "kullanıcı, Instagram Insights > Ad",
+    "hedef_turu": "Optimised mix",
+    "goruntuleme": 3648,
+    "erisim": 3149,
+    "etkilesim": 1786,
+    "3sn_oynatma": 1671,
+    "link_tiklama": 93,
+    "profil_ziyareti": 89,
+    "takip": 0,
+    "mesaj": 0,
+    "begeni": 17,
+    "paylasim": 5,
+    "harcama": null,
+    "not": "Organik taban 154 izlenme → ~3.650 (≈24 kat erişim). 3 sn oynatma/görüntüleme %46. 89 profil ziyaretinden 0 takip: profil takibe çevirmiyor. Link tıklamasının hedefi (WhatsApp mı, site mi) kullanıcıya soruldu; harcama bilinmiyor (~1 gün × 2 £ varsayımı). WhatsApp takipçi sayısıyla karşılaştır."
+   }
+  ]
  }
 ]
