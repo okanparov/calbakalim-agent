@@ -52,6 +52,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Başlangıç: 12 Aralık WhatsApp kanalı 0 takipçi. Kullanıcıdan haftalık takipçi sayısını iste, `data/whatsapp_takipci.json`a ekle ve raporda izle.
   Gönderim lansmanda yalnızca Türkiye içi (15 Aralık kararı; yurt dışı gönderim yok). Yurt dışından satın alma soranlara
   "şimdilik yalnızca Türkiye'ye gönderim planlanıyor" de; tarih/söz verme. Avrupa'daki izleyici (TikTok) hedef kitle değil.
+  **Takvim tahmini (kullanıcı, 23 Ara; söz değil, metinlerde tarih verme):** prototip en erken Ocak ortası kullanıcının elinde,
+  kutu satışa en erken Ocak sonu hazır. Planları buna göre yap: Ocak ortasına kadar bulmacalar, prototip gelince gerçek çekim (kutu açılışı, oyun gecesi),
+  satıştan önceki hafta geri sayım. Asıl ölçüt WhatsApp takipçisi (teklif "ilk 100 kişi"; 23 Ara: 7).
   (Kullanıcı satışın açıldığını söyleyince bu satırı güncelle.)
 - Sanatçı künyesi (14 Aralık kararı): YouTube açıklamasına "🎵 Bu videodaki şarkılar: @handle · …" satırı `haftalik_paket.py` ile otomatik eklenir.
   Resmi kanallar `brand/sanatci_kanallari.json`'da (emin olunmayan null → düz ad). Yeni sanatçı gelince `sanatci_kanal.yml`'i
