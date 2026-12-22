@@ -46,6 +46,9 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
   Video açıklamalarına ve satın alma sorusu soran yorum cevaplarına bu linki doğrudan koy.
 - **Satış durumu: henüz satışta DEĞİL.** Tüm metinlerde "çok yakında" de ve lansman indirimi için WhatsApp kanalına yönlendir (teklif: lansmanda indirim kodu kanalda paylaşılacak, **kodu ilk kullanan 100 kişiye %50 indirim**; kodun ikas'ta 100 kullanım sınırıyla açılması kullanıcıda); "sipariş ver", fiyat veya tarih verme.
   İndirim kodu lansman günü WhatsApp kanalında açıklanacak (kullanıcı teyidi, 12 Aralık). "%50 ilk 100 kişi" teklifi 12 Aralık kararı.
+  Uygulama yayında (kutu değil): iOS https://apps.apple.com/tr/app/id6842674444 (13 Ara), Android
+  https://play.google.com/store/apps/details?id=com.calbakalim.app (22 Ara). Uygulamayı denemek isteyene: calbakalim.com/inceleme'deki 10 örnek kart
+  (kullanıcı 22 Ara'da kanalda paylaştı). Oyunun kendisi (kart kutusu) hâlâ satışta değil.
   Başlangıç: 12 Aralık WhatsApp kanalı 0 takipçi. Kullanıcıdan haftalık takipçi sayısını iste, `data/whatsapp_takipci.json`a ekle ve raporda izle.
   Gönderim lansmanda yalnızca Türkiye içi (15 Aralık kararı; yurt dışı gönderim yok). Yurt dışından satın alma soranlara
   "şimdilik yalnızca Türkiye'ye gönderim planlanıyor" de; tarih/söz verme. Avrupa'daki izleyici (TikTok) hedef kitle değil.
@@ -103,6 +106,10 @@ Claude YouTube API'sine doğrudan bağlanmaz: sadece bu repodaki dosyaları okur
 `plans/<yıl>-W<hafta>.md` oluştur: geçen haftanın özeti (rapordan sayılarla), trendlerden 3 fikir,
 7 günlük paylaşım takvimi (Shorts ağırlıklı), her içerik için başlık, açıklama, etiketler, çekim notu.
 Özel günleri (yılbaşı, sevgililer günü, bayramlar, okul tatilleri) planlara dahil et.
+**WhatsApp kanalı gönderileri (23 Aralık, kullanıcı kararı: "WhatsApp'ı canlı tutalım"):** planın sonuna o haftanın
+videolarına göre 2–3 hazır WhatsApp kanal gönderisi yaz (gün + metin + varsa link): haftanın sorusu (o günkü YouTube videosu linkiyle),
+önceki sorunun cevabı, kamera arkası/kutu/uygulama, özel gün. Kısa, samimi; teklif her zaman "ilk 100 kişiye %50, kod lansman günü kanalda".
+Kanalı kullanıcı elle yönetir (API yok); takipçilerin kimliği görünmez, yalnızca sayı ve gönderi başı görüntülenme.
 
 ### Haftalık video paketi (pazartesi, haftalık plandan hemen sonra)
 1. Haftanın planındaki **yıl bulmacası** videoları için `plans/<yıl>-W<hafta>-videolar.json` yaz
