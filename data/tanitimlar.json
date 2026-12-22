@@ -162,8 +162,11 @@
     "mesaj": 0,
     "begeni": 17,
     "paylasim": 5,
-    "harcama": null,
-    "not": "Organik taban 154 izlenme → ~3.650 (≈24 kat erişim). 3 sn oynatma/görüntüleme %46. 89 profil ziyaretinden 0 takip: profil takibe çevirmiyor. Link tıklamasının hedefi (WhatsApp mı, site mi) kullanıcıya soruldu; harcama bilinmiyor (~1 gün × 2 £ varsayımı). WhatsApp takipçi sayısıyla karşılaştır."
+    "harcama": "2.27 GBP",
+    "not": "Organik taban 154 izlenme → ~3.650 (≈24 kat erişim). 3 sn oynatma/görüntüleme %46. 89 profil ziyaretinden 0 takip: profil takibe çevirmiyor. Link tıklamasının hedefi (WhatsApp mı, site mi) kullanıcıya soruldu; harcama 2,27 £ (kullanıcı). WhatsApp takipçi sayısıyla karşılaştır.",
+    "gbp_1000_goruntuleme": 0.62,
+    "gbp_link_tiklama": 0.024,
+    "gbp_profil_ziyareti": 0.026
    }
   ]
  }
