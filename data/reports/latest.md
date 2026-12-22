@@ -21,8 +21,8 @@
 - Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 10 izlenme, ort. %36 izlenme oranı
 
 ## Trafik kaynakları
-- SHORTS: 4215
-- ADVERTISING: 3353
+- SHORTS: 4214
+- ADVERTISING: 3344
 - YT_SEARCH: 326
 - YT_CHANNEL: 77
 - YT_OTHER_PAGE: 12
@@ -39,7 +39,6 @@
 - ibrahim tatlıses: 4
 - orhan gencebay: 4
 - sarkılar: 4
-- yonca evcimik: 4
 - altı üstü istanbul: 3
 - ayetel kürsi dinle: 3
 - blok3 uzi: 3
@@ -49,6 +48,7 @@
 - murat boz: 3
 - reynmen: 3
 - uzi: 3
+- yonca evcimik: 3
 - şarkı tahmin etmece: 3
 - 2000ler türkçe pop: 2
 - altı üstü istanbul'un şarkıları: 2
@@ -83,17 +83,17 @@
 
 ## İzleyiciyi elde tutma (1. sn / 2. sn / videonun %25 / %50 / %100 noktasında hâlâ izleyen oranı)
 Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüsü.
-- SaXKgfKMfhs: 1.058 / 1.034 / 0.829 / 0.515 / 0.073
+- SaXKgfKMfhs: 1.058 / 1.036 / 0.83 / 0.516 / 0.073
 - JB_9Xn1pnj8: 1.043 / 1.033 / 0.785 / 0.48 / 0.039
 - r5VN-ISzaD4: 1.03 / 1.014 / 0.712 / 0.459 / 0.038
 - Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk: 1.073 / 1.029 / 0.536 / 0.275 / 0.087
 - Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts: 1.022 / 1.014 / 0.746 / 0.464 / 0.022
 
 ## Son yüklemeler
-- 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 755 izlenme, 2 yorum
+- 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 809 izlenme, 2 yorum
 - 2026-12-20 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 397 izlenme, 1 yorum
 - 2026-12-19 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 0 izlenme, 0 yorum
-- 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 33 izlenme, 1 yorum
+- 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 35 izlenme, 1 yorum
 - 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 83 izlenme, 3 yorum
 - 2026-12-18 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 0 izlenme, 0 yorum
 - 2026-12-18 · Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin? — 0 izlenme, 0 yorum

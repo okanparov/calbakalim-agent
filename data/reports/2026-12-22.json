@@ -432,13 +432,13 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 4215,
+      "views": 4214,
       "estimatedMinutesWatched": 554
     },
     {
       "insightTrafficSourceType": "ADVERTISING",
-      "views": 3353,
-      "estimatedMinutesWatched": 172
+      "views": 3344,
+      "estimatedMinutesWatched": 171
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
@@ -506,10 +506,6 @@
       "views": 4
     },
     {
-      "insightTrafficSourceDetail": "yonca evcimik",
-      "views": 4
-    },
-    {
       "insightTrafficSourceDetail": "altı üstü istanbul",
       "views": 3
     },
@@ -543,6 +539,10 @@
     },
     {
       "insightTrafficSourceDetail": "uzi",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceDetail": "yonca evcimik",
       "views": 3
     },
     {
@@ -583,8 +583,8 @@
       "video": "114xbbM03kE",
       "title": "5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…",
       "published": "2026-12-21",
-      "views": 755,
-      "likes": 5,
+      "views": 809,
+      "likes": 6,
       "comments": 2
     },
     {
@@ -607,7 +607,7 @@
       "video": "GI2KMBdSD5U",
       "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
       "published": "2026-12-19",
-      "views": 33,
+      "views": 35,
       "likes": 1,
       "comments": 1
     },
@@ -777,11 +777,11 @@
       "points": 100,
       "seconds": 36,
       "at_1s": 1.058,
-      "at_2s": 1.034,
+      "at_2s": 1.036,
       "at_05": 1.041,
-      "at_10": 1.012,
-      "at_25": 0.829,
-      "at_50": 0.515,
+      "at_10": 1.014,
+      "at_25": 0.83,
+      "at_50": 0.516,
       "at_75": 0.375,
       "at_100": 0.073
     },
