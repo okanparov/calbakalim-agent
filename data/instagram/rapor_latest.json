@@ -1,34 +1,55 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "account": {
     "id": "17841413577936033",
     "followers_count": 43,
     "follows_count": 28,
-    "media_count": 25,
-    "name": "Cal Bakalim",
+    "media_count": 26,
+    "name": "Çal Bakalım 🎶 Şarkı Bulmacası",
     "username": "calbakalimoyun",
     "user_id": "17841413577936033"
   },
   "media": [
     {
+      "id": "17970099222289184",
+      "caption": "❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔\n\nEmojilerden şarkıyı bul, sonra yılını tahmin et. İpucundan önce mi bildin, sonra mı? Yorumlara yaz 👇\n\n🎶 Çal Bakalım: 300 Türkçe şarkı, tek soru: hangi yıl? Çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye lansmanda %50 indirim! Link profilde 🔗\n\n#emojibulmaca #şarkıtahmin #türkçepop #müziktesti #çalbakalım",
+      "comments_count": 0,
+      "like_count": 5,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhQb92LuoeL/",
+      "timestamp": "2026-12-22T16:03:21+0000",
+      "insights": {
+        "views": 285,
+        "reach": 201,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 6652,
+        "ig_reels_video_view_total_time": 1377111
+      }
+    },
+    {
       "id": "18156379765554089",
       "caption": "MFÖ mü, Yeni Türkü mü? 📻 80'lerin en sevilen iki grubu, hangisi önce çıktı?\n\nKaç tur bildin? Puanını yorumlara yaz 👇\n\n🎶 Çal Bakalım: Türkçe şarkılarla müzik kart oyunu, çok yakında!\nWhatsApp kanalımıza katılan ilk 100 kişiye %50 indirim 👉 link profilde\n\n#mfö #yenitürkü #80ler #nostalji #şarkıtahmin #çalbakalım",
       "comments_count": 0,
-      "like_count": 1,
+      "like_count": 4,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhP5oTsTTzN/",
       "timestamp": "2026-12-22T11:03:18+0000",
       "insights": {
-        "views": 92,
-        "reach": 73,
-        "likes": 1,
+        "views": 136,
+        "reach": 120,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4846,
-        "ig_reels_video_view_total_time": 353806
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4323,
+        "ig_reels_video_view_total_time": 523187
       }
     },
     {
@@ -41,15 +62,15 @@
       "permalink": "https://www.instagram.com/reel/DhN3MwMzXA9/",
       "timestamp": "2026-12-21T16:03:35+0000",
       "insights": {
-        "views": 156,
-        "reach": 123,
+        "views": 163,
+        "reach": 130,
         "likes": 5,
         "comments": 0,
         "shares": 1,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 10621,
-        "ig_reels_video_view_total_time": 1433859
+        "ig_reels_avg_watch_time": 10147,
+        "ig_reels_video_view_total_time": 1501852
       }
     },
     {
@@ -62,15 +83,15 @@
       "permalink": "https://www.instagram.com/reel/DhNN7sfMbNz/",
       "timestamp": "2026-12-21T10:02:59+0000",
       "insights": {
-        "views": 141,
-        "reach": 128,
+        "views": 150,
+        "reach": 136,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 7858,
-        "ig_reels_video_view_total_time": 997995
+        "ig_reels_avg_watch_time": 7901,
+        "ig_reels_video_view_total_time": 1066709
       }
     },
     {
@@ -83,15 +104,15 @@
       "permalink": "https://www.instagram.com/reel/DhLSnNdRQaT/",
       "timestamp": "2026-12-20T16:05:30+0000",
       "insights": {
-        "views": 131,
-        "reach": 109,
+        "views": 140,
+        "reach": 117,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 5105,
-        "ig_reels_video_view_total_time": 597379
+        "ig_reels_avg_watch_time": 4884,
+        "ig_reels_video_view_total_time": 625275
       }
     },
     {
@@ -104,15 +125,15 @@
       "permalink": "https://www.instagram.com/reel/DhKpJW4zxAQ/",
       "timestamp": "2026-12-20T10:03:05+0000",
       "insights": {
-        "views": 162,
-        "reach": 130,
+        "views": 168,
+        "reach": 136,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 5074,
-        "ig_reels_video_view_total_time": 674907
+        "ig_reels_avg_watch_time": 4923,
+        "ig_reels_video_view_total_time": 684420
       }
     },
     {
@@ -125,15 +146,15 @@
       "permalink": "https://www.instagram.com/reel/DhItjX8tigX/",
       "timestamp": "2026-12-19T16:03:06+0000",
       "insights": {
-        "views": 131,
-        "reach": 109,
+        "views": 138,
+        "reach": 116,
         "likes": 2,
         "comments": 0,
         "shares": 0,
-        "saved": 0,
-        "total_interactions": 2,
-        "ig_reels_avg_watch_time": 7055,
-        "ig_reels_video_view_total_time": 797258
+        "saved": 1,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 7010,
+        "ig_reels_video_view_total_time": 841289
       }
     },
     {
@@ -146,15 +167,15 @@
       "permalink": "https://www.instagram.com/reel/DhIEWC3T_kK/",
       "timestamp": "2026-12-19T10:03:00+0000",
       "insights": {
-        "views": 145,
-        "reach": 123,
+        "views": 151,
+        "reach": 129,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 7992,
-        "ig_reels_video_view_total_time": 999016
+        "ig_reels_avg_watch_time": 7892,
+        "ig_reels_video_view_total_time": 1033933
       }
     },
     {
@@ -167,15 +188,15 @@
       "permalink": "https://www.instagram.com/reel/DhGI3ofv7yO/",
       "timestamp": "2026-12-18T16:04:12+0000",
       "insights": {
-        "views": 129,
-        "reach": 111,
+        "views": 137,
+        "reach": 118,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 5488,
-        "ig_reels_video_view_total_time": 642168
+        "ig_reels_avg_watch_time": 5641,
+        "ig_reels_video_view_total_time": 716511
       }
     },
     {
@@ -188,15 +209,15 @@
       "permalink": "https://www.instagram.com/reel/DhFfjlyIESN/",
       "timestamp": "2026-12-18T10:03:06+0000",
       "insights": {
-        "views": 298,
-        "reach": 255,
+        "views": 304,
+        "reach": 260,
         "likes": 5,
         "comments": 2,
         "shares": 1,
         "saved": 0,
         "total_interactions": 8,
-        "ig_reels_avg_watch_time": 5598,
-        "ig_reels_video_view_total_time": 1444365
+        "ig_reels_avg_watch_time": 5526,
+        "ig_reels_video_view_total_time": 1453593
       }
     },
     {
@@ -209,15 +230,15 @@
       "permalink": "https://www.instagram.com/reel/DhDkEIgCrZE/",
       "timestamp": "2026-12-17T16:04:02+0000",
       "insights": {
-        "views": 136,
-        "reach": 117,
+        "views": 143,
+        "reach": 122,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 8175,
-        "ig_reels_video_view_total_time": 981034
+        "ig_reels_avg_watch_time": 8123,
+        "ig_reels_video_view_total_time": 1015446
       }
     },
     {
@@ -230,15 +251,15 @@
       "permalink": "https://www.instagram.com/reel/DhDj7H-lvxZ/",
       "timestamp": "2026-12-17T16:02:44+0000",
       "insights": {
-        "views": 150,
-        "reach": 115,
+        "views": 153,
+        "reach": 118,
         "likes": 7,
         "comments": 5,
         "shares": 0,
         "saved": 0,
         "total_interactions": 12,
-        "ig_reels_avg_watch_time": 4463,
-        "ig_reels_video_view_total_time": 548950
+        "ig_reels_avg_watch_time": 4422,
+        "ig_reels_video_view_total_time": 557252
       }
     },
     {
@@ -251,15 +272,15 @@
       "permalink": "https://www.instagram.com/reel/DhC64rMBxP1/",
       "timestamp": "2026-12-17T10:04:08+0000",
       "insights": {
-        "views": 162,
-        "reach": 134,
+        "views": 164,
+        "reach": 136,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 9094,
-        "ig_reels_video_view_total_time": 1255046
+        "ig_reels_avg_watch_time": 9187,
+        "ig_reels_video_view_total_time": 1286218
       }
     },
     {
@@ -272,15 +293,15 @@
       "permalink": "https://www.instagram.com/reel/DhCRiuMTYO3/",
       "timestamp": "2026-12-17T04:02:53+0000",
       "insights": {
-        "views": 148,
-        "reach": 130,
+        "views": 151,
+        "reach": 133,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 12849,
-        "ig_reels_video_view_total_time": 1657639
+        "ig_reels_avg_watch_time": 12845,
+        "ig_reels_video_view_total_time": 1695629
       }
     },
     {
@@ -293,36 +314,15 @@
       "permalink": "https://www.instagram.com/reel/DhAV8p0BRJZ/",
       "timestamp": "2026-12-16T10:02:54+0000",
       "insights": {
-        "views": 324,
-        "reach": 277,
+        "views": 326,
+        "reach": 279,
         "likes": 5,
         "comments": 0,
         "shares": 1,
         "saved": 1,
         "total_interactions": 7,
-        "ig_reels_avg_watch_time": 5504,
-        "ig_reels_video_view_total_time": 1552201
-      }
-    },
-    {
-      "id": "18353615812248202",
-      "caption": "Bir dönem her yerde bu çalıyordu!\nYılını hatırlıyor musun?\n#buşarkıhangiyıl #Reynmen  #türkçepop  #viral  #şarkıtahmin  #ÇalBakalım",
-      "comments_count": 0,
-      "like_count": 3,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dg-gXjfDllp/",
-      "timestamp": "2026-12-15T16:55:30+0000",
-      "insights": {
-        "views": 135,
-        "reach": 117,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 4271,
-        "ig_reels_video_view_total_time": 533915
+        "ig_reels_avg_watch_time": 5484,
+        "ig_reels_video_view_total_time": 1563045
       }
     }
   ],
@@ -338,7 +338,7 @@
         "title": "Erişilen hesaplar",
         "description": "Reklamlarda görenler dahil olmak üzere içeriklerini en az bir kez gören tekil hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Erişim, gösterimlerden farklıdır. İçeriğini aynı hesapların birden fazla kez görmesi gösterimlere dahil edilirken erişime dahil edilmez. Bu ölçüm tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 3499
+          "value": 6065
         }
       },
       {
@@ -348,7 +348,7 @@
         "title": "Görüntülemeler",
         "description": "İçeriğinin oynatılma veya gösterilme sayısı. İçeriklere Reels videoları, gönderiler ve hikayeler dahildir.",
         "total_value": {
-          "value": 5349
+          "value": 8679
         }
       },
       {
@@ -358,7 +358,7 @@
         "title": "Etkileşimde bulunan hesaplar",
         "description": "Reklamlarda etkileşimde bulunanlar dahil olmak üzere içeriklerinle etkileşimde bulunan hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Etkileşimlere beğenmeler, kaydetmeler, yorumlar, paylaşımlar veya yanıtlar gibi eylemler dahil olabilir. Bu ölçümler tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 41
+          "value": 65
         }
       },
       {
@@ -368,13 +368,13 @@
         "title": "İçerik etkileşimleri",
         "description": "Öne çıkan içeriklerdeki tüm etkileşimler dahil olmak üzere gönderi etkileşimlerinin, Reels videosu etkileşimlerinin, video etkileşimlerinin ve canlı video etkileşimlerinin toplam sayısı.",
         "total_value": {
-          "value": 177
+          "value": 210
         }
       }
     ],
     "paging": {
-      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1793103565&until=1795522765",
-      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1797941967&until=1800361167"
+      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1793163684&until=1795582884",
+      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1798002086&until=1800421286"
     }
   }
 }
