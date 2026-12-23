@@ -90,8 +90,8 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?: 1.024 / 1.012 / 0.378 / 0.207 / 0.012
 
 ## Son yüklemeler
-- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 1129 izlenme, 1 yorum
-- 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 1080 izlenme, 2 yorum
+- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 1145 izlenme, 1 yorum
+- 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 1091 izlenme, 2 yorum
 - 2026-12-20 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 402 izlenme, 1 yorum
 - 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 38 izlenme, 1 yorum
 - 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 86 izlenme, 3 yorum
