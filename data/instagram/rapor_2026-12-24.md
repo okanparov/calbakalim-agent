@@ -1,10 +1,11 @@
 # Instagram raporu – 2026-12-24
 
-**@calbakalimoyun** · 43 takipçi · 28 gönderi
+**@calbakalimoyun** · 43 takipçi · 29 gönderi
 
 ## Son gönderiler (izlenme / erişim / beğeni / yorum / paylaşım / kaydetme · ort. izleme sn)
+- 2026-12-24 · Orhan Gencebay mı, İbrahim Tatlıses mi? 🎻 Arabeskin iki usta — 119 / 102 / 1 / 0 / 0 / 0 · ort. 5.9 sn
 - 2026-12-23 · Zaman tüneli: Hangisi önce, hangisi sonra? ⏳ — 131 / 113 / 6 / 0 / 0 / 0 · ort. 4.1 sn
-- 2026-12-23 · Zeynep Bastık mı, Mabel Matiz mi? 🌊 Son yılların hitleri, ha — 145 / 120 / 4 / 0 / 0 / 0 · ort. 7.7 sn
+- 2026-12-23 · Zeynep Bastık mı, Mabel Matiz mi? 🌊 Son yılların hitleri, ha — 146 / 121 / 4 / 0 / 0 / 0 · ort. 7.7 sn
 - 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 — 359 / 276 / 5 / 0 / 1 / 0 · ort. 5.9 sn
 - 2026-12-22 · MFÖ mü, Yeni Türkü mü? 📻 80'lerin en sevilen iki grubu, hang — 138 / 122 / 4 / 0 / 0 / 0 · ort. 4.3 sn
 - 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 — 166 / 133 / 5 / 0 / 1 / 0 · ort. 10.3 sn
@@ -17,13 +18,12 @@
 - 2026-12-18 · Barış Manço mu, Cem Karaca mı? 🎸 Anadolu rock'ın iki efsanes — 305 / 261 / 5 / 2 / 1 / 0 · ort. 5.5 sn
 - 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ… Bu şarkılar hangi yıl çıktı? 📼 — 144 / 123 / 4 / 0 / 0 / 0 · ort. 8.1 sn
 - 2026-12-17 · Hepimizin bir afili yalnızlık dönemi oldu. — 154 / 119 / 7 / 5 / 0 / 0 · ort. 4.4 sn
-- 2026-12-17 · BLOK3 mü, UZI mi? 🎧 Yeni nesil kapışma, rap kulağın ne kadar — 165 / 137 / 4 / 0 / 0 / 0 · ort. 9.1 sn
 
 ## Son 28 gün (hesap)
-- reach: 8374
-- views: 12174
-- accounts_engaged: 81
-- total_interactions: 235
+- reach: 8796
+- views: 12902
+- accounts_engaged: 85
+- total_interactions: 239
 
 ## Takipçi ülkeleri
 - (henüz veri yok — Instagram 100 takipçiden önce göstermeyebilir)

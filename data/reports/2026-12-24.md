@@ -1,6 +1,6 @@
 # Kanal raporu – 2026-12-24
 
-**Cal Bakalim** · 43 abone · 14 video · toplam 10682 izlenme
+**Cal Bakalim** · 43 abone · 14 video · toplam 11013 izlenme
 
 ## Son 28 gün (2026-11-26 → 2026-12-23)
 - İzlenme: **9305**
@@ -21,9 +21,9 @@
 - Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 80 izlenme, ort. %55 izlenme oranı
 
 ## Trafik kaynakları
-- SHORTS: 5395
+- SHORTS: 5392
 - ADVERTISING: 3326
-- YT_SEARCH: 473
+- YT_SEARCH: 474
 - YT_CHANNEL: 81
 - SUBSCRIBER: 13
 - YT_OTHER_PAGE: 12
@@ -51,12 +51,12 @@
 - ayetel kürsi dinle: 3
 - blok3 uzi: 3
 - emre chef ile asmr: 3
+- ezhel eski şarkı: 3
 - hareketli şarkılar: 3
 - manifest şarkıları: 3
 - uzi: 3
 - şarkı tahmin etmece: 3
 - şarkılar 2026: 3
-- 2026 en iyi şarkılar: 2
 
 ## Ülkeler
 - TR: 7792 (%91.0)
@@ -90,11 +90,11 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk: 1.071 / 1.029 / 0.529 / 0.271 / 0.086
 
 ## Son yüklemeler
-- 2026-12-23 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 268 izlenme, 1 yorum
-- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 1197 izlenme, 1 yorum
+- 2026-12-23 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 269 izlenme, 1 yorum
+- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 1198 izlenme, 1 yorum
 - 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 1102 izlenme, 2 yorum
 - 2026-12-20 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 401 izlenme, 1 yorum
-- 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 41 izlenme, 1 yorum
+- 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 42 izlenme, 1 yorum
 - 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 86 izlenme, 3 yorum
 - 2026-12-18 · Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin? — 0 izlenme, 0 yorum
 - 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 86 izlenme, 1 yorum

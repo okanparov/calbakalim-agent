@@ -8,7 +8,7 @@
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 43,
-    "total_views": 10682,
+    "total_views": 11013,
     "videos": 14
   },
   "summary": {
@@ -432,7 +432,7 @@
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 5395,
+      "views": 5392,
       "estimatedMinutesWatched": 750
     },
     {
@@ -442,7 +442,7 @@
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 473,
+      "views": 474,
       "estimatedMinutesWatched": 42
     },
     {
@@ -554,6 +554,10 @@
       "views": 3
     },
     {
+      "insightTrafficSourceDetail": "ezhel eski şarkı",
+      "views": 3
+    },
+    {
       "insightTrafficSourceDetail": "hareketli şarkılar",
       "views": 3
     },
@@ -572,10 +576,6 @@
     {
       "insightTrafficSourceDetail": "şarkılar 2026",
       "views": 3
-    },
-    {
-      "insightTrafficSourceDetail": "2026 en iyi şarkılar",
-      "views": 2
     }
   ],
   "recent_uploads": [
@@ -583,7 +583,7 @@
       "video": "X6U2UG4ZOs8",
       "title": "Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin?",
       "published": "2026-12-23",
-      "views": 268,
+      "views": 269,
       "likes": 1,
       "comments": 1
     },
@@ -591,7 +591,7 @@
       "video": "KArLof5eqtw",
       "title": "❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts",
       "published": "2026-12-22",
-      "views": 1197,
+      "views": 1198,
       "likes": 4,
       "comments": 1
     },
@@ -615,7 +615,7 @@
       "video": "GI2KMBdSD5U",
       "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
       "published": "2026-12-19",
-      "views": 41,
+      "views": 42,
       "likes": 1,
       "comments": 1
     },
