@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "region": "TR",
   "popular": {
     "10": [
@@ -8,8 +8,8 @@
         "title": "CRUSH & EDIS - illüzyon | Official Music Video",
         "channel": "CRUSH",
         "published": "2026-12-17",
-        "views": 10526153,
-        "likes": 292875,
+        "views": 11263112,
+        "likes": 296270,
         "tags": [
           "CRUSH",
           "EDIS",
@@ -28,8 +28,8 @@
         "title": "EFO & GÖKHAN DOĞANAY - BİRTANEM (Official Video)",
         "channel": "EFO",
         "published": "2026-12-17",
-        "views": 3111516,
-        "likes": 31390,
+        "views": 3686795,
+        "likes": 33912,
         "tags": []
       },
       {
@@ -37,8 +37,8 @@
         "title": "Elimde Duran Fotoğrafın",
         "channel": "Çağla - Topic",
         "published": "2026-12-17",
-        "views": 1336890,
-        "likes": 9642,
+        "views": 1491315,
+        "likes": 10356,
         "tags": [
           "Çağla",
           "Era7capone",
@@ -51,17 +51,37 @@
         "title": "Ayçin Asan - Unutamam Seni",
         "channel": "Ayçin Asan",
         "published": "2026-12-14",
-        "views": 2514434,
-        "likes": 22183,
+        "views": 2758817,
+        "likes": 23324,
         "tags": []
+      },
+      {
+        "video": "tLX7kpBQp-4",
+        "title": "Ebru Gündeş - Gençliğimde Gel (Lyric Video)",
+        "channel": "Ebru Gündeş",
+        "published": "2026-12-20",
+        "views": 865592,
+        "likes": 10063,
+        "tags": [
+          "ebru gündeş",
+          "gençliğimde gel",
+          "lyric video",
+          "ebru gündeş gençliğimde gel lyric video",
+          "ebru gündeş lyric video",
+          "ebru gündeş yeni",
+          "ebru gündeş yeni albüm",
+          "ebru gündeş yeni şarkı",
+          "güvenmedim hiç kimseye",
+          "isyankar oldum"
+        ]
       },
       {
         "video": "4wyemz_-Yf0",
         "title": "Semicenk - Gözlerin Yabancı",
         "channel": "Eva Records",
         "published": "2026-12-11",
-        "views": 3666032,
-        "likes": 23654,
+        "views": 3805491,
+        "likes": 23973,
         "tags": [
           "semicenk",
           "spotify",
@@ -76,24 +96,12 @@
         ]
       },
       {
-        "video": "-ebYwNJ0mnc",
-        "title": "Gençliğimde Gel",
-        "channel": "Ebru Gündeş - Topic",
-        "published": "2026-12-20",
-        "views": 350183,
-        "likes": 4601,
-        "tags": [
-          "Ebru Gündeş",
-          "Gençliğimde Gel"
-        ]
-      },
-      {
         "video": "VOTNAR54RQE",
         "title": "Emre Fel - Yangınlara Doğdu Güneş",
         "channel": "Emre Fel",
         "published": "2026-12-10",
-        "views": 3012558,
-        "likes": 24728,
+        "views": 3137030,
+        "likes": 25065,
         "tags": []
       },
       {
@@ -101,8 +109,8 @@
         "title": "Ahiyan - İyiyim Diyelim (Official Video)",
         "channel": "Ahiyan",
         "published": "2026-12-10",
-        "views": 3454900,
-        "likes": 18911,
+        "views": 3644798,
+        "likes": 19116,
         "tags": [
           "ahiyan",
           "iyiyim diyelim",
@@ -117,12 +125,25 @@
         ]
       },
       {
+        "video": "K2kre3WN7Zg",
+        "title": "DEMET ELLOO - Bende Kalmadı",
+        "channel": "DEMETELLOO",
+        "published": "2026-12-18",
+        "views": 963498,
+        "likes": 6973,
+        "tags": [
+          "demet elloo",
+          "bende kalmadi",
+          "Yıldız Tilbe"
+        ]
+      },
+      {
         "video": "nbwiN0-YxY8",
         "title": "Kıyma İkimize",
         "channel": "Doçend - Topic",
         "published": "2026-12-10",
-        "views": 1473550,
-        "likes": 5263,
+        "views": 1520595,
+        "likes": 5396,
         "tags": [
           "Doçend",
           "Eren Kazmacı",
@@ -130,30 +151,23 @@
         ]
       },
       {
-        "video": "BehS9SLTtCY",
-        "title": "Bazı Gerçekler (V.2.0)",
-        "channel": "Tan Taşçı - Topic",
-        "published": "2026-12-17",
-        "views": 401400,
-        "likes": 3806,
+        "video": "Gn1JVrvLHDw",
+        "title": "Tan Taşçı x Ceren Sagu x Esad Fidan  - Bazı Gerçekler V.2.0 (Resmi Müzik Videosu)",
+        "channel": "Tan Taşçı",
+        "published": "2026-12-18",
+        "views": 822278,
+        "likes": 4900,
         "tags": [
+          "Tan",
           "Tan Taşçı",
-          "Ceren Sagu",
-          "Esad Fidan",
-          "Bazı Gerçekler"
-        ]
-      },
-      {
-        "video": "8N1jo8bpsFo",
-        "title": "Bende Kalmadı",
-        "channel": "DEMET ELLOO - Topic",
-        "published": "2026-12-17",
-        "views": 354837,
-        "likes": 2624,
-        "tags": [
-          "DEMET ELLOO",
-          "Yıldız Tilbe",
-          "Bende Kalmadı"
+          "Türkçe Pop",
+          "Pop",
+          "Akustik Türkçe",
+          "Canlı Müzik",
+          "Turkish Pop",
+          "Pop Music",
+          "Yalan",
+          "nasıl seveceğim"
         ]
       },
       {
@@ -161,11 +175,25 @@
         "title": "Deliler Gibi",
         "channel": "Aykut Aksöz - Topic",
         "published": "2026-12-17",
-        "views": 369213,
-        "likes": 2971,
+        "views": 451183,
+        "likes": 3295,
         "tags": [
           "Aykut Aksöz",
           "Deliler Gibi"
+        ]
+      },
+      {
+        "video": "uZjEdtz_cVg",
+        "title": "Sakin Ol Champ 2.0",
+        "channel": "Release - Topic",
+        "published": "2026-12-18",
+        "views": 496823,
+        "likes": 2749,
+        "tags": [
+          "Evren Budak",
+          "Quarex",
+          "Yvkup65",
+          "Sakin Ol Champ 2.0"
         ]
       },
       {
@@ -173,8 +201,8 @@
         "title": "Sevmemiş miydi Yoksa Sevilmemiş miydim? (alternatif)",
         "channel": "İsmail Özbey - Topic",
         "published": "2026-12-15",
-        "views": 393621,
-        "likes": 1699,
+        "views": 446377,
+        "likes": 1915,
         "tags": [
           "İsmail Özbey",
           "Trokas",
@@ -186,11 +214,37 @@
         "title": "Halimi Bilen Yok",
         "channel": "Hirai Zerdüş - Topic",
         "published": "2026-12-18",
-        "views": 280532,
-        "likes": 1283,
+        "views": 314709,
+        "likes": 1423,
         "tags": [
           "Hirai Zerdüş",
           "Halimi Bilen Yok"
+        ]
+      },
+      {
+        "video": "TbheIlzEDrE",
+        "title": "TRİPLERE BAK ALLAH ALLAH",
+        "channel": "emrcl1k - Topic",
+        "published": "2026-12-17",
+        "views": 496973,
+        "likes": 2045,
+        "tags": [
+          "emrcl1k",
+          "TRİPLERE BAK ALLAH ALLAH"
+        ]
+      },
+      {
+        "video": "XE-OMy50ifc",
+        "title": "Adı İntikamdı",
+        "channel": "Release - Topic",
+        "published": "2026-11-25",
+        "views": 302158,
+        "likes": 1021,
+        "tags": [
+          "Afra",
+          "Mustafa Sandal",
+          "Mustafa Sandal Saygı 1",
+          "Adı İntikamdı"
         ]
       },
       {
@@ -198,8 +252,8 @@
         "title": "Neredeysen Gel Birtanem Yanıma 💔 | Efo & Gökhan Doğanay",
         "channel": "Arabesk Design ",
         "published": "2026-12-15",
-        "views": 630029,
-        "likes": 4534,
+        "views": 692416,
+        "likes": 4720,
         "tags": [
           "Neredeysen Gel Birtanem Yanıma",
           "arabesk mix",
@@ -218,73 +272,20 @@
         "title": "MOTIVE - KİMİN UMRUNDA ? (Official Music Video)",
         "channel": "Motive",
         "published": "2026-12-17",
-        "views": 1266225,
-        "likes": 29761,
+        "views": 1390903,
+        "likes": 30120,
         "tags": []
       },
       {
-        "video": "XE-OMy50ifc",
-        "title": "Adı İntikamdı",
-        "channel": "Release - Topic",
-        "published": "2026-11-25",
-        "views": 258239,
-        "likes": 862,
-        "tags": [
-          "Afra",
-          "Mustafa Sandal",
-          "Mustafa Sandal Saygı 1",
-          "Adı İntikamdı"
-        ]
-      },
-      {
-        "video": "r4OdOHEl-M4",
-        "title": "Nezer",
-        "channel": "Nargiz Prod - Topic",
-        "published": "2026-12-01",
-        "views": 3653721,
-        "likes": 2849,
-        "tags": [
-          "Nargiz Prod",
-          "Nezer"
-        ]
-      },
-      {
-        "video": "uZjEdtz_cVg",
-        "title": "Sakin Ol Champ 2.0",
-        "channel": "Release - Topic",
+        "video": "Es7j71Bh80E",
+        "title": "Korkarım Allahtan Korkamam Ölümden",
+        "channel": "Evren Budak - Topic",
         "published": "2026-12-18",
-        "views": 374238,
-        "likes": 2236,
+        "views": 311664,
+        "likes": 1476,
         "tags": [
           "Evren Budak",
-          "Quarex",
-          "Yvkup65",
-          "Sakin Ol Champ 2.0"
-        ]
-      },
-      {
-        "video": "TbheIlzEDrE",
-        "title": "TRİPLERE BAK ALLAH ALLAH",
-        "channel": "emrcl1k - Topic",
-        "published": "2026-12-17",
-        "views": 410697,
-        "likes": 1780,
-        "tags": [
-          "emrcl1k",
-          "TRİPLERE BAK ALLAH ALLAH"
-        ]
-      },
-      {
-        "video": "xYaDDbzozz0",
-        "title": "ESMER SARIDAN TEHLİKELİ",
-        "channel": "emrcl1k - Topic",
-        "published": "2026-12-10",
-        "views": 1179145,
-        "likes": 4885,
-        "tags": [
-          "emrcl1k",
-          "PİYASA VIBE",
-          "ESMER SARIDAN TEHLİKELİ"
+          "Korkarım Allahtan Korkamam Ölümden"
         ]
       },
       {
@@ -292,31 +293,40 @@
         "title": "Söyle",
         "channel": "Release - Topic",
         "published": "2026-12-17",
-        "views": 295965,
-        "likes": 858,
+        "views": 365960,
+        "likes": 1068,
         "tags": [
           "Öykü Gürman",
           "Söyle"
         ]
       },
       {
-        "video": "jd5TdFsU8Q4",
-        "title": "Gökhan Namlı - Öyle Hatırla (Official Video)",
-        "channel": "Gökhan Namlı",
-        "published": "2026-12-10",
-        "views": 1492568,
-        "likes": 6522,
+        "video": "r4OdOHEl-M4",
+        "title": "Nezer",
+        "channel": "Nargiz Prod - Topic",
+        "published": "2026-12-01",
+        "views": 3653858,
+        "likes": 2849,
         "tags": [
-          "Gökhan Namlı",
-          "Türkçe müzik",
-          "en hit müzikler",
-          "öyle hatırla",
-          "gökhan öyle hatırla",
-          "gökhan namlı öyle hatırla",
-          "agah",
-          "gökhan namlı agah",
-          "Yanıyor hep yüreğim bakıyorum ardıma",
-          "Arıyor hep ellerim düşüyorsun aklıma"
+          "Nargiz Prod",
+          "Nezer"
+        ]
+      },
+      {
+        "video": "-bZ-CZjiLkw",
+        "title": "Bedo - BENİ UNUTTUM",
+        "channel": "BEDO",
+        "published": "2026-12-17",
+        "views": 335773,
+        "likes": 3043,
+        "tags": [
+          "Patron",
+          "Bedo",
+          "Ölebilirim",
+          "Pmc",
+          "Nefret",
+          "Sana ne",
+          "Manzaralar"
         ]
       },
       {
@@ -324,11 +334,24 @@
         "title": "Meleğimsin Sen",
         "channel": "Gölgemusic54 - Topic",
         "published": "2026-12-11",
-        "views": 293861,
-        "likes": 514,
+        "views": 346766,
+        "likes": 583,
         "tags": [
           "Gölgemusic54",
           "Meleğimsin Sen"
+        ]
+      },
+      {
+        "video": "xYaDDbzozz0",
+        "title": "ESMER SARIDAN TEHLİKELİ",
+        "channel": "emrcl1k - Topic",
+        "published": "2026-12-10",
+        "views": 1232323,
+        "likes": 5033,
+        "tags": [
+          "emrcl1k",
+          "PİYASA VIBE",
+          "ESMER SARIDAN TEHLİKELİ"
         ]
       }
     ],
@@ -338,8 +361,8 @@
         "title": "Her koşulda gönderirler #keşfet #reels #comedy #shorts #viral #funny #fyp",
         "channel": "Mertcan Ziylan",
         "published": "2026-12-20",
-        "views": 9344329,
-        "likes": 73433,
+        "views": 9842085,
+        "likes": 75931,
         "tags": []
       },
       {
@@ -347,17 +370,17 @@
         "title": "Guess The Flag",
         "channel": "MrBeast",
         "published": "2026-12-19",
-        "views": 228269509,
-        "likes": 3426549,
+        "views": 233760357,
+        "likes": 3494633,
         "tags": []
       },
       {
-        "video": "ogfwxGjSrfM",
-        "title": "Domates sevmeyen o arkadaşın; #shorts",
-        "channel": "Yunus Canpolat",
-        "published": "2026-12-21",
-        "views": 4287667,
-        "likes": 36671,
+        "video": "Bwaj-xu5LF0",
+        "title": "Oğluna Karşı 5000 TL Kaybetmek İstemeyen Baba⚽👀",
+        "channel": "Bilgi Zinciri",
+        "published": "2026-12-23",
+        "views": 3161131,
+        "likes": 39498,
         "tags": []
       },
       {
@@ -365,8 +388,8 @@
         "title": "Altı Üstü İstanbul 26. Bölüm",
         "channel": "Altı Üstü İstanbul",
         "published": "2026-12-21",
-        "views": 9315569,
-        "likes": 80837,
+        "views": 11555258,
+        "likes": 90113,
         "tags": [
           "atv",
           "dizi",
@@ -381,12 +404,12 @@
         ]
       },
       {
-        "video": "b91p2J2YCb8",
-        "title": "Yatağının Altına Gizli Oyun Odası Nasıl Yapılır🤔🎮🏠",
-        "channel": "Durgun Bilgi",
-        "published": "2026-12-19",
-        "views": 6870078,
-        "likes": 70464,
+        "video": "ogfwxGjSrfM",
+        "title": "Domates sevmeyen o arkadaşın; #shorts",
+        "channel": "Yunus Canpolat",
+        "published": "2026-12-21",
+        "views": 4448612,
+        "likes": 37826,
         "tags": []
       },
       {
@@ -394,8 +417,17 @@
         "title": "Tam Dışarı Çıkacakken Karısına Param Yok Testi Yapan Adam @merveozlm_inf",
         "channel": "Türkiye Sosyal",
         "published": "2026-12-21",
-        "views": 3330547,
-        "likes": 41494,
+        "views": 4091258,
+        "likes": 50161,
+        "tags": []
+      },
+      {
+        "video": "b91p2J2YCb8",
+        "title": "Yatağının Altına Gizli Oyun Odası Nasıl Yapılır🤔🎮🏠",
+        "channel": "Durgun Bilgi",
+        "published": "2026-12-19",
+        "views": 7330428,
+        "likes": 75814,
         "tags": []
       },
       {
@@ -403,8 +435,8 @@
         "title": "Teoman’ın Deniz’e her koşulda güveni❤️‍🔥#daha17 #teoden #helinelveren #atayaşat #turkishseries#edit",
         "channel": "Sonsuz Sahne",
         "published": "2026-12-20",
-        "views": 5375484,
-        "likes": 91674,
+        "views": 6162538,
+        "likes": 101196,
         "tags": []
       },
       {
@@ -412,8 +444,8 @@
         "title": "Gülşah ve enesin hayatı ya böyle olsaydı 😂",
         "channel": "YorumHARD",
         "published": "2026-12-21",
-        "views": 3518352,
-        "likes": 29028,
+        "views": 3926926,
+        "likes": 31430,
         "tags": [
           "skeç mizah shorts",
           "komik videolar shorts",
@@ -424,12 +456,41 @@
         ]
       },
       {
+        "video": "bBMywKMESmo",
+        "title": "Susuz Yaz 4. Bölüm",
+        "channel": "Susuz Yaz",
+        "published": "2026-12-22",
+        "views": 5458835,
+        "likes": 21334,
+        "tags": [
+          "susuz yaz",
+          "susuz yaz 1",
+          "susuz yaz tanıtım",
+          "susuz yaz yeni dizi",
+          "ay yapım",
+          "ay yapım yeni dizi",
+          "mert ramazan demir yeni dizi",
+          "kanal d yeni dizi",
+          "kanal d mert ramazan demir",
+          "mert ramazan demir"
+        ]
+      },
+      {
+        "video": "dl0NMdlTvZs",
+        "title": "Senin Çöpe attığın bir başkasının Duası olabilir #keşfet #ibretlikhikayeler #drama",
+        "channel": "İbret Perdesi",
+        "published": "2026-12-22",
+        "views": 2994931,
+        "likes": 0,
+        "tags": []
+      },
+      {
         "video": "9wnJ8eldmCY",
         "title": "Taşacak Bu Deniz 43. Bölüm @trt1",
         "channel": "Taşacak Bu Deniz",
         "published": "2026-12-18",
-        "views": 11057384,
-        "likes": 72822,
+        "views": 11492838,
+        "likes": 74028,
         "tags": [
           "taşacak bu deniz",
           "taşacak bu deniz izle",
@@ -444,12 +505,30 @@
         ]
       },
       {
-        "video": "dl0NMdlTvZs",
-        "title": "Senin Çöpe attığın bir başkasının Duası olabilir #keşfet #ibretlikhikayeler #drama",
-        "channel": "İbret Perdesi",
+        "video": "p8qknfjCZ3U",
+        "title": "Çöpten Ayakkabılık Yaptı, Patronu Şaşırttı! 😂🔥",
+        "channel": "Hikaye Kutusu",
         "published": "2026-12-22",
-        "views": 2507316,
-        "likes": 0,
+        "views": 2468563,
+        "likes": 11857,
+        "tags": []
+      },
+      {
+        "video": "mJ5RYV4Z45k",
+        "title": "Bunu Bana Yapmıycaktın☹️😁",
+        "channel": "EğlenceDiyarı",
+        "published": "2026-12-21",
+        "views": 3049240,
+        "likes": 12558,
+        "tags": []
+      },
+      {
+        "video": "NTHgoB0PHsc",
+        "title": "Mr. Bean Ödülü Alıp Gitti Ama Asıl Şaka Daha Başlamamıştı 😂🏆",
+        "channel": "Hoffen",
+        "published": "2026-12-20",
+        "views": 4394343,
+        "likes": 49544,
         "tags": []
       },
       {
@@ -457,8 +536,8 @@
         "title": "Bazen sahnede yaşanan şey sesin ya da performansın ötesinde bir insanlık anıdır. #mental #misyon",
         "channel": "psk.404",
         "published": "2026-12-17",
-        "views": 6744232,
-        "likes": 76191,
+        "views": 7250522,
+        "likes": 81137,
         "tags": []
       },
       {
@@ -466,8 +545,8 @@
         "title": "Eşref tek Derin ile muhabet ediyor...",
         "channel": "Racon TEK",
         "published": "2026-12-18",
-        "views": 6812775,
-        "likes": 84089,
+        "views": 6965059,
+        "likes": 85606,
         "tags": []
       },
       {
@@ -475,8 +554,8 @@
         "title": "Kardan Emoji Yaparken Ayağı Kayan Abimiz ☃️😅",
         "channel": "MizahınÇocukları",
         "published": "2026-12-18",
-        "views": 4752450,
-        "likes": 33355,
+        "views": 4761322,
+        "likes": 33389,
         "tags": [
           "komik",
           "yorum",
@@ -488,26 +567,8 @@
         "title": "matematik hocası olduğuna yemin edebilirim😅",
         "channel": "yorum sefiri",
         "published": "2026-12-20",
-        "views": 3231940,
-        "likes": 17594,
-        "tags": []
-      },
-      {
-        "video": "mJ5RYV4Z45k",
-        "title": "Bunu Bana Yapmıycaktın☹️😁",
-        "channel": "EğlenceDiyarı",
-        "published": "2026-12-21",
-        "views": 2505374,
-        "likes": 10874,
-        "tags": []
-      },
-      {
-        "video": "NTHgoB0PHsc",
-        "title": "Mr. Bean Ödülü Alıp Gitti Ama Asıl Şaka Daha Başlamamıştı 😂🏆",
-        "channel": "Hoffen",
-        "published": "2026-12-20",
-        "views": 3661059,
-        "likes": 42211,
+        "views": 3245841,
+        "likes": 17642,
         "tags": []
       },
       {
@@ -515,37 +576,8 @@
         "title": "Bir evlat nasıl yetişir en güzel örneği😍",
         "channel": "Sosyal Nabız",
         "published": "2026-12-18",
-        "views": 5330687,
-        "likes": 91613,
-        "tags": []
-      },
-      {
-        "video": "DuIwMUwcl6A",
-        "title": "Kızılcık Şerbeti 151. Bölüm @showtv",
-        "channel": "Kızılcık Şerbeti",
-        "published": "2026-12-18",
-        "views": 7989772,
-        "likes": 27193,
-        "tags": [
-          "Kızılcık Şerbeti",
-          "Show TV",
-          "Gold Film",
-          "kızılcık şerbeti izle",
-          "kızılcık şerbeti videolar",
-          "kızılcık şerbeti bölüm",
-          "kızılcık şerbeti sahne",
-          "Barış Kılıç",
-          "Evrim Alasya",
-          "Ahmet Mümtaz Taylan"
-        ]
-      },
-      {
-        "video": "p8qknfjCZ3U",
-        "title": "Çöpten Ayakkabılık Yaptı, Patronu Şaşırttı! 😂🔥",
-        "channel": "Hikaye Kutusu",
-        "published": "2026-12-22",
-        "views": 1719252,
-        "likes": 8741,
+        "views": 5937915,
+        "likes": 100673,
         "tags": []
       },
       {
@@ -553,76 +585,66 @@
         "title": "Aklı bir karış havada olan arkadaş #viral #shorts #mizah #keşfet #ytshorts",
         "channel": "Ayşe (ice) 🌱",
         "published": "2026-12-21",
-        "views": 2121099,
-        "likes": 25890,
+        "views": 2419140,
+        "likes": 29379,
         "tags": []
       },
       {
-        "video": "muOMG_rhdWQ",
-        "title": "Müge Anlı ile Tatlı Sert | 21 Aralık 2026 Pazartesi - 19. Sezon",
-        "channel": "Müge Anlı ile Tatlı Sert",
+        "video": "6WgKgRBlfsQ",
+        "title": "Uzak Şehir 78. Bölüm",
+        "channel": "Uzak Şehir",
         "published": "2026-12-21",
-        "views": 3017857,
-        "likes": 0,
+        "views": 7187399,
+        "likes": 49334,
         "tags": [
-          "Müge Anlı atv izle",
-          "müge anlı",
-          "müge anlı izle",
-          "müge anlı ile tatlı sert",
-          "müge anlı canlı",
-          "müge anlı atv",
-          "atv müge anlı",
-          "müge anlı programı",
-          "müge anlı son dakika",
-          "muge anlida bugun"
+          "UzakŞehir",
+          "Yeni Dizi",
+          "KanalD Yeni Dizisi",
+          "Ayna Yapım",
+          "Romantik Dizi",
+          "Ozan Akbaba",
+          "Sinem Ünsal",
+          "Gonca Cilasun",
+          "Müfit Kayacan",
+          "Alper Çankaya"
         ]
       },
       {
-        "video": "TATwunbKH2U",
-        "title": "Bence kabirde telefon çekmiyor abla yoksa kesin arardı seni😂😅😁",
-        "channel": "Mizahi Yorumlar",
-        "published": "2026-12-21",
-        "views": 2361260,
-        "likes": 26805,
+        "video": "Q-gMyB1NbIc",
+        "title": "Sanayi İşleri Part 46 | Seve seve takarım",
+        "channel": "Ne Koydun Be Usta",
+        "published": "2026-12-22",
+        "views": 1824308,
+        "likes": 56806,
         "tags": []
       },
       {
-        "video": "ywIIXMi3c1U",
-        "title": "Sonu kötü bitti 😂",
-        "channel": "Goril Faruk",
-        "published": "2026-12-19",
-        "views": 3395017,
-        "likes": 11042,
+        "video": "aT_QJsVL4Z8",
+        "title": "senden bir sonraki kişiye ne söylemek istersin akımı:",
+        "channel": "Efsane Yorumcu",
+        "published": "2026-12-22",
+        "views": 2423153,
+        "likes": 20026,
         "tags": []
       },
       {
-        "video": "NW_H3jUOi-w",
-        "title": "Kıyamet Alametleri - Deccal’in Çıkışı - Ahir Zaman - İslami Videolar",
-        "channel": "Efe KOÇ",
+        "video": "8m-EWbwUjjE",
+        "title": "Kids Teach BLURO How To Treat Others 🍭",
+        "channel": "BLURO",
         "published": "2026-12-18",
-        "views": 5744929,
-        "likes": 68998,
+        "views": 54798322,
+        "likes": 540298,
         "tags": [
-          "deccal",
-          "kıyamet",
-          "kıyamet günü",
-          "namaz"
-        ]
-      },
-      {
-        "video": "-2jE8D5y5DU",
-        "title": "AĞUSTOS Böceği! 🪲😅",
-        "channel": "Dublaj Kasabası",
-        "published": "2026-12-18",
-        "views": 4480312,
-        "likes": 22877,
-        "tags": [
-          "kurgu kafa",
-          "kurgucu dayı",
-          "animasyon",
-          "buz devri",
-          "dublaj",
-          "kurgu"
+          "kids",
+          "kids content",
+          "funny videos",
+          "cartoon",
+          "kids video",
+          "cartoon videos",
+          "abcd",
+          "bacchon ke cartoon",
+          "कार्टून",
+          "drawing"
         ]
       }
     ],
@@ -632,8 +654,8 @@
         "title": "ÇOCUKLAR KÖYÜ BÖLDÜ - Minecraft",
         "channel": "Ferited",
         "published": "2026-12-22",
-        "views": 635062,
-        "likes": 6016,
+        "views": 894457,
+        "likes": 7026,
         "tags": [
           "minecraft",
           "minecraft videoları",
@@ -652,8 +674,8 @@
         "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
         "channel": "Hay Day",
         "published": "2026-12-23",
-        "views": 575535,
-        "likes": 15607,
+        "views": 2917849,
+        "likes": 28433,
         "tags": [
           "Hay Day",
           "HayDay",
@@ -668,23 +690,23 @@
         ]
       },
       {
-        "video": "HYcNH8ZPnLA",
-        "title": "EKİPLE KORKU OYUNU GELDİ! | THE CABIN GAME | BÖLÜM 1",
+        "video": "rVMfVu-Xq0k",
+        "title": "BU OYUNU EKİPÇE BİTİRMELİYİZ! | PEAK | YENİDEN BÖLÜM 5",
         "channel": "Elraenn",
-        "published": "2026-12-20",
-        "views": 2235069,
-        "likes": 58655,
+        "published": "2026-12-22",
+        "views": 1004924,
+        "likes": 24198,
         "tags": [
           "elraenn kick",
-          "the cabin game",
-          "elraenn the cabin game oynuyor",
-          "ekip ile the cabin game",
-          "korku oyunu",
-          "ekip ile korku oyunu",
-          "ekip ile korku oyunu oynadık",
-          "the cabin game korku oyunu",
-          "elraenn the cabin game bölüm 1",
-          "the cabin game bölüm 1 korku"
+          "elraenn",
+          "peak",
+          "elraenn peak oynuyor",
+          "tırmanış oyunu",
+          "dağa tırmanma oyunu",
+          "peak tırmanış oyunu",
+          "peak oynadık",
+          "parkur oyunu",
+          "dağ tepe"
         ]
       },
       {
@@ -692,8 +714,8 @@
         "title": "AGALARLA GİLLA BÜYÜK BİR HATAYDI - iplusd",
         "channel": "iplusd VR",
         "published": "2026-12-22",
-        "views": 334946,
-        "likes": 4006,
+        "views": 453950,
+        "likes": 4737,
         "tags": [
           "iplusd",
           "iplusd vr",
@@ -705,185 +727,12 @@
         ]
       },
       {
-        "video": "Qjh_Upq917c",
-        "title": "30 YILLIK EFSANE OYUN FİRMASI BATTI (SENİN YÜZÜNDEN EA FC!)",
-        "channel": "Enis Kirazoglu",
-        "published": "2026-12-21",
-        "views": 1097069,
-        "likes": 20437,
-        "tags": [
-          "enis kirazoğlu",
-          "yeni oyunlar",
-          "mass effect",
-          "dragon age",
-          "bioware",
-          "ea fc",
-          "fifa",
-          "electronic arts",
-          "firma hikayesi",
-          "oyun belgeseli"
-        ]
-      },
-      {
-        "video": "XRMd6DlIkA4",
-        "title": "1 GÜNLÜĞÜNE WILSON OLDUM - HELLO NEIGHBOR MODS",
-        "channel": "ILHAN",
-        "published": "2026-12-22",
-        "views": 241263,
-        "likes": 3292,
-        "tags": [
-          "oyun",
-          "eğlence",
-          "korku",
-          "mobil",
-          "oyunlar",
-          "iblis",
-          "iblis game",
-          "iblis oyunu",
-          "iblis steam",
-          "iblis korku oyunu"
-        ]
-      },
-      {
-        "video": "lZ9GAEV_EeI",
-        "title": "BU ORMANIN İÇİNDE SIKIŞTIM KALDIM! | CH13 REST STOP |",
-        "channel": "RRaenee",
-        "published": "2026-12-21",
-        "views": 560657,
-        "likes": 14213,
-        "tags": [
-          "rraenee",
-          "rraenee twitch",
-          "rraene",
-          "twitch",
-          "rraenee oynuyor",
-          "rraenee oyun kesitleri",
-          "rraenee elraen",
-          "teamelraenn",
-          "team elraenn",
-          "rraenee twitch türkiye"
-        ]
-      },
-      {
-        "video": "aP8iwLKQx8g",
-        "title": "FAKİR UÇAK VS ZENGİN UÇAK! - Minecraft",
-        "channel": "Minecraft Parodileri",
-        "published": "2026-12-19",
-        "views": 1415838,
-        "likes": 13678,
-        "tags": [
-          "zengin fakir",
-          "minecraft",
-          "minecraft video",
-          "minecraft videoları",
-          "zengin vs fakir",
-          "kerem komiser",
-          "efekan",
-          "maykıraf",
-          "maykıraf izle",
-          "minecraft izle"
-        ]
-      },
-      {
-        "video": "ctXveBhpV2s",
-        "title": "Bu Ragdoll'u Asla Öldürme..",
-        "channel": "EmirhanCTN Roblox",
-        "published": "2026-12-22",
-        "views": 148002,
-        "likes": 1801,
-        "tags": [
-          "roblox roblox izle",
-          "roblox eğlence",
-          "roblox videoları",
-          "roblox türkçe",
-          "roblox korku",
-          "roblox aksiyon",
-          "roblox macera",
-          "roblox oyunu",
-          "roblox roleplay",
-          "roblox brookhaven"
-        ]
-      },
-      {
-        "video": "ncd-dBFd7_g",
-        "title": "ZENGİN TELEFON VS FAKİR TELEFON - Minecraft",
-        "channel": "Gürol Çalışkan",
-        "published": "2026-12-21",
-        "views": 190213,
-        "likes": 2305,
-        "tags": [
-          "gürol",
-          "tombiş",
-          "gürol ve tombiş",
-          "gürol çalışkan",
-          "gürol minecraft",
-          "gürol vs tombiş",
-          "zengin vs fakir",
-          "gürol çalışkan minecraft",
-          "minecraft izle",
-          "minecraft videoları"
-        ]
-      },
-      {
-        "video": "ZeX8fVLyizs",
-        "title": "YAPAY ZEKA GTA 6 YAPAMAZ! @EnisKirazogluvideolar  ile #ORKCAST",
-        "channel": "Orkun v2",
-        "published": "2026-12-22",
-        "views": 358878,
-        "likes": 8781,
-        "tags": [
-          "girişim",
-          "yatırım",
-          "teknoloji",
-          "yazılım",
-          "yapay zeka"
-        ]
-      },
-      {
-        "video": "EYrWg66Oc0o",
-        "title": "Minecraft'ta FELAKETLERİ Kontrol Ederek Arkadaşımı Trolledim!",
-        "channel": "Pembe Kedi",
-        "published": "2026-12-22",
-        "views": 102946,
-        "likes": 1297,
-        "tags": [
-          "Minecraft'ta DOĞAL AFET Moduyla Arkadaşımı Trolledim!",
-          "minecraft doğal afet modu",
-          "minecraft doğal afetler",
-          "minecraft troll",
-          "minecraft arkadaşımı trolledim",
-          "minecraft tsunami modu",
-          "minecraft deprem modu",
-          "minecraft hortum modu",
-          "minecraft meteor modu",
-          "minecraft tsunami"
-        ]
-      },
-      {
-        "video": "i6iKLnR1lM8",
-        "title": "TAHMİN EDİN BUGÜN KİMİN DOĞUM GÜNÜ 🥳",
-        "channel": "GDGF-Mehmet",
-        "published": "2026-12-22",
-        "views": 1448244,
-        "likes": 4224,
-        "tags": []
-      },
-      {
-        "video": "2SBKk8ZXcI0",
-        "title": "HER MAÇ KAOSUM GÜÇLENİYOR (EFSANEVİ KAOS)",
-        "channel": "SeeOk",
-        "published": "2026-12-22",
-        "views": 170051,
-        "likes": 10766,
-        "tags": []
-      },
-      {
-        "video": "8lgYwSTQ66w",
-        "title": "GTA 6 DA KANLI ARABAYI BULDUM! KURŞUN GEÇİRMİYOR! - GTA 6",
+        "video": "riubFMP4QYE",
+        "title": "FRANKLIN VE LUCIA SEVGİLİ Mİ OLDU - GTA 5 MODS",
         "channel": "TÜRKPRO",
-        "published": "2026-12-21",
-        "views": 293448,
-        "likes": 2812,
+        "published": "2026-12-23",
+        "views": 237039,
+        "likes": 3551,
         "tags": [
           "gta 5",
           "gta 5 roleplay",
@@ -898,23 +747,230 @@
         ]
       },
       {
-        "video": "oKTAN0wFmKI",
-        "title": "109 İbrahimovic, Bombacı & Yer Füzeci D.Villa ve Owen! DÜNYA 161.si Geldi DENEME MAÇINDA! 🔥",
-        "channel": "Remzi Kamalak",
-        "published": "2026-12-21",
-        "views": 352981,
-        "likes": 19944,
+        "video": "XRMd6DlIkA4",
+        "title": "1 GÜNLÜĞÜNE WILSON OLDUM - HELLO NEIGHBOR MODS",
+        "channel": "ILHAN",
+        "published": "2026-12-22",
+        "views": 339743,
+        "likes": 4047,
         "tags": [
-          "pes mobile",
-          "pes mobil",
-          "muhteşem pes mobile golleri",
-          "pes mobil çalım",
-          "pes mobile en güzel goller",
-          "efootball ligi",
-          "efootball oyuncu yükseltme",
-          "efootball taktikler",
-          "efootball gameplay",
-          "efootball top açılımı"
+          "oyun",
+          "eğlence",
+          "korku",
+          "mobil",
+          "oyunlar",
+          "iblis",
+          "iblis game",
+          "iblis oyunu",
+          "iblis steam",
+          "iblis korku oyunu"
+        ]
+      },
+      {
+        "video": "Qjh_Upq917c",
+        "title": "30 YILLIK EFSANE OYUN FİRMASI BATTI (SENİN YÜZÜNDEN EA FC!)",
+        "channel": "Enis Kirazoglu",
+        "published": "2026-12-21",
+        "views": 1213077,
+        "likes": 21664,
+        "tags": [
+          "enis kirazoğlu",
+          "yeni oyunlar",
+          "mass effect",
+          "dragon age",
+          "bioware",
+          "ea fc",
+          "fifa",
+          "electronic arts",
+          "firma hikayesi",
+          "oyun belgeseli"
+        ]
+      },
+      {
+        "video": "JzXcF4czroE",
+        "title": "sadece öğretmen olmak istemiştim!",
+        "channel": "Lia",
+        "published": "2026-12-23",
+        "views": 140248,
+        "likes": 1080,
+        "tags": [
+          "lia",
+          "roblox",
+          "liabloxx",
+          "liablox",
+          "lia roblox",
+          "roblox lia",
+          "liya roblox",
+          "liya",
+          "lia oyun",
+          "lia roblox türkçe"
+        ]
+      },
+      {
+        "video": "w-QLFMZ8Q-w",
+        "title": "HAPİSHANEDEN KAÇMAK İÇİN SADECE 13 GÜNÜM VAR! 🚨 | Roblox",
+        "channel": "EmirhanCTN Roblox",
+        "published": "2026-12-23",
+        "views": 148657,
+        "likes": 2126,
+        "tags": [
+          "roblox roblox izle",
+          "roblox eğlence",
+          "roblox videoları",
+          "roblox türkçe",
+          "roblox korku",
+          "roblox aksiyon",
+          "roblox macera",
+          "roblox oyunu",
+          "roblox roleplay",
+          "roblox brookhaven"
+        ]
+      },
+      {
+        "video": "lZ9GAEV_EeI",
+        "title": "BU ORMANIN İÇİNDE SIKIŞTIM KALDIM! | CH13 REST STOP |",
+        "channel": "RRaenee",
+        "published": "2026-12-21",
+        "views": 676783,
+        "likes": 15863,
+        "tags": [
+          "rraenee",
+          "rraenee twitch",
+          "rraene",
+          "twitch",
+          "rraenee oynuyor",
+          "rraenee oyun kesitleri",
+          "rraenee elraen",
+          "teamelraenn",
+          "team elraenn",
+          "rraenee twitch türkiye"
+        ]
+      },
+      {
+        "video": "MPwonjfQYwI",
+        "title": "BARS BORALO AİLESİNİ YOK ETTİ (Minecraft)",
+        "channel": "BoraLo",
+        "published": "2026-12-23",
+        "views": 141097,
+        "likes": 2505,
+        "tags": [
+          "minecraft",
+          "minecraft videoları",
+          "minecraft türkçe",
+          "minecraft roleplay",
+          "boralo",
+          "boralo yeni",
+          "boralo videoları",
+          "minecraft yeni bölüm",
+          "minecraft video",
+          "oyun videoları"
+        ]
+      },
+      {
+        "video": "ZeX8fVLyizs",
+        "title": "YAPAY ZEKA GTA 6 YAPAMAZ! @EnisKirazogluvideolar  ile #ORKCAST",
+        "channel": "Orkun v2",
+        "published": "2026-12-22",
+        "views": 634263,
+        "likes": 12884,
+        "tags": [
+          "girişim",
+          "yatırım",
+          "teknoloji",
+          "yazılım",
+          "yapay zeka"
+        ]
+      },
+      {
+        "video": "6xxwi6HAC8k",
+        "title": "Minecraft'ta GERÇEKÇİ VÜCUTLA Büyüdüm!",
+        "channel": "Lia Minecraft",
+        "published": "2026-12-23",
+        "views": 114339,
+        "likes": 1028,
+        "tags": [
+          "lia",
+          "türkçe minecraft",
+          "lia minecraft",
+          "minecraft",
+          "minecraft türkçe",
+          "minecraft videoları",
+          "minecraft video",
+          "bebek",
+          "minecraft ama",
+          "evlat edindik"
+        ]
+      },
+      {
+        "video": "u4zegfb5UdY",
+        "title": "1 GÜNLÜĞÜNE NOOB OLDUM",
+        "channel": "SeeOk",
+        "published": "2026-12-23",
+        "views": 161020,
+        "likes": 7954,
+        "tags": []
+      },
+      {
+        "video": "aP8iwLKQx8g",
+        "title": "FAKİR UÇAK VS ZENGİN UÇAK! - Minecraft",
+        "channel": "Minecraft Parodileri",
+        "published": "2026-12-19",
+        "views": 1509289,
+        "likes": 14104,
+        "tags": [
+          "zengin fakir",
+          "minecraft",
+          "minecraft video",
+          "minecraft videoları",
+          "zengin vs fakir",
+          "kerem komiser",
+          "efekan",
+          "maykıraf",
+          "maykıraf izle",
+          "minecraft izle"
+        ]
+      },
+      {
+        "video": "EYrWg66Oc0o",
+        "title": "Minecraft'ta FELAKETLERİ Kontrol Ederek Arkadaşımı Trolledim!",
+        "channel": "Pembe Kedi",
+        "published": "2026-12-22",
+        "views": 151900,
+        "likes": 1589,
+        "tags": [
+          "Minecraft'ta DOĞAL AFET Moduyla Arkadaşımı Trolledim!",
+          "minecraft doğal afet modu",
+          "minecraft doğal afetler",
+          "minecraft troll",
+          "minecraft arkadaşımı trolledim",
+          "minecraft tsunami modu",
+          "minecraft deprem modu",
+          "minecraft hortum modu",
+          "minecraft meteor modu",
+          "minecraft tsunami"
+        ]
+      },
+      {
+        "video": "j2GEapzeXFA",
+        "title": "GALERİCİLERE ÖZEL AÇIK ARTTIRMAYA GİRDİK! ÖZEL GTR! Ekiple Car Flipper #5",
+        "channel": "VURAL",
+        "published": "2026-12-22",
+        "views": 219151,
+        "likes": 9312,
+        "tags": []
+      },
+      {
+        "video": "U5DhGnWQpnY",
+        "title": "SEZERE GİZLİCE 60.000 UC BUZ ELDİVEN ALDIK! PUBG Mobile",
+        "channel": "Vural Üzül",
+        "published": "2026-12-23",
+        "views": 124510,
+        "likes": 7296,
+        "tags": [
+          "vural üzül",
+          "pubg mobile türkiye",
+          "pubg mobile türkçe",
+          "pubg mobile"
         ]
       },
       {
@@ -922,8 +978,8 @@
         "title": "PUBG MOBILE'I GERÇEKTEN BIRAKIYORUM! ARTIK YETER!",
         "channel": "Barış G",
         "published": "2026-12-22",
-        "views": 257886,
-        "likes": 11262,
+        "views": 388276,
+        "likes": 13858,
         "tags": [
           "pubg mobile",
           "pubg",
@@ -938,30 +994,41 @@
         ]
       },
       {
-        "video": "j2GEapzeXFA",
-        "title": "GALERİCİLERE ÖZEL AÇIK ARTTIRMAYA GİRDİK! ÖZEL GTR! Ekiple Car Flipper #5",
-        "channel": "VURAL",
+        "video": "-eUB72fJH0E",
+        "title": "EN İYİSİ Efsanevi Kaos Modu geldi",
+        "channel": "HYPNOS CR",
         "published": "2026-12-22",
-        "views": 152359,
-        "likes": 8164,
+        "views": 119049,
+        "likes": 5204,
         "tags": []
       },
       {
-        "video": "CTHUyXa4ndc",
-        "title": "KEKO OLARAK KIZ TAVLAMAYA ÇALIŞMAK!! 2.BÖLÜM | HIRT SİMULATÖR",
-        "channel": "Halit Enes - ZeThron",
-        "published": "2026-12-21",
-        "views": 367168,
-        "likes": 4360,
-        "tags": []
+        "video": "idvLOi9F9BA",
+        "title": "Kimse GÜROL'u EVLAT Edinmiyor - Minecraft",
+        "channel": "Gürol Çalışkan",
+        "published": "2026-12-22",
+        "views": 152672,
+        "likes": 1625,
+        "tags": [
+          "gürol",
+          "tombiş",
+          "gürol ve tombiş",
+          "gürol çalışkan",
+          "gürol minecraft",
+          "gürol vs tombiş",
+          "zengin vs fakir",
+          "gürol çalışkan minecraft",
+          "Kimse GÜROL'u EVLAT Edinmiyor - Minecraft",
+          "minecraft izle"
+        ]
       },
       {
         "video": "1cMuxIKaK_U",
         "title": "SÜPER AYI SÜPERMAN OLDU VE GERÇEKTEN UÇTU! 😱💪",
         "channel": "YED SHOW",
         "published": "2026-12-22",
-        "views": 98084,
-        "likes": 510,
+        "views": 129122,
+        "likes": 603,
         "tags": [
           "eğlenceli oyun",
           "eğlenceli komik oyun",
@@ -976,82 +1043,42 @@
         ]
       },
       {
-        "video": "ECVPgdLd-eM",
-        "title": "BU FRİKİK BENCE GOL! İNSİGNE EFSANE RÖVEŞATA GOL! SESEGEL VS ÜMİDİ",
-        "channel": "SeseGel",
-        "published": "2026-12-21",
-        "views": 255295,
-        "likes": 6131,
-        "tags": [
-          "sesegel",
-          "hasan mustan",
-          "ümidi",
-          "sesegel ümidi",
-          "ümidi kapışma",
-          "kapışma ligi",
-          "efootball",
-          "efootball 2026",
-          "efootball mobile",
-          "efootball kapışma"
-        ]
-      },
-      {
-        "video": "0hn8QsDIZS4",
-        "title": "GİZLİ SÜPER AYI YUMURTASINI ÇALDIM! - Minecraft",
-        "channel": "MINEGREEN",
-        "published": "2026-12-20",
-        "views": 210205,
-        "likes": 2113,
-        "tags": [
-          "minecraft",
-          "minegreen",
-          "minecraft videoları",
-          "mine ve green",
-          "minegreen videoları",
-          "minegreen minecraft",
-          "mine",
-          "green",
-          "süper ayı",
-          "super bear adventure"
-        ]
-      },
-      {
-        "video": "-eUB72fJH0E",
-        "title": "EN İYİSİ Efsanevi Kaos Modu geldi",
-        "channel": "HYPNOS CR",
-        "published": "2026-12-22",
-        "views": 79333,
-        "likes": 4168,
+        "video": "RfWeAlCCcb0",
+        "title": "İLK GÜNÜN DEVAMI! 🐸🐯 *Part 2* TOCA BOCA WORLD TÜRKÇE | TOCA LIFE KING ",
+        "channel": "TOCA LIFE: KING",
+        "published": "2026-12-23",
+        "views": 78138,
+        "likes": 1805,
         "tags": []
       },
       {
-        "video": "LSKR1NUtAM4",
-        "title": "$100 Every Second You Survive 6 Stars",
-        "channel": "MrBeast Gaming",
-        "published": "2026-12-19",
-        "views": 35383645,
-        "likes": 320132,
-        "tags": []
+        "video": "I47BTE9En4c",
+        "title": "OHAAA! Favori Oyuncu SİLİNDİ? 😱 Yeni İbo ile İlk Lig Maçı! Köyferans Ligi 14. Maç!",
+        "channel": "Remzi Kamalak",
+        "published": "2026-12-23",
+        "views": 142188,
+        "likes": 5053,
+        "tags": [
+          "pes mobile",
+          "pes mobil",
+          "muhteşem pes mobile golleri",
+          "pes mobil çalım",
+          "pes mobile en güzel goller",
+          "efootball ligi",
+          "efootball oyuncu yükseltme",
+          "efootball taktikler",
+          "efootball gameplay",
+          "efootball top açılımı"
+        ]
       },
       {
-        "video": "V8gRabuiIa4",
-        "title": "Kardeşimin ZORBA Okul Sunucusunu YOK ETTİM",
-        "channel": "CortexW",
+        "video": "CTHUyXa4ndc",
+        "title": "KEKO OLARAK KIZ TAVLAMAYA ÇALIŞMAK!! 2.BÖLÜM | HIRT SİMULATÖR",
+        "channel": "Halit Enes - ZeThron",
         "published": "2026-12-21",
-        "views": 194214,
-        "likes": 3784,
-        "tags": [
-          "minecraft",
-          "minecraft türkçe",
-          "minecraft zorba",
-          "minecraft okul",
-          "minecraft okul sunucusu",
-          "minecraft kardeşim",
-          "minecraft sunucu yok etme",
-          "minecraft tnt",
-          "minecraft türkiye",
-          "minecraft 2026"
-        ]
+        "views": 438334,
+        "likes": 4732,
+        "tags": []
       }
     ]
   },
@@ -1062,8 +1089,8 @@
         "title": "Şarkıdan Futbolcuyu Tahmin Et #football #futbol #challenge #shorts #shortvideo #viral #fyp #funny",
         "channel": "AYAYAY Football",
         "published": "2026-12-11",
-        "views": 1745968,
-        "likes": 24670,
+        "views": 1773084,
+        "likes": 24960,
         "tags": []
       },
       {
@@ -1071,8 +1098,8 @@
         "title": "Kaç tane manifest şarkısı biliyorsun testi ✅ #manifest",
         "channel": "Osman Terzi",
         "published": "2026-12-07",
-        "views": 590658,
-        "likes": 5305,
+        "views": 592673,
+        "likes": 5324,
         "tags": []
       },
       {
@@ -1080,8 +1107,8 @@
         "title": "🤔 Emojilerden MANİFEST Üyesini Tahmin Et / PART 2 🧡 #manifest",
         "channel": "Manifest Lyrics",
         "published": "2026-12-09",
-        "views": 558187,
-        "likes": 4185,
+        "views": 558953,
+        "likes": 4189,
         "tags": []
       },
       {
@@ -1089,8 +1116,8 @@
         "title": "Logo Sesini Tahmin Et 🔊👍 Reklam Müziklerinden Logo Bulmaca | Yeni Logo Ses Yarışması",
         "channel": "By Bilgili",
         "published": "2026-11-27",
-        "views": 352088,
-        "likes": 2431,
+        "views": 356078,
+        "likes": 2463,
         "tags": [
           "logo ses bulmaca",
           "reklam müzikleri",
@@ -1109,8 +1136,8 @@
         "title": "BU ŞARKICI KİM? 🎤❓ Şarkıcı Bulmaca | Eksik Harflerden Şarkıcıyı Tahmin Et",
         "channel": "EmojiAbi",
         "published": "2026-11-28",
-        "views": 274861,
-        "likes": 492,
+        "views": 275679,
+        "likes": 493,
         "tags": [
           "şarkıcı bulmaca",
           "bu şarkıcı kim",
@@ -1129,46 +1156,17 @@
         "title": "Küçüklük Fotoğrafından Şarkıcıyı Tahmin Et 🎤Bu Şarkıcı Kim 🎈Şarkıcı Bulmaca",
         "channel": "Soru Şekerleri",
         "published": "2026-12-12",
-        "views": 225032,
-        "likes": 458,
+        "views": 228396,
+        "likes": 468,
         "tags": []
-      },
-      {
-        "video": "owNynT1XDog",
-        "title": "😳Klipten TR-Pop Şarkısını Tahmin Et! (PART 2) #shorts",
-        "channel": "QUIZ TRPOP GAMES ",
-        "published": "2026-12-07",
-        "views": 197284,
-        "likes": 1423,
-        "tags": []
-      },
-      {
-        "video": "c-GQL9vMP7o",
-        "title": "🎤 Şarkıcıyı Tahmin Et 1! Bu Şarkıyı Kim Söylüyor?",
-        "channel": "Hitkolik",
-        "published": "2026-12-16",
-        "views": 194173,
-        "likes": 2175,
-        "tags": [
-          "yarışma uzmanı",
-          "yarışma",
-          "uzman",
-          "robot",
-          "bilgi yarışması",
-          "quiz",
-          "test",
-          "shorts",
-          "roblox",
-          "minecraft"
-        ]
       },
       {
         "video": "URjyOe__RsM",
         "title": "🎶 Bu Şarkıyı Kim Söylüyor? 3! Gerçek Hayranlar Bilir!",
         "channel": "Hitkolik",
         "published": "2026-12-18",
-        "views": 184275,
-        "likes": 3312,
+        "views": 219409,
+        "likes": 3950,
         "tags": [
           "yarışma uzmanı",
           "yarışma",
@@ -1183,12 +1181,12 @@
         ]
       },
       {
-        "video": "fP_K6eI7fT0",
-        "title": "📻 Bu Şarkıyı Kim Söylüyor? 4! Gerçek Hayranlar Bilir! 🔥",
+        "video": "c-GQL9vMP7o",
+        "title": "🎤 Şarkıcıyı Tahmin Et 1! Bu Şarkıyı Kim Söylüyor?",
         "channel": "Hitkolik",
-        "published": "2026-12-19",
-        "views": 137365,
-        "likes": 765,
+        "published": "2026-12-16",
+        "views": 208728,
+        "likes": 2381,
         "tags": [
           "yarışma uzmanı",
           "yarışma",
@@ -1200,6 +1198,35 @@
           "shorts",
           "roblox",
           "minecraft"
+        ]
+      },
+      {
+        "video": "owNynT1XDog",
+        "title": "😳Klipten TR-Pop Şarkısını Tahmin Et! (PART 2) #shorts",
+        "channel": "QUIZ TRPOP GAMES ",
+        "published": "2026-12-07",
+        "views": 197321,
+        "likes": 1424,
+        "tags": []
+      },
+      {
+        "video": "s8gIEWsdqxM",
+        "title": "EMOJİLERLE ŞARKI TAHMİN ETME CHALLENGE !? | Gamze Karta Öykü Karta",
+        "channel": "Öykü Ada Karta",
+        "published": "2026-12-22",
+        "views": 140589,
+        "likes": 1706,
+        "tags": [
+          "gamzekarta",
+          "gamze karta kızı",
+          "tiktok",
+          "tiktok fenomenleri",
+          "tiktok gamze karta",
+          "öykü karta",
+          "ada karta",
+          "ada bebek",
+          "emojilerle şarkı tahmin etme",
+          "emojiden şarkı tahmin etme"
         ]
       }
     ],
@@ -1209,8 +1236,8 @@
         "title": "Emojilerden Kelime Bulmaca ❓🤔 Emojiden Kelimeyi Tahmin Etme Oyunu 5. Bölüm | Yeni Emoji Bilmece",
         "channel": "EmojiAbi",
         "published": "2026-12-05",
-        "views": 280487,
-        "likes": 652,
+        "views": 283599,
+        "likes": 655,
         "tags": [
           "emojilerden kelime bulmaca",
           "kelime bulmaca emoji",
@@ -1229,8 +1256,8 @@
         "title": "BU ŞARKICI KİM? 🎤❓ Şarkıcı Bulmaca | Eksik Harflerden Şarkıcıyı Tahmin Et",
         "channel": "EmojiAbi",
         "published": "2026-11-28",
-        "views": 274861,
-        "likes": 492,
+        "views": 275679,
+        "likes": 493,
         "tags": [
           "şarkıcı bulmaca",
           "bu şarkıcı kim",
@@ -1249,8 +1276,8 @@
         "title": "Küçüklük Fotoğrafından Şarkıcıyı Tahmin Et 🎤Bu Şarkıcı Kim 🎈Şarkıcı Bulmaca",
         "channel": "Soru Şekerleri",
         "published": "2026-12-12",
-        "views": 225032,
-        "likes": 458,
+        "views": 228396,
+        "likes": 468,
         "tags": []
       },
       {
@@ -1258,8 +1285,17 @@
         "title": "KARM6'dan Eğlenceli Şarkı Bulma Oyunu!",
         "channel": "TRPOPBASE",
         "published": "2026-11-25",
-        "views": 158840,
-        "likes": 3867,
+        "views": 159408,
+        "likes": 3878,
+        "tags": []
+      },
+      {
+        "video": "vxK1PrqtPaQ",
+        "title": "Bu Emojiler Hangi Şarkıyı Anlatıyor? 🤔 Yeni Emoji Şarkı Bulmaca",
+        "channel": "Soru Şekerleri",
+        "published": "2026-12-19",
+        "views": 72946,
+        "likes": 213,
         "tags": []
       },
       {
@@ -1267,8 +1303,8 @@
         "title": "TR-POP ŞARKICILARINI TAHMİN ET!🔥🤔 Eksik Harflerden Şarkıcı Bulmaca🎵🎤",
         "channel": "Kanguru Quiz",
         "published": "2026-12-05",
-        "views": 70467,
-        "likes": 231,
+        "views": 71026,
+        "likes": 233,
         "tags": [
           "şarkıcı bulmaca",
           "şarkıcı quiz",
@@ -1281,21 +1317,12 @@
         ]
       },
       {
-        "video": "vxK1PrqtPaQ",
-        "title": "Bu Emojiler Hangi Şarkıyı Anlatıyor? 🤔 Yeni Emoji Şarkı Bulmaca",
-        "channel": "Soru Şekerleri",
-        "published": "2026-12-19",
-        "views": 67959,
-        "likes": 201,
-        "tags": []
-      },
-      {
         "video": "SPgLucXJHm4",
         "title": "🎧 Bu Şarkıyı Kim Söylüyor? 2! Gerçek Hayranlar Bilir!",
         "channel": "Hitkolik",
         "published": "2026-12-17",
-        "views": 54663,
-        "likes": 408,
+        "views": 56236,
+        "likes": 415,
         "tags": [
           "yarışma uzmanı",
           "yarışma",
@@ -1314,8 +1341,8 @@
         "title": "Girişinden Şarkıyı Tahmin Edebilir misin?🤔 ŞARKI BULMACA🎵",
         "channel": "Hemen Bak",
         "published": "2026-12-09",
-        "views": 40705,
-        "likes": 148,
+        "views": 41937,
+        "likes": 151,
         "tags": [
           "girişinden şarkıyı tahmin et",
           "girişinden şarkı tanıma",
@@ -1330,53 +1357,51 @@
         ]
       },
       {
-        "video": "JAs40lBnzeY",
-        "title": "Çarktan Çıkan Şarkıcının Bir Şarkısını Söyleyebilir misin?🤔 ÇARKIFELEK ŞARKI BULMACA🎡🎵",
-        "channel": "Hemen Bak",
-        "published": "2026-12-12",
-        "views": 21719,
-        "likes": 120,
+        "video": "HyP5p9-QUcI",
+        "title": "TR-POP Grubu Şarkı Sözünü Emojilerden Bul 🎵🔥 Şarkıyı Tahmin Et | Manifest, Crush, Aura, Karma",
+        "channel": "EmojiAbi",
+        "published": "2026-12-19",
+        "views": 13771,
+        "likes": 73,
         "tags": [
-          "çarkıfelek",
-          "bir şarkı söyle",
+          "TR-POP",
+          "TR-POP testi",
+          "emojilerden şarkı bul",
+          "emojilerden şarkı sözü bul",
           "şarkı bulmaca",
-          "şarkı bilmece",
-          "şarkı testi",
           "şarkıyı tahmin et",
-          "şarkıcı bulmaca",
-          "şarkıcı testi",
-          "müzik testi",
-          "türkçe pop quiz"
+          "Manifest",
+          "Manifest şarkıları",
+          "Manifest testi",
+          "Manifest quiz"
         ]
       },
       {
-        "video": "rqtfd5HOFww",
-        "title": "Büyük Küçük Orta 🍉 Kavramları Öğreniyorum: Şarkı ve Tahmin Oyunu | Bostan Bandosu Çocuk Şarkıları",
-        "channel": "Bostan Bandosu",
-        "published": "2026-12-02",
-        "views": 5730,
-        "likes": 6,
-        "tags": [
-          "büyük küçük orta",
-          "büyük küçük",
-          "büyük küçük okul öncesi",
-          "büyük küçük şarkısı",
-          "büyük küçük kavramı",
-          "kavramları öğreniyorum",
-          "zıt kavramlar",
-          "büyükten küçüğe sıralama",
-          "meyveler sebzeler",
-          "tahmin oyunu"
-        ]
+        "video": "-k_Ft40JByM",
+        "title": "Emojiler ve Harflerle Şarkıyı Tahmin Et🎵 23 Popüler Şarkı | Türkçe Pop Şarkı Bulmaca",
+        "channel": "Soru Şekerleri",
+        "published": "2026-12-22",
+        "views": 11742,
+        "likes": 60,
+        "tags": []
       }
     ],
     "kutu oyunu arkadaşlarla": [
+      {
+        "video": "17oPjeePbmE",
+        "title": "Satın Aldığım Depodan Kutu Oyunları Çıktı",
+        "channel": "Tarık Akat",
+        "published": "2026-12-19",
+        "views": 10857,
+        "likes": 164,
+        "tags": []
+      },
       {
         "video": "E0b50voVKh4",
         "title": "Kutu Kutu Pense Oynayalım mı? 📦 Arkadaşlarla Oyun Müzikleri 2026",
         "channel": "Tele Domi Çocuk Şarkıları",
         "published": "2026-12-07",
-        "views": 3211,
+        "views": 3227,
         "likes": 1,
         "tags": [
           "tatlış tavşan",
@@ -1396,7 +1421,7 @@
         "title": "#reklam İFŞA 👀 Bunu Kim Yazdı? | Kutu Oyunu Tavsiyesi #13 #shorts",
         "channel": "LikeBox",
         "published": "2026-12-06",
-        "views": 1002,
+        "views": 1004,
         "likes": 13,
         "tags": [
           "ifşa kart oyunu",
@@ -1425,7 +1450,7 @@
         "title": "Arkadaşımla kutu oyunu oynadım!?",
         "channel": "Ada'yla ders çalışıyorum",
         "published": "2026-12-17",
-        "views": 797,
+        "views": 798,
         "likes": 3,
         "tags": []
       }
@@ -1436,8 +1461,8 @@
         "title": "Kim Kardashian vs. Sarah Paulson | Hot Ones Versus",
         "channel": "First We Feast",
         "published": "2026-11-24",
-        "views": 3975519,
-        "likes": 46397,
+        "views": 3999106,
+        "likes": 46565,
         "tags": [
           "kim kardashian",
           "sarah paulsen",
@@ -1456,8 +1481,8 @@
         "title": "Shayne Topp and Angela Giarratana | Hot Ones Game Night",
         "channel": "First We Feast",
         "published": "2026-12-02",
-        "views": 3326097,
-        "likes": 86403,
+        "views": 3343256,
+        "likes": 86651,
         "tags": [
           "smosh",
           "hot ones",
@@ -1476,8 +1501,8 @@
         "title": "FLIP 7: SMOSH EDITION!",
         "channel": "Smosh Games",
         "published": "2026-11-29",
-        "views": 3144401,
-        "likes": 89133,
+        "views": 3156370,
+        "likes": 89283,
         "tags": [
           "smosh",
           "smosh games",
@@ -1496,8 +1521,17 @@
         "title": "Main Mimic Party, Bravy Malah Jago Niruin Suara Binatang",
         "channel": "M&H",
         "published": "2026-11-30",
-        "views": 2383071,
-        "likes": 86028,
+        "views": 2401639,
+        "likes": 86666,
+        "tags": []
+      },
+      {
+        "video": "JRu3g3b9Qg0",
+        "title": "The last game always gets a little too competitive 😂👇🏼Comment “games” and I’ll share the",
+        "channel": "Remington Avenue",
+        "published": "2026-12-16",
+        "views": 1940156,
+        "likes": 34375,
         "tags": []
       },
       {
@@ -1505,8 +1539,8 @@
         "title": "Chloe Fineman | Hot Ones Game Night",
         "channel": "First We Feast",
         "published": "2026-12-14",
-        "views": 1927649,
-        "likes": 7621,
+        "views": 1935329,
+        "likes": 7708,
         "tags": [
           "chloe fineman",
           "hot ones",
@@ -1521,21 +1555,12 @@
         ]
       },
       {
-        "video": "JRu3g3b9Qg0",
-        "title": "The last game always gets a little too competitive 😂👇🏼Comment “games” and I’ll share the",
-        "channel": "Remington Avenue",
-        "published": "2026-12-16",
-        "views": 1859873,
-        "likes": 33693,
-        "tags": []
-      },
-      {
         "video": "FqzKzBQL_iA",
         "title": "A New Hues & Cues? | Board AF: Hints & Tints",
         "channel": "Smosh Games",
         "published": "2026-12-18",
-        "views": 977716,
-        "likes": 27817,
+        "views": 1002457,
+        "likes": 28360,
         "tags": [
           "smosh",
           "smosh games",
@@ -1550,31 +1575,51 @@
         ]
       },
       {
+        "video": "Q-joynKEQ-o",
+        "title": "Let’s Play Some Puzzle Games & Break Some Brains 🤯🧩",
+        "channel": "Danny Padilla Games",
+        "published": "2026-12-17",
+        "views": 688584,
+        "likes": 1058,
+        "tags": [
+          "Kanoodle",
+          "Kanoodle puzzle",
+          "Kanoodle Challenge",
+          "Kanoodle ultimate champion",
+          "Puzzle Game",
+          "brain teaser",
+          "puzzle",
+          "gaming"
+        ]
+      },
+      {
         "video": "fEwZiOShuvs",
         "title": "En yüksek puanı alan 50 kişinin CRUSHENDO Listening Party’ye katılacağı CRUSHLAND, şimdi yayında! 🤍",
         "channel": "CRUSH",
         "published": "2026-12-22",
-        "views": 508265,
-        "likes": 31288,
+        "views": 660343,
+        "likes": 36529,
         "tags": []
       },
       {
-        "video": "lWe5K4HChSE",
-        "title": "The oinkredible ‘You Laugh, You Lose’ party game 🐷 #boardgames #partygames #gamenight #sponsored",
-        "channel": "Tiktok BoardGames",
-        "published": "2026-12-18",
-        "views": 217716,
-        "likes": 4352,
-        "tags": []
-      },
-      {
-        "video": "SEjTOGn9zks",
-        "title": "63829273 BOYUTLU SATRANÇ",
-        "channel": "Caner & Zeynep",
-        "published": "2026-12-05",
-        "views": 184653,
-        "likes": 2140,
-        "tags": []
+        "video": "Ip4zZ7Yr4MM",
+        "title": "Let’s Play Some Puzzle Games & Break Some Brains 🤯🧩",
+        "channel": "Danny Padilla Games",
+        "published": "2026-12-22",
+        "views": 490587,
+        "likes": 832,
+        "tags": [
+          "Kanoodle",
+          "Kanoodle puzzle",
+          "Kanoodle Challenge",
+          "Kanoodle ultimate champion",
+          "Puzzle Game",
+          "brain teaser",
+          "puzzle",
+          "gaming",
+          "dannypadillagames",
+          "kids puzzle game"
+        ]
       }
     ],
     "guess the song challenge": [
@@ -1583,8 +1628,8 @@
         "title": "Can Arnold Schwarzenegger Guess the Weight?",
         "channel": "MrBeast",
         "published": "2026-11-30",
-        "views": 100332883,
-        "likes": 2151661,
+        "views": 101960742,
+        "likes": 2171503,
         "tags": []
       },
       {
@@ -1592,8 +1637,8 @@
         "title": "Guess the Game theme songs  #relaxing #gta",
         "channel": "Satisfy3Dverse",
         "published": "2026-12-01",
-        "views": 71089893,
-        "likes": 393406,
+        "views": 71597173,
+        "likes": 396196,
         "tags": []
       },
       {
@@ -1601,8 +1646,8 @@
         "title": "Can You Guess With 1 Note? Play these songs on the Kartier Piano @DJ_Kartier",
         "channel": "Marvin Blend 2",
         "published": "2026-12-09",
-        "views": 19591552,
-        "likes": 98036,
+        "views": 19641960,
+        "likes": 98295,
         "tags": []
       },
       {
@@ -1610,8 +1655,8 @@
         "title": "تحدي كلمه في اغنيه part 8 💥",
         "channel": "كورال سماعي - sma3y choir",
         "published": "2026-12-16",
-        "views": 7958003,
-        "likes": 76652,
+        "views": 8212118,
+        "likes": 78162,
         "tags": []
       },
       {
@@ -1619,8 +1664,8 @@
         "title": "This Song Challenge Will Test Your Music Skills 🎵🔥Guess the Song Before Time Runs Out! 😂 #shorts",
         "channel": " fun max team",
         "published": "2026-12-12",
-        "views": 5224817,
-        "likes": 23896,
+        "views": 5272256,
+        "likes": 24081,
         "tags": []
       },
       {
@@ -1628,8 +1673,8 @@
         "title": "Guess the Song in Just 3 Seconds! 🎵😱 Only True Music Lovers Can Win This Challenge! 🔥 #shorts",
         "channel": " fun max team",
         "published": "2026-12-20",
-        "views": 4178301,
-        "likes": 20323,
+        "views": 4366584,
+        "likes": 21038,
         "tags": []
       },
       {
@@ -1637,8 +1682,8 @@
         "title": "Ultimate Song Challenge 🎵🔥 Guess the Song Before the Beat Drops! 😱 #songchallenge #shorts",
         "channel": " fun max team",
         "published": "2026-12-18",
-        "views": 4043655,
-        "likes": 22581,
+        "views": 4210556,
+        "likes": 23277,
         "tags": []
       },
       {
@@ -1646,8 +1691,8 @@
         "title": "تحدي كلمة في أغنيه part 5 💥♥️",
         "channel": "كورال سماعي - sma3y choir",
         "published": "2026-12-06",
-        "views": 4037657,
-        "likes": 37515,
+        "views": 4090815,
+        "likes": 37937,
         "tags": []
       },
       {
@@ -1655,7 +1700,7 @@
         "title": "Tried Guess The Chocolate Name By Emoji 🤔 Challenge In Public For Amazing Pizza 🍕😍 #shorts",
         "channel": "YOUR NITISH",
         "published": "2026-12-15",
-        "views": 3998345,
+        "views": 4054004,
         "likes": 0,
         "tags": []
       },
@@ -1664,8 +1709,8 @@
         "title": "🎵 PICTURE TO SONG CHALLENGE! | Telugu Songs | Wife vs Husband | #movie #songs #shorts",
         "channel": "Bhaskar & Family",
         "published": "2026-12-05",
-        "views": 3398141,
-        "likes": 51995,
+        "views": 3449308,
+        "likes": 52597,
         "tags": []
       }
     ]
