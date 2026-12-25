@@ -87,7 +87,7 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - JB_9Xn1pnj8: 1.043 / 1.032 / 0.78 / 0.477 / 0.039
 - ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts: 1.377 / 1.231 / 1.135 / 1.047 / 0.475
 - r5VN-ISzaD4: 1.03 / 1.014 / 0.712 / 0.459 / 0.038
-- 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…: 1.088 / 1.077 / 0.853 / 0.569 / 0.101
+- 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…: 1.088 / 1.077 / 0.852 / 0.571 / 0.101
 
 ## Son yüklemeler
 - 2026-12-23 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 269 izlenme, 1 yorum
@@ -97,6 +97,6 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 43 izlenme, 1 yorum
 - 2026-12-18 · 4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır — 89 izlenme, 3 yorum
 - 2026-12-18 · Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin? — 0 izlenme, 0 yorum
-- 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 87 izlenme, 1 yorum
+- 2026-12-17 · Yonca Evcimik, Mirkelam, MFÖ Bu şarkılar hangi yıl çıktı? #yoncaevcimik  #barışmanço #90lar #shorts — 89 izlenme, 1 yorum
 - 2026-12-16 · Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk — 454 izlenme, 1 yorum
 - 2026-12-15 · Reynmen, Kalben, KÖFN… Bu şarkılar hangi yıl çıktı? 👀 #reynmen  #kalben  #köfn #model #shorts — 332 izlenme, 1 yorum

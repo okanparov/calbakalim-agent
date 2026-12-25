@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "account": {
     "id": "17841413577936033",
-    "followers_count": 44,
+    "followers_count": 45,
     "follows_count": 28,
     "media_count": 29,
     "name": "Çal Bakalım 🎶 Şarkı Bulmacası",
@@ -41,15 +41,15 @@
       "permalink": "https://www.instagram.com/reel/DhTAxL-KKYY/",
       "timestamp": "2026-12-23T16:03:28+0000",
       "insights": {
-        "views": 131,
-        "reach": 113,
+        "views": 132,
+        "reach": 114,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 4062,
-        "ig_reels_video_view_total_time": 483452
+        "ig_reels_avg_watch_time": 4254,
+        "ig_reels_video_view_total_time": 514809
       }
     },
     {
@@ -83,7 +83,7 @@
       "permalink": "https://www.instagram.com/reel/DhQb92LuoeL/",
       "timestamp": "2026-12-22T16:03:21+0000",
       "insights": {
-        "views": 364,
+        "views": 365,
         "reach": 279,
         "likes": 5,
         "comments": 0,
@@ -132,8 +132,8 @@
         "shares": 1,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 10511,
-        "ig_reels_video_view_total_time": 1692319
+        "ig_reels_avg_watch_time": 10461,
+        "ig_reels_video_view_total_time": 1694816
       }
     },
     {
@@ -188,15 +188,15 @@
       "permalink": "https://www.instagram.com/reel/DhKpJW4zxAQ/",
       "timestamp": "2026-12-20T10:03:05+0000",
       "insights": {
-        "views": 170,
-        "reach": 138,
+        "views": 171,
+        "reach": 139,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 4872,
-        "ig_reels_video_view_total_time": 687012
+        "ig_reels_avg_watch_time": 4842,
+        "ig_reels_video_view_total_time": 687641
       }
     },
     {
@@ -251,15 +251,15 @@
       "permalink": "https://www.instagram.com/reel/DhGI3ofv7yO/",
       "timestamp": "2026-12-18T16:04:12+0000",
       "insights": {
-        "views": 138,
-        "reach": 119,
+        "views": 139,
+        "reach": 120,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 5602,
-        "ig_reels_video_view_total_time": 722755
+        "ig_reels_avg_watch_time": 5960,
+        "ig_reels_video_view_total_time": 780860
       }
     },
     {
@@ -338,7 +338,7 @@
         "title": "Erişilen hesaplar",
         "description": "Reklamlarda görenler dahil olmak üzere içeriklerini en az bir kez gören tekil hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Erişim, gösterimlerden farklıdır. İçeriğini aynı hesapların birden fazla kez görmesi gösterimlere dahil edilirken erişime dahil edilmez. Bu ölçüm tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 10115
+          "value": 10440
         }
       },
       {
@@ -348,7 +348,7 @@
         "title": "Görüntülemeler",
         "description": "İçeriğinin oynatılma veya gösterilme sayısı. İçeriklere Reels videoları, gönderiler ve hikayeler dahildir.",
         "total_value": {
-          "value": 15063
+          "value": 15610
         }
       },
       {
@@ -358,7 +358,7 @@
         "title": "Etkileşimde bulunan hesaplar",
         "description": "Reklamlarda etkileşimde bulunanlar dahil olmak üzere içeriklerinle etkileşimde bulunan hesapların sayısı. İçeriklere gönderiler, hikayeler, Reels videoları, videolar ve canlı videolar dahildir. Etkileşimlere beğenmeler, kaydetmeler, yorumlar, paylaşımlar veya yanıtlar gibi eylemler dahil olabilir. Bu ölçümler tahminidir ve geliştirme aşamasındadır.",
         "total_value": {
-          "value": 100
+          "value": 103
         }
       },
       {
@@ -368,13 +368,13 @@
         "title": "İçerik etkileşimleri",
         "description": "Öne çıkan içeriklerdeki tüm etkileşimler dahil olmak üzere gönderi etkileşimlerinin, Reels videosu etkileşimlerinin, video etkileşimlerinin ve canlı video etkileşimlerinin toplam sayısı.",
         "total_value": {
-          "value": 258
+          "value": 261
         }
       }
     ],
     "paging": {
-      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1793336493&until=1795755693",
-      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1798174895&until=1800594095"
+      "previous": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1793361144&until=1795780344",
+      "next": "https://graph.facebook.com/v27.0/17841413577936033/insights?metric=reach%2Cviews%2Caccounts_engaged%2Ctotal_interactions&period=day&metric_type=total_value&access_token=EAAO3E5e3jb4BTHCI6ec4cXPWppLRZBaIOrLNVEZA1Q11ZCwwmdDYbZC2ZAZBKLvOKyvI5BFxhWeZAlAfPBKtqtcyCMm0SwLvOZAPVzeYw9ivqRvZBBuu1XZBp9VxXS5XQz7li1otHdGWc0E7GzDfmQih5PpU3zgSJ2zwBucs5XTnLERDUwWGWykPZANpsf9C9C8fmQhtFGQKz1v4MGsRBczWau1r9J2yLvmAKtbevVr034a4Ri81jtArypxPQZDZD&since=1798199546&until=1800618746"
     }
   }
 }
