@@ -1,36 +1,25 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "period": [
-    "2026-11-27",
-    "2026-12-24"
+    "2026-11-28",
+    "2026-12-25"
   ],
   "channel": {
     "id": "UC_s8BCXlZGStLZf1lE02ESA",
     "title": "Cal Bakalim",
     "subscribers": 43,
-    "total_views": 11059,
-    "videos": 14
+    "total_views": 11959,
+    "videos": 15
   },
   "summary": {
-    "views": 10677,
-    "watch_minutes": 1137,
+    "views": 11019,
+    "watch_minutes": 1160,
     "subs_net": 43,
-    "likes": 91,
-    "comments": 28,
+    "likes": 92,
+    "comments": 29,
     "shares": 1
   },
   "daily": [
-    {
-      "day": "2026-11-27",
-      "views": 0,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
     {
       "day": "2026-11-28",
       "views": 0,
@@ -286,9 +275,9 @@
     },
     {
       "day": "2026-12-21",
-      "views": 907,
-      "estimatedMinutesWatched": 176,
-      "averageViewDuration": 19,
+      "views": 902,
+      "estimatedMinutesWatched": 175,
+      "averageViewDuration": 20,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 6,
@@ -305,12 +294,23 @@
       "likes": 6,
       "comments": 1,
       "shares": 0
+    },
+    {
+      "day": "2026-12-23",
+      "views": 347,
+      "estimatedMinutesWatched": 24,
+      "averageViewDuration": 13,
+      "subscribersGained": 1,
+      "subscribersLost": 1,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
     }
   ],
   "top_videos": [
     {
       "video": "SaXKgfKMfhs",
-      "views": 4416,
+      "views": 4417,
       "estimatedMinutesWatched": 367,
       "averageViewPercentage": 55.83,
       "likes": 42,
@@ -322,9 +322,9 @@
     },
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1244,
+      "views": 1245,
       "estimatedMinutesWatched": 174,
-      "averageViewPercentage": 50.74000000000001,
+      "averageViewPercentage": 50.690000000000005,
       "likes": 10,
       "comments": 7,
       "subscribersGained": 0,
@@ -334,9 +334,9 @@
     },
     {
       "video": "KArLof5eqtw",
-      "views": 1140,
-      "estimatedMinutesWatched": 126,
-      "averageViewPercentage": 93.63,
+      "views": 1201,
+      "estimatedMinutesWatched": 133,
+      "averageViewPercentage": 93.35,
       "likes": 4,
       "comments": 1,
       "subscribersGained": 1,
@@ -346,7 +346,7 @@
     },
     {
       "video": "r5VN-ISzaD4",
-      "views": 1138,
+      "views": 1139,
       "estimatedMinutesWatched": 137,
       "averageViewPercentage": 49.6,
       "likes": 11,
@@ -358,9 +358,9 @@
     },
     {
       "video": "114xbbM03kE",
-      "views": 1096,
+      "views": 1102,
       "estimatedMinutesWatched": 200,
-      "averageViewPercentage": 59.089999999999996,
+      "averageViewPercentage": 59.21999999999999,
       "likes": 8,
       "comments": 2,
       "subscribersGained": 0,
@@ -405,6 +405,18 @@
       "duration": "PT36S"
     },
     {
+      "video": "X6U2UG4ZOs8",
+      "views": 268,
+      "estimatedMinutesWatched": 17,
+      "averageViewPercentage": 51.190000000000005,
+      "likes": 1,
+      "comments": 1,
+      "subscribersGained": 1,
+      "title": "Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin?",
+      "published": "2026-12-23",
+      "duration": "PT29S"
+    },
+    {
       "video": "PAgEFfCpix8",
       "views": 183,
       "estimatedMinutesWatched": 21,
@@ -415,25 +427,13 @@
       "title": "Annen bunları ezbere bilir ama yılını bilir mi? 🤔 4 efsane şarkı #müziktesti #şarkıtahmin",
       "published": "2026-12-13",
       "duration": "PT38S"
-    },
-    {
-      "video": "ijuZuh1ms-Y",
-      "views": 86,
-      "estimatedMinutesWatched": 3,
-      "averageViewPercentage": 46.68,
-      "likes": 1,
-      "comments": 3,
-      "subscribersGained": 0,
-      "title": "4 kişi, 1 masa: Çal Bakalım nasıl oynanır? 🎶 Üçüncü oyuncu fena yanıldı #kutuoyunu  #nasıloynanır",
-      "published": "2026-12-18",
-      "duration": "PT47S"
     }
   ],
   "traffic_sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 6586,
-      "estimatedMinutesWatched": 890
+      "views": 6905,
+      "estimatedMinutesWatched": 912
     },
     {
       "insightTrafficSourceType": "ADVERTISING",
@@ -442,13 +442,13 @@
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 613,
-      "estimatedMinutesWatched": 51
+      "views": 633,
+      "estimatedMinutesWatched": 53
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 106,
-      "estimatedMinutesWatched": 21
+      "views": 109,
+      "estimatedMinutesWatched": 22
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
@@ -462,7 +462,7 @@
     },
     {
       "insightTrafficSourceType": "NOTIFICATION",
-      "views": 4,
+      "views": 5,
       "estimatedMinutesWatched": 2
     },
     {
@@ -479,19 +479,19 @@
   "search_terms": [
     {
       "insightTrafficSourceDetail": "şarkılar",
-      "views": 67
+      "views": 68
     },
     {
       "insightTrafficSourceDetail": "sarkilar",
       "views": 15
     },
     {
-      "insightTrafficSourceDetail": "şarkı bilmece",
-      "views": 8
+      "insightTrafficSourceDetail": "2000ler türkçe pop",
+      "views": 9
     },
     {
-      "insightTrafficSourceDetail": "2000ler türkçe pop",
-      "views": 6
+      "insightTrafficSourceDetail": "şarkı bilmece",
+      "views": 8
     },
     {
       "insightTrafficSourceDetail": "murat boz",
@@ -580,26 +580,34 @@
   ],
   "recent_uploads": [
     {
+      "video": "veIXD45HetE",
+      "title": "Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin?",
+      "published": "2026-12-25",
+      "views": 917,
+      "likes": 1,
+      "comments": 1
+    },
+    {
       "video": "X6U2UG4ZOs8",
       "title": "Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin?",
       "published": "2026-12-23",
-      "views": 269,
-      "likes": 1,
+      "views": 272,
+      "likes": 2,
       "comments": 1
     },
     {
       "video": "KArLof5eqtw",
       "title": "❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts",
       "published": "2026-12-22",
-      "views": 1235,
-      "likes": 4,
+      "views": 1244,
+      "likes": 5,
       "comments": 1
     },
     {
       "video": "114xbbM03kE",
       "title": "5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…",
       "published": "2026-12-21",
-      "views": 1103,
+      "views": 1108,
       "likes": 8,
       "comments": 2
     },
@@ -607,7 +615,7 @@
       "video": "Bscad2qL-8I",
       "title": "Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin?",
       "published": "2026-12-20",
-      "views": 401,
+      "views": 405,
       "likes": 1,
       "comments": 1
     },
@@ -615,7 +623,7 @@
       "video": "GI2KMBdSD5U",
       "title": "Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor",
       "published": "2026-12-19",
-      "views": 43,
+      "views": 48,
       "likes": 1,
       "comments": 1
     },
@@ -626,14 +634,6 @@
       "views": 89,
       "likes": 1,
       "comments": 3
-    },
-    {
-      "video": "veIXD45HetE",
-      "title": "Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin?",
-      "published": "2026-12-18",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
     },
     {
       "video": "SldhBRN_na4",
@@ -647,7 +647,7 @@
       "video": "5Q89_43nopc",
       "title": "Orhan Gencebay mı, İbrahim Tatlıses mi?  #orhangencebay   #ibrahimtatlıses #arabesk",
       "published": "2026-12-16",
-      "views": 454,
+      "views": 455,
       "likes": 1,
       "comments": 1
     },
@@ -663,13 +663,13 @@
   "countries": [
     {
       "country": "TR",
-      "views": 8915,
-      "estimatedMinutesWatched": 926
+      "views": 9133,
+      "estimatedMinutesWatched": 942
     },
     {
       "country": "AZ",
-      "views": 925,
-      "estimatedMinutesWatched": 127
+      "views": 1005,
+      "estimatedMinutesWatched": 132
     },
     {
       "country": "UZ",
@@ -722,28 +722,28 @@
   "engaged_views": [
     {
       "video": "SaXKgfKMfhs",
-      "views": 4416,
+      "views": 4417,
       "engagedViews": 807
     },
     {
       "video": "JB_9Xn1pnj8",
-      "views": 1244,
-      "engagedViews": 463
+      "views": 1245,
+      "engagedViews": 464
     },
     {
       "video": "KArLof5eqtw",
-      "views": 1140,
-      "engagedViews": 510
+      "views": 1201,
+      "engagedViews": 538
     },
     {
       "video": "r5VN-ISzaD4",
-      "views": 1138,
+      "views": 1139,
       "engagedViews": 364
     },
     {
       "video": "114xbbM03kE",
-      "views": 1096,
-      "engagedViews": 557
+      "views": 1102,
+      "engagedViews": 556
     },
     {
       "video": "5Q89_43nopc",
@@ -761,14 +761,14 @@
       "engagedViews": 142
     },
     {
+      "video": "X6U2UG4ZOs8",
+      "views": 268,
+      "engagedViews": 49
+    },
+    {
       "video": "PAgEFfCpix8",
       "views": 183,
       "engagedViews": 54
-    },
-    {
-      "video": "ijuZuh1ms-Y",
-      "views": 86,
-      "engagedViews": 7
     }
   ],
   "retention": [
@@ -794,22 +794,22 @@
       "at_05": 1.032,
       "at_10": 1.017,
       "at_25": 0.78,
-      "at_50": 0.477,
-      "at_75": 0.294,
+      "at_50": 0.476,
+      "at_75": 0.293,
       "at_100": 0.039
     },
     {
       "video": "KArLof5eqtw",
       "points": 100,
       "seconds": 14,
-      "at_1s": 1.377,
-      "at_2s": 1.231,
-      "at_05": 1.414,
-      "at_10": 1.29,
-      "at_25": 1.135,
-      "at_50": 1.047,
+      "at_1s": 1.364,
+      "at_2s": 1.221,
+      "at_05": 1.403,
+      "at_10": 1.282,
+      "at_25": 1.125,
+      "at_50": 1.043,
       "at_75": 0.851,
-      "at_100": 0.475
+      "at_100": 0.472
     },
     {
       "video": "r5VN-ISzaD4",
@@ -832,9 +832,9 @@
       "at_2s": 1.077,
       "at_05": 1.061,
       "at_10": 1.072,
-      "at_25": 0.852,
-      "at_50": 0.571,
-      "at_75": 0.386,
+      "at_25": 0.853,
+      "at_50": 0.572,
+      "at_75": 0.387,
       "at_100": 0.101
     }
   ]
