@@ -6,7 +6,7 @@
 - 2026-12-24 · Orhan Gencebay mı, İbrahim Tatlıses mi? 🎻 Arabeskin iki usta — 132 / 113 / 5 / 0 / 0 / 0 · ort. 6.0 sn
 - 2026-12-23 · Zaman tüneli: Hangisi önce, hangisi sonra? ⏳ — 133 / 115 / 5 / 0 / 0 / 0 · ort. 4.2 sn
 - 2026-12-23 · Zeynep Bastık mı, Mabel Matiz mi? 🌊 Son yılların hitleri, ha — 148 / 124 / 4 / 0 / 0 / 0 · ort. 7.8 sn
-- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 — 379 / 290 / 5 / 0 / 1 / 0 · ort. 6.0 sn
+- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 — 384 / 293 / 7 / 0 / 1 / 1 · ort. 6.0 sn
 - 2026-12-22 · MFÖ mü, Yeni Türkü mü? 📻 80'lerin en sevilen iki grubu, hang — 139 / 123 / 4 / 0 / 0 / 0 · ort. 4.3 sn
 - 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 — 170 / 135 / 5 / 0 / 1 / 0 · ort. 10.3 sn
 - 2026-12-21 · Simge mi, Aleyna Tilki mi? ✨ Yakın zaman ama yılları tahmin  — 154 / 140 / 6 / 0 / 0 / 0 · ort. 7.9 sn
@@ -21,9 +21,9 @@
 
 ## Son 28 gün (hesap)
 - reach: 11950
-- views: 17893
+- views: 17898
 - accounts_engaged: 112
-- total_interactions: 273
+- total_interactions: 276
 
 ## Takipçi ülkeleri
 - (henüz veri yok — Instagram 100 takipçiden önce göstermeyebilir)

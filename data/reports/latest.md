@@ -90,9 +90,9 @@ Not: Shorts'ta 1.–2. saniyedeki düşüş giriş (kanca) kararının ölçüs�
 - 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive…: 1.088 / 1.077 / 0.853 / 0.572 / 0.101
 
 ## Son yüklemeler
-- 2026-12-25 · Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin? — 917 izlenme, 1 yorum
+- 2026-12-25 · Hangisi bu yılda ÇIKMADI? 🤔 3 tur, hepsini bilebilir misin? — 981 izlenme, 1 yorum
 - 2026-12-23 · Hangisi ÖNCE, hangisi SONRA çıktı? ⏳ 3 tur, kaçını bildin? — 272 izlenme, 1 yorum
-- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 1244 izlenme, 1 yorum
+- 2026-12-22 · ❤️📏👗 Bu hangi şarkı? İpucu gelmeden bilen var mı? 🤔 #shorts — 1248 izlenme, 1 yorum
 - 2026-12-21 · 5 şarkı: Hangisi 2026'da çıktı? 🤔 manifest, BLOK3, Motive… — 1108 izlenme, 2 yorum
 - 2026-12-20 · Geri Sar, İpucu ve ÇAL BAKALIM! 😤 Arkadaşının kartını kapabilir misin? — 405 izlenme, 1 yorum
 - 2026-12-19 · Murat Boz, Hadise, Nil Karaibrahimgil… 2000'lerin hitleri hangi yıl? 💃 Sonuncusu şaşırtıyor — 48 izlenme, 1 yorum
